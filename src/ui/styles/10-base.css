@@ -1,0 +1,91 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--c-bg) radial-gradient(1200px 600px at 50% -10%, #2c2119 0%, transparent 70%) no-repeat;
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-title);
+  color: var(--c-accent-strong);
+  line-height: 1.2;
+  margin: 0 0 var(--space-3);
+  overflow-wrap: anywhere;
+}
+h1 { font-size: var(--text-2xl); }
+h2 { font-size: var(--text-xl); }
+h3 { font-size: var(--text-lg); }
+p { margin: 0 0 var(--space-3); }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img, svg { max-width: 100%; }
+a { color: var(--c-accent-strong); }
+abbr { text-decoration: none; }
+
+[hidden] { display: none !important; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+
+input, select, textarea {
+  width: 100%;
+  min-height: var(--touch);
+  padding: var(--space-2) var(--space-3);
+  background: var(--c-bg);
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--radius-sm);
+}
+textarea { resize: vertical; }
+input[type="file"] { padding: var(--space-2); font-size: var(--text-sm); }
+input:disabled, select:disabled { opacity: 0.6; cursor: not-allowed; }
+::placeholder { color: var(--c-text-muted); }
+
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend, label { font-size: var(--text-sm); color: var(--c-text-muted); margin-bottom: var(--space-1); }
+label { display: block; }
+
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+main:focus { outline: none; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.muted { color: var(--c-text-muted); }
+small.muted { display: block; font-size: var(--text-xs); }
+.name-en {
+  margin-left: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 0.55em;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--c-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .hp-fill, .hp-temp, .pip.is-full { forced-color-adjust: none; }
+  .btn[aria-pressed="true"], [aria-current="page"] { outline: 2px solid Highlight; }
+}

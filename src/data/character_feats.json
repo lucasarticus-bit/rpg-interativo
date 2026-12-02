@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pc_paladin:magic_initiate",
+    "character_id": "pc_paladin",
+    "feat_id": "magic_initiate",
+    "level": 1,
+    "options": {
+      "spell_list": "cleric",
+      "spellcasting_ability": "charisma",
+      "cantrips": [
+        "sacred_flame",
+        "guidance"
+      ],
+      "spell_id": "bless"
+    }
+  },
+  {
+    "id": "pc_paladin:skilled",
+    "character_id": "pc_paladin",
+    "feat_id": "skilled",
+    "level": 1,
+    "options": {
+      "skills": [
+        "medicine",
+        "intimidation",
+        "survival"
+      ]
+    }
+  },
+  {
+    "id": "pc_fighter:savage_attacker",
+    "character_id": "pc_fighter",
+    "feat_id": "savage_attacker",
+    "level": 1,
+    "options": {}
+  },
+  {
+    "id": "pc_fighter:defense",
+    "character_id": "pc_fighter",
+    "feat_id": "defense",
+    "level": 1,
+    "options": {}
+  }
+]

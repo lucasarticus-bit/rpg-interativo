@@ -1,0 +1,215 @@
+[
+  {
+    "id": "blinded",
+    "name": "Cego",
+    "name_en": "Blinded",
+    "description": "Não enxerga e falha automaticamente em testes que exijam visão.",
+    "effects": [
+      "Não enxerga e falha automaticamente em testes que exijam visão.",
+      "Ataques contra você têm Vantagem.",
+      "Seus ataques têm Desvantagem."
+    ],
+    "source": {
+      "page": 177
+    }
+  },
+  {
+    "id": "charmed",
+    "name": "Enfeitiçado",
+    "name_en": "Charmed",
+    "description": "Não pode atacar quem o enfeitiçou nem mirar nele habilidades ou efeitos mágicos que causem dano.",
+    "effects": [
+      "Não pode atacar quem o enfeitiçou nem mirar nele habilidades ou efeitos mágicos que causem dano.",
+      "Quem o enfeitiçou tem Vantagem em testes sociais contra você."
+    ],
+    "source": {
+      "page": 178
+    }
+  },
+  {
+    "id": "deafened",
+    "name": "Surdo",
+    "name_en": "Deafened",
+    "description": "Não ouve e falha automaticamente em testes que exijam audição.",
+    "effects": [
+      "Não ouve e falha automaticamente em testes que exijam audição."
+    ],
+    "source": {
+      "page": 181
+    }
+  },
+  {
+    "id": "exhaustion",
+    "name": "Exaustão",
+    "name_en": "Exhaustion",
+    "description": "Cumulativa em níveis; a criatura morre no nível 6.",
+    "effects": [
+      "Cumulativa em níveis; a criatura morre no nível 6.",
+      "Testes de d20 sofrem penalidade de 2 vezes o nível.",
+      "O Deslocamento diminui 5 ft por nível.",
+      "Um Descanso Longo remove 1 nível."
+    ],
+    "source": {
+      "page": 181
+    }
+  },
+  {
+    "id": "frightened",
+    "name": "Amedrontado",
+    "name_en": "Frightened",
+    "description": "Desvantagem em testes de atributo e ataques enquanto a fonte do medo estiver na linha de visão.",
+    "effects": [
+      "Desvantagem em testes de atributo e ataques enquanto a fonte do medo estiver na linha de visão.",
+      "Não pode se aproximar voluntariamente da fonte do medo."
+    ],
+    "source": {
+      "page": 182
+    }
+  },
+  {
+    "id": "grappled",
+    "name": "Agarrado",
+    "name_en": "Grappled",
+    "description": "Deslocamento 0, sem poder aumentá-lo.",
+    "effects": [
+      "Deslocamento 0, sem poder aumentá-lo.",
+      "Desvantagem em ataques contra quem não seja o agarrador.",
+      "O agarrador pode arrastar ou carregar a criatura, pagando 1 ft extra por ft, salvo se ela for Miúda ou dois ou mais tamanhos menor."
+    ],
+    "source": {
+      "page": 182
+    }
+  },
+  {
+    "id": "incapacitated",
+    "name": "Incapacitado",
+    "name_en": "Incapacitated",
+    "description": "Sem ação, Ação Bônus ou Reação.",
+    "effects": [
+      "Sem ação, Ação Bônus ou Reação.",
+      "A Concentração é quebrada.",
+      "Não pode falar.",
+      "Desvantagem na iniciativa se estiver assim ao rolar."
+    ],
+    "source": {
+      "page": 184
+    }
+  },
+  {
+    "id": "invisible",
+    "name": "Invisível",
+    "name_en": "Invisible",
+    "description": "Vantagem na iniciativa.",
+    "effects": [
+      "Vantagem na iniciativa.",
+      "Não é afetado por efeitos que exijam ver o alvo, salvo se o criador puder vê-lo; o equipamento também fica oculto.",
+      "Ataques contra você têm Desvantagem e os seus têm Vantagem, salvo contra quem possa vê-lo."
+    ],
+    "source": {
+      "page": 184
+    }
+  },
+  {
+    "id": "paralyzed",
+    "name": "Paralisado",
+    "name_en": "Paralyzed",
+    "description": "Está Incapacitado.",
+    "effects": [
+      "Está Incapacitado.",
+      "Deslocamento 0.",
+      "Falha automaticamente em resistências de Força e Destreza.",
+      "Ataques contra você têm Vantagem.",
+      "Todo acerto de um atacante a até 5 ft é crítico."
+    ],
+    "source": {
+      "page": 186
+    }
+  },
+  {
+    "id": "petrified",
+    "name": "Petrificado",
+    "name_en": "Petrified",
+    "description": "Vira substância inanimada: peso multiplicado por 10 e não envelhece.",
+    "effects": [
+      "Vira substância inanimada: peso multiplicado por 10 e não envelhece.",
+      "Está Incapacitado e com Deslocamento 0.",
+      "Ataques contra você têm Vantagem.",
+      "Falha automaticamente em resistências de Força e Destreza.",
+      "Resistência a todo dano e Imunidade à condição Envenenado."
+    ],
+    "source": {
+      "page": 186
+    }
+  },
+  {
+    "id": "poisoned",
+    "name": "Envenenado",
+    "name_en": "Poisoned",
+    "description": "Desvantagem em jogadas de ataque e testes de atributo.",
+    "effects": [
+      "Desvantagem em jogadas de ataque e testes de atributo."
+    ],
+    "source": {
+      "page": 186
+    }
+  },
+  {
+    "id": "prone",
+    "name": "Caído",
+    "name_en": "Prone",
+    "description": "Só pode rastejar ou gastar metade do Deslocamento para levantar; com Deslocamento 0 não levanta.",
+    "effects": [
+      "Só pode rastejar ou gastar metade do Deslocamento para levantar; com Deslocamento 0 não levanta.",
+      "Seus ataques têm Desvantagem.",
+      "Ataque contra você tem Vantagem se o atacante estiver a até 5 ft; caso contrário, Desvantagem."
+    ],
+    "source": {
+      "page": 186
+    }
+  },
+  {
+    "id": "restrained",
+    "name": "Contido",
+    "name_en": "Restrained",
+    "description": "Deslocamento 0.",
+    "effects": [
+      "Deslocamento 0.",
+      "Ataques contra você têm Vantagem e os seus têm Desvantagem.",
+      "Desvantagem em resistências de Destreza."
+    ],
+    "source": {
+      "page": 187
+    }
+  },
+  {
+    "id": "stunned",
+    "name": "Atordoado",
+    "name_en": "Stunned",
+    "description": "Está Incapacitado.",
+    "effects": [
+      "Está Incapacitado.",
+      "Falha automaticamente em resistências de Força e Destreza.",
+      "Ataques contra você têm Vantagem."
+    ],
+    "source": {
+      "page": 189
+    }
+  },
+  {
+    "id": "unconscious",
+    "name": "Inconsciente",
+    "name_en": "Unconscious",
+    "description": "Está Incapacitado e Caído e larga o que segura; ao terminar a condição, continua Caído.",
+    "effects": [
+      "Está Incapacitado e Caído e larga o que segura; ao terminar a condição, continua Caído.",
+      "Deslocamento 0.",
+      "Ataques contra você têm Vantagem.",
+      "Falha automaticamente em resistências de Força e Destreza.",
+      "Acerto de um atacante a até 5 ft é crítico.",
+      "Não percebe o que acontece ao redor."
+    ],
+    "source": {
+      "page": 191
+    }
+  }
+]

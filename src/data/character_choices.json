@@ -1,0 +1,76 @@
+[
+  {
+    "id": "pc_paladin:class_skills",
+    "character_id": "pc_paladin",
+    "class_level": 1,
+    "type": "skill",
+    "value": [
+      "athletics",
+      "persuasion"
+    ]
+  },
+  {
+    "id": "pc_paladin:skillful",
+    "character_id": "pc_paladin",
+    "class_level": 1,
+    "type": "skill",
+    "value": [
+      "perception"
+    ]
+  },
+  {
+    "id": "pc_paladin:versatile",
+    "character_id": "pc_paladin",
+    "class_level": 1,
+    "type": "feat",
+    "value": "skilled"
+  },
+  {
+    "id": "pc_paladin:weapon_mastery",
+    "character_id": "pc_paladin",
+    "class_level": 1,
+    "type": "weapon_mastery",
+    "value": [
+      "longsword",
+      "javelin"
+    ]
+  },
+  {
+    "id": "pc_paladin:prepared_spells",
+    "character_id": "pc_paladin",
+    "class_level": 1,
+    "type": "prepared_spells",
+    "value": [
+      "heroism",
+      "searing_smite"
+    ]
+  },
+  {
+    "id": "pc_fighter:class_skills",
+    "character_id": "pc_fighter",
+    "class_level": 1,
+    "type": "skill",
+    "value": [
+      "perception",
+      "survival"
+    ]
+  },
+  {
+    "id": "pc_fighter:fighting_style",
+    "character_id": "pc_fighter",
+    "class_level": 1,
+    "type": "fighting_style",
+    "value": "defense"
+  },
+  {
+    "id": "pc_fighter:weapon_mastery",
+    "character_id": "pc_fighter",
+    "class_level": 1,
+    "type": "weapon_mastery",
+    "value": [
+      "greatsword",
+      "flail",
+      "javelin"
+    ]
+  }
+]

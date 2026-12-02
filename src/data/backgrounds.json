@@ -1,0 +1,49 @@
+[
+  {
+    "id": "acolyte",
+    "name": "Acólito",
+    "name_en": "Acolyte",
+    "description": "Formação religiosa. Concede Iniciado em Magia (Clérigo), Intuição e Religião.",
+    "ability_options": [
+      "intelligence",
+      "wisdom",
+      "charisma"
+    ],
+    "feat_id": "magic_initiate",
+    "feat_options": {
+      "spell_list": "cleric"
+    },
+    "skill_proficiencies": [
+      "insight",
+      "religion"
+    ],
+    "tool_proficiencies": [
+      "calligraphers_supplies"
+    ],
+    "source": {
+      "page": 83
+    }
+  },
+  {
+    "id": "soldier",
+    "name": "Soldado",
+    "name_en": "Soldier",
+    "description": "Treinamento militar. Concede Atacante Selvagem, Atletismo e Intimidação.",
+    "ability_options": [
+      "strength",
+      "dexterity",
+      "constitution"
+    ],
+    "feat_id": "savage_attacker",
+    "skill_proficiencies": [
+      "athletics",
+      "intimidation"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "source": {
+      "page": 83
+    }
+  }
+]

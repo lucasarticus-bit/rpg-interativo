@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ruined_courtyard",
+    "name": "Pátio em Ruínas",
+    "description": "Pátio de pedra com um muro partido ao norte, um canto de alvenaria desabado ao sul, colunas quebradas, caixotes e montes de entulho.",
+    "width": 12,
+    "height": 10,
+    "spawns": [
+      {
+        "character_id": "pc_paladin",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "character_id": "pc_fighter",
+        "x": 1,
+        "y": 6
+      },
+      {
+        "character_id": "npc_orc",
+        "x": 10,
+        "y": 4
+      },
+      {
+        "character_id": "npc_orc_veteran",
+        "x": 10,
+        "y": 7
+      }
+    ],
+    "source": {
+      "page": 13
+    }
+  }
+]

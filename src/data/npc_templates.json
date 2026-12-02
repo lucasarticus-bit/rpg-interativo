@@ -1,0 +1,242 @@
+[
+  {
+    "id": "orc_tough",
+    "name": "Orc Guerreiro",
+    "name_en": "Orc (Tough)",
+    "base_monster": "Tough",
+    "race_id": "orc",
+    "size": "medium",
+    "creature_type": "humanoid",
+    "abilities": {
+      "strength": 15,
+      "dexterity": 12,
+      "constitution": 14,
+      "intelligence": 10,
+      "wisdom": 10,
+      "charisma": 11
+    },
+    "save_bonuses": {
+      "strength": 2,
+      "dexterity": 1,
+      "constitution": 2,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "skill_bonuses": {},
+    "passive_perception": 10,
+    "ac": 12,
+    "ac_breakdown": [
+      {
+        "label": "Armadura de couro",
+        "value": 11
+      },
+      {
+        "label": "Modificador de Destreza",
+        "value": 1
+      }
+    ],
+    "hp": 32,
+    "hit_dice": "5d8 + 10",
+    "speed": 30,
+    "initiative_bonus": 1,
+    "cr": "1/2",
+    "xp": 100,
+    "proficiency_bonus": 2,
+    "darkvision": 120,
+    "attacks": [
+      {
+        "id": "orc_tough_greataxe",
+        "name": "Machado grande",
+        "name_en": "Greataxe",
+        "kind": "melee",
+        "item_id": "greataxe",
+        "attack_bonus": 4,
+        "reach": 5,
+        "range": null,
+        "thrown": false,
+        "properties": [
+          "heavy",
+          "two_handed"
+        ],
+        "damage_dice": "1d12",
+        "damage_bonus": 2,
+        "damage_type": "slashing",
+        "source": {
+          "page": 332
+        }
+      },
+      {
+        "id": "orc_tough_javelin",
+        "name": "Azagaia",
+        "name_en": "Javelin",
+        "kind": "melee",
+        "item_id": "javelin",
+        "attack_bonus": 4,
+        "reach": 5,
+        "range": {
+          "normal": 30,
+          "long": 120
+        },
+        "thrown": true,
+        "properties": [
+          "thrown"
+        ],
+        "damage_dice": "1d6",
+        "damage_bonus": 2,
+        "damage_type": "piercing",
+        "source": {
+          "page": 332
+        }
+      }
+    ],
+    "traits": [
+      "pack_tactics",
+      "adrenaline_rush",
+      "relentless_endurance",
+      "orc_darkvision"
+    ],
+    "attacks_per_action": 1,
+    "value_origins": {
+      "abilities": "Ficha Tough (p. 332)",
+      "save_bonuses": "Ficha Tough (p. 332)",
+      "passive_perception": "Ficha Tough (p. 332)",
+      "ac": "Ficha Tough: armadura de couro 11 + Des 1 (p. 332, p. 92)",
+      "hp": "Ficha Tough, valor fixo (p. 332, p. 255)",
+      "speed": "Ficha Tough e espécie Orc (p. 332, p. 86)",
+      "initiative_bonus": "Ficha Tough (p. 332)",
+      "cr": "Mantido da ficha Tough (p. 332); equipamento mágico pode alterar o ND (p. 255)",
+      "xp": "Ficha Tough (p. 332)",
+      "proficiency_bonus": "Ficha Tough (p. 332)",
+      "darkvision": "Traço de espécie Orc (p. 86)",
+      "attacks": "Troca de maça e besta por machado grande e azagaias (p. 91, p. 255); ataque = For + BP",
+      "traits": "Pack Tactics da ficha Tough (p. 332) e traços de Orc (p. 86)",
+      "attacks_per_action": "Ficha Tough, sem Multiataque (p. 332)"
+    },
+    "source": {
+      "page": 332
+    }
+  },
+  {
+    "id": "orc_veteran",
+    "name": "Orc Veterano",
+    "name_en": "Orc (Warrior Veteran)",
+    "base_monster": "Warrior Veteran",
+    "race_id": "orc",
+    "size": "medium",
+    "creature_type": "humanoid",
+    "abilities": {
+      "strength": 16,
+      "dexterity": 13,
+      "constitution": 14,
+      "intelligence": 10,
+      "wisdom": 11,
+      "charisma": 10
+    },
+    "save_bonuses": {
+      "strength": 3,
+      "dexterity": 1,
+      "constitution": 2,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "skill_bonuses": {
+      "athletics": 5,
+      "perception": 2
+    },
+    "passive_perception": 12,
+    "ac": 17,
+    "ac_breakdown": [
+      {
+        "label": "Armadura de talas",
+        "value": 17
+      }
+    ],
+    "hp": 65,
+    "hit_dice": "10d8 + 20",
+    "speed": 30,
+    "initiative_bonus": 3,
+    "cr": "3",
+    "xp": 700,
+    "proficiency_bonus": 2,
+    "darkvision": 120,
+    "attacks": [
+      {
+        "id": "orc_veteran_greatsword",
+        "name": "Espada grande",
+        "name_en": "Greatsword",
+        "kind": "melee",
+        "item_id": "greatsword",
+        "attack_bonus": 5,
+        "reach": 5,
+        "range": null,
+        "thrown": false,
+        "properties": [
+          "heavy",
+          "two_handed"
+        ],
+        "damage_dice": "2d6",
+        "damage_bonus": 3,
+        "damage_type": "slashing",
+        "source": {
+          "page": 337
+        }
+      },
+      {
+        "id": "orc_veteran_heavy_crossbow",
+        "name": "Besta pesada",
+        "name_en": "Heavy Crossbow",
+        "kind": "ranged",
+        "item_id": "heavy_crossbow",
+        "attack_bonus": 3,
+        "reach": 5,
+        "range": {
+          "normal": 100,
+          "long": 400
+        },
+        "thrown": false,
+        "properties": [
+          "ammunition",
+          "heavy",
+          "loading",
+          "two_handed"
+        ],
+        "damage_dice": "2d10",
+        "damage_bonus": 1,
+        "damage_type": "piercing",
+        "source": {
+          "page": 337
+        }
+      }
+    ],
+    "traits": [
+      "multiattack",
+      "parry",
+      "adrenaline_rush",
+      "relentless_endurance",
+      "orc_darkvision"
+    ],
+    "attacks_per_action": 2,
+    "value_origins": {
+      "abilities": "Ficha Warrior Veteran (p. 337)",
+      "save_bonuses": "Ficha Warrior Veteran (p. 337)",
+      "skill_bonuses": "Ficha Warrior Veteran (p. 337)",
+      "passive_perception": "Ficha Warrior Veteran (p. 337)",
+      "ac": "Ficha Warrior Veteran (p. 337)",
+      "hp": "Ficha Warrior Veteran, valor fixo (p. 337)",
+      "speed": "Ficha Warrior Veteran (p. 337)",
+      "initiative_bonus": "Ficha Warrior Veteran (p. 337)",
+      "cr": "Ficha Warrior Veteran (p. 337)",
+      "xp": "Ficha Warrior Veteran (p. 337)",
+      "proficiency_bonus": "Ficha Warrior Veteran (p. 337)",
+      "darkvision": "Traço de espécie Orc (p. 86)",
+      "attacks": "Ficha Warrior Veteran (p. 337); a besta usa o dano da ficha",
+      "traits": "Reação Parry da ficha (p. 337) e traços de Orc (p. 86)",
+      "attacks_per_action": "Multiattack (p. 337)"
+    },
+    "source": {
+      "page": 337
+    }
+  }
+]

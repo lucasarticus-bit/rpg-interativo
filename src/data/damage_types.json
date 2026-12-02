@@ -1,0 +1,106 @@
+[
+  {
+    "id": "acid",
+    "name": "Ácido",
+    "name_en": "Acid",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "bludgeoning",
+    "name": "Contundente",
+    "name_en": "Bludgeoning",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "cold",
+    "name": "Frio",
+    "name_en": "Cold",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "fire",
+    "name": "Fogo",
+    "name_en": "Fire",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "force",
+    "name": "Energia",
+    "name_en": "Force",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "lightning",
+    "name": "Elétrico",
+    "name_en": "Lightning",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "necrotic",
+    "name": "Necrótico",
+    "name_en": "Necrotic",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "piercing",
+    "name": "Perfurante",
+    "name_en": "Piercing",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "poison",
+    "name": "Veneno",
+    "name_en": "Poison",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "psychic",
+    "name": "Psíquico",
+    "name_en": "Psychic",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "radiant",
+    "name": "Radiante",
+    "name_en": "Radiant",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "slashing",
+    "name": "Cortante",
+    "name_en": "Slashing",
+    "source": {
+      "page": 180
+    }
+  },
+  {
+    "id": "thunder",
+    "name": "Trovejante",
+    "name_en": "Thunder",
+    "source": {
+      "page": 180
+    }
+  }
+]

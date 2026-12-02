@@ -1,0 +1,10 @@
+{
+  "name": "rpg-interativo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP local de RPG, compativel com 5E (SRD 5.2.1)",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "build": "node build.js"
+  }
+}

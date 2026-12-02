@@ -1,0 +1,2353 @@
+[
+  {
+    "id": "fighter_fighting_style",
+    "name": "Estilo de Luta",
+    "name_en": "Fighting Style",
+    "description": "Ganha um talento de Estilo de Luta (Defesa é o recomendado). A cada nível de Guerreiro, pode trocá-lo por outro talento de Estilo de Luta.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "fighting_style",
+        "count": 1,
+        "replace_on_level_up": true, "recommended": "defense"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "second_wind",
+    "name": "Retomar o Fôlego",
+    "name_en": "Second Wind",
+    "description": "Como Ação Bônus, recupera 1d10 + nível de Guerreiro em PV. Os usos seguem a tabela da classe; recupera 1 uso no Descanso Curto e todos no Descanso Longo.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "second_wind",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "second_wind",
+      "name": "Retomar o Fôlego",
+      "max": {
+        "column": "second_wind"
+      },
+      "recharge": {
+        "short": 1,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "1d10",
+        "bonus": "class_level",
+        "target": "self"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "fighter_weapon_mastery",
+    "name": "Maestria em Armas",
+    "name_en": "Weapon Mastery",
+    "description": "Usa a propriedade de maestria de uma quantidade de tipos de armas simples ou marciais definida pela tabela. Ao fim de um Descanso Longo, pode trocar uma escolha.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "weapon_mastery",
+        "column": "weapon_mastery"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "A troca de uma arma após o Descanso Longo não é oferecida na tela.",
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "action_surge",
+    "name": "Surto de Ação",
+    "name_en": "Action Surge",
+    "description": "No seu turno, ganha uma ação adicional, exceto a ação de Magia. Recarrega em Descanso Curto ou Longo. No nível 17 há 2 usos, mas apenas 1 por turno.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 2,
+    "action_type": "no_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "action_surge",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "action_surge",
+      "name": "Surto de Ação",
+      "max": 1,
+      "recharge": {
+        "short": "all",
+        "long": "all"
+      },
+      "scaling": [
+        {
+          "level": 2,
+          "max": 1
+        },
+        {
+          "level": 17,
+          "max": 2
+        }
+      ]
+    },
+    "scaling": [
+      {
+        "level": 2,
+        "max": 1
+      },
+      {
+        "level": 17,
+        "max": 2
+      }
+    ],
+    "scaling_basis": "class",
+    "requirements": [
+      "Somente no seu turno",
+      "No máximo 1 uso por turno"
+    ],
+    "effects": [
+      {
+        "type": "extra_action",
+        "exclude": [
+          "magic"
+        ],
+        "per_turn": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "tactical_mind",
+    "name": "Mente Tática",
+    "name_en": "Tactical Mind",
+    "description": "Ao falhar em um teste de atributo, gaste um uso de Retomar o Fôlego e some 1d10 ao teste. Se ainda assim falhar, o uso não é gasto.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 2,
+    "action_type": "triggered",
+    "trigger": "ability_check_failed",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "second_wind",
+      "cost": 1
+    },
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Falhar em um teste de atributo",
+      "Ter um uso de Retomar o Fôlego"
+    ],
+    "effects": [
+      {
+        "type": "add_die_to_check",
+        "die": "1d10",
+        "resource": "second_wind",
+        "refund_on_fail": true
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "fighter_subclass",
+    "name": "Subclasse de Guerreiro",
+    "name_en": "Fighter Subclass",
+    "description": "Escolhe uma subclasse (Campeão). Você recebe as características dela de nível igual ou inferior ao seu nível de Guerreiro.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "subclass",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "fighter_ability_score_improvement",
+    "name": "Aumento de Atributo",
+    "name_en": "Ability Score Improvement",
+    "description": "Ganha o talento Aumento de Atributo ou outro talento para o qual se qualifique. Repete nos níveis 6, 8, 12, 14 e 16 de Guerreiro.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 4,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "feat",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "fighter_extra_attack",
+    "name": "Ataque Extra",
+    "name_en": "Extra Attack",
+    "description": "Ao usar a ação Atacar no seu turno, ataca duas vezes.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 5,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "attacks_per_action",
+        "value": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "tactical_shift",
+    "name": "Mudança Tática",
+    "name_en": "Tactical Shift",
+    "description": "Ao ativar Retomar o Fôlego, pode mover-se até metade do Deslocamento sem provocar Ataques de Oportunidade.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 5,
+    "action_type": "triggered",
+    "trigger": "second_wind",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Ativar Retomar o Fôlego"
+    ],
+    "effects": [
+      {
+        "type": "move_after",
+        "trigger": "second_wind",
+        "fraction": 0.5,
+        "no_opportunity_attacks": true
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "indomitable",
+    "name": "Indomável",
+    "name_en": "Indomitable",
+    "description": "Ao falhar em uma resistência, pode rolar novamente somando o nível de Guerreiro; vale o novo resultado. 1 uso por Descanso Longo, 2 no nível 13 e 3 no nível 17.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 9,
+    "action_type": "triggered",
+    "trigger": "save_failed",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "indomitable",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "indomitable",
+      "name": "Indomável",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      },
+      "scaling": [
+        {
+          "level": 9,
+          "max": 1
+        },
+        {
+          "level": 13,
+          "max": 2
+        },
+        {
+          "level": 17,
+          "max": 3
+        }
+      ]
+    },
+    "scaling": [
+      {
+        "level": 9,
+        "max": 1
+      },
+      {
+        "level": 13,
+        "max": 2
+      },
+      {
+        "level": 17,
+        "max": 3
+      }
+    ],
+    "scaling_basis": "class",
+    "requirements": [
+      "Falhar em uma resistência"
+    ],
+    "effects": [
+      {
+        "type": "reroll_save",
+        "bonus": "class_level"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "tactical_master",
+    "name": "Mestre Tático",
+    "name_en": "Tactical Master",
+    "description": "Ao atacar com uma arma cuja maestria você pode usar, pode substituí-la por Empurrar, Debilitar ou Retardar naquele ataque.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 9,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Arma com maestria liberada"
+    ],
+    "effects": [
+      {
+        "type": "mastery_override",
+        "options": [
+          "push",
+          "sap",
+          "slow"
+        ]
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "two_extra_attacks",
+    "name": "Dois Ataques Extras",
+    "name_en": "Two Extra Attacks",
+    "description": "Ao usar a ação Atacar no seu turno, ataca três vezes.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 11,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "attacks_per_action",
+        "value": 3
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "studied_attacks",
+    "name": "Ataques Estudados",
+    "name_en": "Studied Attacks",
+    "description": "Se errar um ataque contra uma criatura, tem Vantagem na próxima jogada de ataque contra ela antes do fim do seu próximo turno.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 13,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "advantage_after_miss"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "fighter_epic_boon",
+    "name": "Dádiva Épica",
+    "name_en": "Epic Boon",
+    "description": "Ganha um talento de Dádiva Épica ou outro para o qual se qualifique (Proeza de Combate é o recomendado).",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 19,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "epic_boon",
+        "count": 1,
+        "recommended": "boon_of_combat_prowess"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "three_extra_attacks",
+    "name": "Três Ataques Extras",
+    "name_en": "Three Extra Attacks",
+    "description": "Ao usar a ação Atacar no seu turno, ataca quatro vezes.",
+    "class_id": "fighter",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 20,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "attacks_per_action",
+        "value": 4
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 48
+    }
+  },
+  {
+    "id": "improved_critical",
+    "name": "Crítico Aprimorado",
+    "name_en": "Improved Critical",
+    "description": "Ataques com armas e Ataques Desarmados são críticos com 19 ou 20 no d20.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "crit_range",
+        "value": 19
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "remarkable_athlete",
+    "name": "Atleta Notável",
+    "name_en": "Remarkable Athlete",
+    "description": "Vantagem em iniciativa e em testes de Força (Atletismo). Logo após um crítico, pode mover-se até metade do Deslocamento sem provocar Ataques de Oportunidade.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "advantage",
+        "on": "initiative"
+      },
+      {
+        "type": "advantage",
+        "on": "check:athletics"
+      },
+      {
+        "type": "move_after",
+        "trigger": "critical_hit",
+        "fraction": 0.5,
+        "no_opportunity_attacks": true
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "additional_fighting_style",
+    "name": "Estilo de Luta Adicional",
+    "name_en": "Additional Fighting Style",
+    "description": "Ganha mais um talento de Estilo de Luta.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 7,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "fighting_style",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "heroic_warrior",
+    "name": "Guerreiro Heroico",
+    "name_en": "Heroic Warrior",
+    "description": "Em combate, ao começar o turno sem Inspiração Heroica, pode concedê-la a si mesmo.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 10,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": {
+      "key": "heroic_inspiration",
+      "name": "Inspiração Heroica",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": 0
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "gain_inspiration",
+        "timing": "turn_start"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "superior_critical",
+    "name": "Crítico Superior",
+    "name_en": "Superior Critical",
+    "description": "Ataques com armas e Ataques Desarmados são críticos com 18 a 20 no d20.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 15,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "crit_range",
+        "value": 18
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "survivor",
+    "name": "Sobrevivente",
+    "name_en": "Survivor",
+    "description": "Desafiar a Morte: Vantagem em testes contra a morte, e 18 a 20 valem como 20. Reagrupamento Heroico: no início do turno, se estiver Sangrando e com ao menos 1 PV, recupera 5 + modificador de Constituição.",
+    "class_id": "fighter",
+    "subclass_id": "champion",
+    "race_id": null,
+    "required_level": 18,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "advantage",
+        "on": "death_save"
+      },
+      {
+        "type": "death_save_crit_range",
+        "value": 18
+      },
+      {
+        "type": "regen",
+        "amount": "5 + con_mod",
+        "timing": "turn_start",
+        "when": "bloodied_and_conscious"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "lay_on_hands",
+    "name": "Imposição de Mãos",
+    "name_en": "Lay On Hands",
+    "description": "Reserva de cura igual a 5 vezes o nível de Paladino. Como Ação Bônus, toque uma criatura (inclusive você) e restaure PV até o limite da reserva. Gastando 5 pontos, remove Envenenado. A reserva volta no Descanso Longo.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": 5,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "lay_on_hands",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "lay_on_hands",
+      "name": "Imposição de Mãos",
+      "max": "5 * class_level",
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Alvo ao alcance do toque",
+      "Reserva disponível"
+    ],
+    "effects": [
+      {
+        "type": "healing_pool",
+        "resource": "lay_on_hands",
+        "cure": [
+          {
+            "condition": "poisoned",
+            "cost": 5
+          }
+        ]
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_spellcasting",
+    "name": "Conjuração",
+    "name_en": "Spellcasting",
+    "description": "Prepara e conjura magias de Paladino usando Carisma; o foco é o Símbolo Sagrado. Espaços e magias preparadas seguem a tabela; troca 1 magia por Descanso Longo.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "paladin_weapon_mastery",
+    "name": "Maestria em Armas",
+    "name_en": "Weapon Mastery",
+    "description": "Usa a maestria de 2 tipos de armas com as quais tem proficiência. Ao fim de um Descanso Longo, pode trocar os tipos escolhidos.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "weapon_mastery",
+        "column": "weapon_mastery"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "A troca de armas após o Descanso Longo não é oferecida na tela.",
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "paladin_fighting_style",
+    "name": "Estilo de Luta",
+    "name_en": "Fighting Style",
+    "description": "Ganha um talento de Estilo de Luta ou a opção Guerreiro Abençoado (dois truques de Clérigo).",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 2,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "fighting_style",
+        "count": 1,
+        "extra_options": [
+          "blessed_warrior"
+        ]
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "paladins_smite",
+    "name": "Castigo do Paladino",
+    "name_en": "Paladin's Smite",
+    "description": "A magia Destruição Divina fica sempre preparada e pode ser conjurada uma vez sem gastar espaço de magia, recarregando no Descanso Longo.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 2,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": {
+      "key": "paladin_smite_free",
+      "name": "Castigo do Paladino (sem espaço)",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "grant_spell",
+        "spell_id": "divine_smite",
+        "free_resource": "paladin_smite_free"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "channel_divinity",
+    "name": "Canalizar Divindade",
+    "name_en": "Channel Divinity",
+    "description": "Usos de energia divina que alimentam efeitos como Sentido Divino e outros. São 2 usos (3 a partir do nível 11); recupera 1 no Descanso Curto e todos no Descanso Longo. A CD usa a CD de magia.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": {
+      "key": "channel_divinity",
+      "name": "Canalizar Divindade",
+      "max": {
+        "column": "channel_divinity"
+      },
+      "recharge": {
+        "short": 1,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "divine_sense",
+    "name": "Sentido Divino",
+    "name_en": "Divine Sense",
+    "description": "Por 10 minutos, ou até ficar Incapacitado, percebe a localização e o tipo de Celestiais, Ínferos e Mortos-vivos a até 60 ft, além de locais consagrados ou profanados.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": 60,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "channel_divinity",
+      "cost": 1
+    },
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Efeito de exploração, sem automação.",
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "paladin_subclass",
+    "name": "Subclasse de Paladino",
+    "name_en": "Paladin Subclass",
+    "description": "Escolhe uma subclasse (Juramento de Devoção). Você recebe as características dela de nível igual ou inferior ao seu nível de Paladino.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "subclass",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "paladin_ability_score_improvement",
+    "name": "Aumento de Atributo",
+    "name_en": "Ability Score Improvement",
+    "description": "Ganha o talento Aumento de Atributo ou outro para o qual se qualifique. Repete nos níveis 8, 12 e 16 de Paladino.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 4,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "feat",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "paladin_extra_attack",
+    "name": "Ataque Extra",
+    "name_en": "Extra Attack",
+    "description": "Ao usar a ação Atacar no seu turno, ataca duas vezes.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 5,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "attacks_per_action",
+        "value": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "faithful_steed",
+    "name": "Corcel Fiel",
+    "name_en": "Faithful Steed",
+    "description": "A magia Convocar Montaria fica sempre preparada e pode ser conjurada uma vez sem espaço de magia por Descanso Longo.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 5,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": {
+      "key": "faithful_steed_free",
+      "name": "Corcel Fiel (sem espaço)",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "grant_spell",
+        "spell_id": "find_steed",
+        "free_resource": "faithful_steed_free"
+      }
+    ],
+    "automation": "reference",
+    "automation_note": "Montarias estão fora do MVP.",
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "aura_of_protection",
+    "name": "Aura de Proteção",
+    "name_en": "Aura of Protection",
+    "description": "Emanação de 10 ft, inativa se você estiver Incapacitado: você e aliados nela somam o modificador de Carisma (mínimo +1) às resistências. Só uma Aura de Proteção beneficia a criatura por vez.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 6,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": [
+      {
+        "shape": "emanation",
+        "size": 10
+      }
+    ],
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [
+      {
+        "level": 18,
+        "radius": 30
+      }
+    ],
+    "scaling_basis": "class",
+    "requirements": [
+      "Não estar Incapacitado"
+    ],
+    "effects": [
+      {
+        "type": "aura",
+        "radius": 10,
+        "effect": {
+          "type": "save_bonus",
+          "value": "cha_mod",
+          "min": 1
+        }
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "abjure_foes",
+    "name": "Repelir Inimigos",
+    "name_en": "Abjure Foes",
+    "description": "Ação de Magia e um uso de Canalizar Divindade: até modificador de Carisma (mínimo 1) criaturas visíveis a até 60 ft fazem resistência de Sabedoria ou ficam Amedrontadas por 1 minuto ou até sofrer dano. Enquanto isso, no turno só podem mover-se, agir ou usar a Ação Bônus.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 9,
+    "action_type": "magic_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": 60,
+    "area": null,
+    "save": {
+      "ability": "wisdom",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "resource": {
+      "key": "channel_divinity",
+      "cost": 1
+    },
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "save_condition",
+        "condition": "frightened",
+        "targets": "cha_mod",
+        "min_targets": 1,
+        "duration_rounds": 10,
+        "ends_on_damage": true,
+        "one_of_move_action_bonus": true
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "A restrição de mover, agir ou usar Ação Bônus é aplicada à IA; efeitos narrativos ficam de fora.",
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "aura_of_courage",
+    "name": "Aura de Coragem",
+    "name_en": "Aura of Courage",
+    "description": "Você e aliados na Aura de Proteção têm Imunidade à condição Amedrontado; um aliado já amedrontado ignora a condição enquanto estiver nela.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 10,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "aura",
+        "radius": "protection",
+        "effect": {
+          "type": "condition_immunity",
+          "condition": "frightened"
+        }
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "radiant_strikes",
+    "name": "Golpes Radiantes",
+    "name_en": "Radiant Strikes",
+    "description": "Ao acertar uma jogada de ataque com arma corpo a corpo ou Ataque Desarmado, causa 1d8 de dano radiante extra.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 11,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": "1d8",
+    "damage_dice": "1d8",
+    "damage_type": "radiant",
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "extra_damage",
+        "dice": "1d8",
+        "damage_type": "radiant",
+        "on": "melee_weapon_or_unarmed_hit"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "restoring_touch",
+    "name": "Toque Restaurador",
+    "name_en": "Restoring Touch",
+    "description": "Ao usar Imposição de Mãos, pode remover Cego, Enfeitiçado, Surdo, Amedrontado, Paralisado ou Atordoado, gastando 5 pontos da reserva por condição (esses pontos não curam).",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 14,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "extend_cure",
+        "conditions": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "frightened",
+          "paralyzed",
+          "stunned"
+        ],
+        "cost": 5
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "aura_expansion",
+    "name": "Expansão da Aura",
+    "name_en": "Aura Expansion",
+    "description": "A Aura de Proteção passa a ser uma Emanação de 30 ft.",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 18,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "aura_radius",
+        "value": 30
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "paladin_epic_boon",
+    "name": "Dádiva Épica",
+    "name_en": "Epic Boon",
+    "description": "Ganha um talento de Dádiva Épica ou outro para o qual se qualifique (Visão Verdadeira é o recomendado).",
+    "class_id": "paladin",
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 19,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "epic_boon",
+        "count": 1,
+        "recommended": "boon_of_truesight"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 55
+    }
+  },
+  {
+    "id": "blessed_warrior",
+    "name": "Guerreiro Abençoado",
+    "name_en": "Blessed Warrior",
+    "description": "Alternativa ao talento de Estilo de Luta do Paladino: aprende dois truques de Clérigo (Orientação e Chama Sagrada), que contam como magias de Paladino e usam Carisma.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 2,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Escolhida em Estilo de Luta do Paladino"
+    ],
+    "effects": [
+      {
+        "type": "grant_spell",
+        "spell_id": "sacred_flame",
+        "free_resource": null,
+        "casting_ability": "charisma"
+      },
+      {
+        "type": "grant_spell",
+        "spell_id": "guidance",
+        "free_resource": null,
+        "casting_ability": "charisma"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "Só os dois truques recomendados estão disponíveis; a troca de truques não é oferecida.",
+    "source": {
+      "page": 54
+    }
+  },
+  {
+    "id": "oath_of_devotion_spells",
+    "name": "Magias do Juramento de Devoção",
+    "name_en": "Oath of Devotion Spells",
+    "description": "Nos níveis 3, 5, 9, 13 e 17 de Paladino, as magias listadas na tabela do juramento passam a estar sempre preparadas e não contam no limite.",
+    "class_id": "paladin",
+    "subclass_id": "oath_of_devotion",
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 56
+    }
+  },
+  {
+    "id": "sacred_weapon",
+    "name": "Arma Sagrada",
+    "name_en": "Sacred Weapon",
+    "description": "Ao realizar a ação Atacar, gaste um uso de Canalizar Divindade para imbuir uma arma corpo a corpo empunhada por 10 minutos: soma o modificador de Carisma (mínimo +1) aos ataques e cada acerto pode causar dano radiante.",
+    "class_id": "paladin",
+    "subclass_id": "oath_of_devotion",
+    "race_id": null,
+    "required_level": 3,
+    "action_type": "no_action",
+    "trigger": "attack_action",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "channel_divinity",
+      "cost": 1
+    },
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [
+      "Realizar a ação Atacar",
+      "Empunhar uma arma corpo a corpo"
+    ],
+    "effects": [
+      {
+        "type": "weapon_imbue",
+        "attack_bonus": "cha_mod",
+        "min": 1,
+        "damage_type_option": "radiant",
+        "duration_rounds": 100
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 56
+    }
+  },
+  {
+    "id": "aura_of_devotion",
+    "name": "Aura de Devoção",
+    "name_en": "Aura of Devotion",
+    "description": "Você e aliados na Aura de Proteção têm Imunidade à condição Enfeitiçado; um aliado já enfeitiçado ignora a condição enquanto estiver nela.",
+    "class_id": "paladin",
+    "subclass_id": "oath_of_devotion",
+    "race_id": null,
+    "required_level": 7,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "aura",
+        "radius": "protection",
+        "effect": {
+          "type": "condition_immunity",
+          "condition": "charmed"
+        }
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 56
+    }
+  },
+  {
+    "id": "smite_of_protection",
+    "name": "Castigo Protetor",
+    "name_en": "Smite of Protection",
+    "description": "Sempre que conjurar Destruição Divina, você e aliados na Aura de Proteção têm Meia Cobertura até o início do seu próximo turno.",
+    "class_id": "paladin",
+    "subclass_id": "oath_of_devotion",
+    "race_id": null,
+    "required_level": 15,
+    "action_type": "triggered",
+    "trigger": "divine_smite",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "aura_cover",
+        "cover": "half",
+        "trigger": "divine_smite",
+        "until": "next_turn_start"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 57
+    }
+  },
+  {
+    "id": "holy_nimbus",
+    "name": "Nimbo Sagrado",
+    "name_en": "Holy Nimbus",
+    "description": "Por 10 minutos, a Aura de Proteção concede Vantagem em resistências forçadas por Ínferos ou Mortos-vivos, causa dano radiante (modificador de Carisma + Bônus de Proficiência) a inimigos que começam o turno nela e emite luz solar. 1 uso por Descanso Longo, restaurável gastando um espaço de 5º círculo.",
+    "class_id": "paladin",
+    "subclass_id": "oath_of_devotion",
+    "race_id": null,
+    "required_level": 20,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": "cha_mod + pb",
+    "damage_dice": null,
+    "damage_type": "radiant",
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "holy_nimbus",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "holy_nimbus",
+      "name": "Nimbo Sagrado",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      },
+      "restore_with": {
+        "key": "spell_slot_5",
+        "cost": 1
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "class",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "nimbus",
+        "damage": "cha_mod + pb",
+        "damage_type": "radiant",
+        "duration_rounds": 100,
+        "advantage_vs": [
+          "fiend",
+          "undead"
+        ],
+        "radius": "protection"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "A luz solar não tem efeito no MVP.",
+    "source": {
+      "page": 57
+    }
+  },
+  {
+    "id": "resourceful",
+    "name": "Engenhoso",
+    "name_en": "Resourceful",
+    "description": "Ganha Inspiração Heroica ao terminar um Descanso Longo.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "human",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": {
+      "key": "heroic_inspiration",
+      "name": "Inspiração Heroica",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "gain_inspiration",
+        "timing": "long_rest"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "skillful",
+    "name": "Hábil",
+    "name_en": "Skillful",
+    "description": "Ganha proficiência em uma perícia à escolha.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "human",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "skill",
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "versatile",
+    "name": "Versátil",
+    "name_en": "Versatile",
+    "description": "Ganha um talento de Origem à escolha (Habilidoso é o recomendado).",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "human",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "origin_feat",
+        "count": 1,
+        "recommended": "skilled"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "draconic_ancestry",
+    "name": "Ancestralidade Dracônica",
+    "name_en": "Draconic Ancestry",
+    "description": "O dragão ancestral escolhido define o tipo de dano do Sopro Dracônico e da Resistência a Dano.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "dragonborn",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "breath_weapon",
+    "name": "Sopro Dracônico",
+    "name_en": "Breath Weapon",
+    "description": "Na ação Atacar, substitua um ataque por um sopro em cone de 15 ft ou linha de 30 ft por 5 ft. Resistência de Destreza (CD 8 + modificador de Constituição + Bônus de Proficiência): falha sofre o dano do ancestral, sucesso sofre metade. Usos iguais ao Bônus de Proficiência, recuperados no Descanso Longo.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "dragonborn",
+    "required_level": 1,
+    "action_type": "attack_replacement",
+    "trigger": null,
+    "damage": "1d10",
+    "damage_dice": "1d10",
+    "damage_type": "ancestry",
+    "range": null,
+    "area": [
+      {
+        "shape": "cone",
+        "size": 15
+      },
+      {
+        "shape": "line",
+        "size": 30,
+        "width": 5
+      }
+    ],
+    "save": {
+      "ability": "dexterity",
+      "dc": "8 + con_mod + pb",
+      "on_success": "half"
+    },
+    "resource": {
+      "key": "breath_weapon",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "breath_weapon",
+      "name": "Sopro Dracônico",
+      "max": "pb",
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [
+      {
+        "level": 1,
+        "damage_dice": "1d10"
+      },
+      {
+        "level": 5,
+        "damage_dice": "2d10"
+      },
+      {
+        "level": 11,
+        "damage_dice": "3d10"
+      },
+      {
+        "level": 17,
+        "damage_dice": "4d10"
+      }
+    ],
+    "scaling_basis": "character",
+    "requirements": [
+      "Substitui um ataque da ação Atacar"
+    ],
+    "effects": [
+      {
+        "type": "area_damage"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "draconic_resistance",
+    "name": "Resistência a Dano",
+    "name_en": "Damage Resistance",
+    "description": "Resistência ao tipo de dano do dragão ancestral.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "dragonborn",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "ancestry"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "dragonborn_darkvision",
+    "name": "Visão no Escuro",
+    "name_en": "Darkvision",
+    "description": "Visão no Escuro com alcance de 60 ft.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "dragonborn",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": 60,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "O MVP não modela luz nem escuridão.",
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "draconic_flight",
+    "name": "Voo Dracônico",
+    "name_en": "Draconic Flight",
+    "description": "Como Ação Bônus, cria asas por 10 minutos, com Deslocamento de voo igual ao Deslocamento. 1 uso por Descanso Longo.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "dragonborn",
+    "required_level": 5,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "draconic_flight",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "draconic_flight",
+      "name": "Voo Dracônico",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "O tabuleiro não tem altura.",
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "adrenaline_rush",
+    "name": "Surto de Adrenalina",
+    "name_en": "Adrenaline Rush",
+    "description": "Realize a Disparada como Ação Bônus e ganhe PV temporários iguais ao Bônus de Proficiência. Usos iguais ao Bônus de Proficiência, recuperados em Descanso Curto ou Longo.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "orc",
+    "required_level": 1,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "adrenaline_rush",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "adrenaline_rush",
+      "name": "Surto de Adrenalina",
+      "max": "pb",
+      "recharge": {
+        "short": "all",
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "dash"
+      },
+      {
+        "type": "temp_hp",
+        "value": "pb"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "orc_darkvision",
+    "name": "Visão no Escuro",
+    "name_en": "Darkvision",
+    "description": "Visão no Escuro com alcance de 120 ft.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "orc",
+    "required_level": 1,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": 120,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "O MVP não modela luz nem escuridão.",
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "relentless_endurance",
+    "name": "Resistência Implacável",
+    "name_en": "Relentless Endurance",
+    "description": "Ao ser reduzido a 0 PV sem morrer na hora, pode ficar com 1 PV. 1 uso por Descanso Longo.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": "orc",
+    "required_level": 1,
+    "action_type": "triggered",
+    "trigger": "reduced_to_0_hp",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": {
+      "key": "relentless_endurance",
+      "cost": 1
+    },
+    "grants_resource": {
+      "key": "relentless_endurance",
+      "name": "Resistência Implacável",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "survive_at_1",
+        "hp": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "pack_tactics",
+    "name": "Táticas de Matilha",
+    "name_en": "Pack Tactics",
+    "description": "Vantagem no ataque contra uma criatura se ao menos um aliado estiver a até 5 ft dela e não estiver Incapacitado.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 0,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "pack_tactics",
+        "range": 5
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 332
+    }
+  },
+  {
+    "id": "multiattack",
+    "name": "Ataques Múltiplos",
+    "name_en": "Multiattack",
+    "description": "Ao atacar, faz dois ataques com Espada Grande ou Besta Pesada.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 0,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [],
+    "effects": [
+      {
+        "type": "attacks_per_action",
+        "value": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 337
+    }
+  },
+  {
+    "id": "parry",
+    "name": "Aparar",
+    "name_en": "Parry",
+    "description": "Reação ao ser atingido por um ataque corpo a corpo enquanto empunha uma arma: soma 2 à CA contra aquele ataque, o que pode fazê-lo errar.",
+    "class_id": null,
+    "subclass_id": null,
+    "race_id": null,
+    "required_level": 0,
+    "action_type": "reaction",
+    "trigger": "hit_by_melee_attack",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "resource": null,
+    "grants_resource": null,
+    "scaling": [],
+    "scaling_basis": "character",
+    "requirements": [
+      "Ser atingido por ataque corpo a corpo",
+      "Empunhar uma arma"
+    ],
+    "effects": [
+      {
+        "type": "parry",
+        "ac_bonus": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 337
+    }
+  }
+]

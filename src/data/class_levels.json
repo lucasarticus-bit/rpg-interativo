@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "fighter_1",
+    "class_id": "fighter",
+    "level": 1,
+    "proficiency_bonus": 2,
+    "features": [
+      "fighter_fighting_style",
+      "second_wind",
+      "fighter_weapon_mastery"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 2,
+      "weapon_mastery": 3
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_2",
+    "class_id": "fighter",
+    "level": 2,
+    "proficiency_bonus": 2,
+    "features": [
+      "action_surge",
+      "tactical_mind"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 2,
+      "weapon_mastery": 3
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_3",
+    "class_id": "fighter",
+    "level": 3,
+    "proficiency_bonus": 2,
+    "features": [
+      "fighter_subclass"
+    ],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "second_wind": 2,
+      "weapon_mastery": 3
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_4",
+    "class_id": "fighter",
+    "level": 4,
+    "proficiency_bonus": 2,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_5",
+    "class_id": "fighter",
+    "level": 5,
+    "proficiency_bonus": 3,
+    "features": [
+      "fighter_extra_attack",
+      "tactical_shift"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_6",
+    "class_id": "fighter",
+    "level": 6,
+    "proficiency_bonus": 3,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_7",
+    "class_id": "fighter",
+    "level": 7,
+    "proficiency_bonus": 3,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_8",
+    "class_id": "fighter",
+    "level": 8,
+    "proficiency_bonus": 3,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_9",
+    "class_id": "fighter",
+    "level": 9,
+    "proficiency_bonus": 4,
+    "features": [
+      "indomitable",
+      "tactical_master"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 3,
+      "weapon_mastery": 4
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_10",
+    "class_id": "fighter",
+    "level": 10,
+    "proficiency_bonus": 4,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_11",
+    "class_id": "fighter",
+    "level": 11,
+    "proficiency_bonus": 4,
+    "features": [
+      "two_extra_attacks"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_12",
+    "class_id": "fighter",
+    "level": 12,
+    "proficiency_bonus": 4,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_13",
+    "class_id": "fighter",
+    "level": 13,
+    "proficiency_bonus": 5,
+    "features": [
+      "indomitable",
+      "studied_attacks"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_14",
+    "class_id": "fighter",
+    "level": 14,
+    "proficiency_bonus": 5,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_15",
+    "class_id": "fighter",
+    "level": 15,
+    "proficiency_bonus": 5,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 5
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_16",
+    "class_id": "fighter",
+    "level": 16,
+    "proficiency_bonus": 5,
+    "features": [
+      "fighter_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 6
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_17",
+    "class_id": "fighter",
+    "level": 17,
+    "proficiency_bonus": 6,
+    "features": [
+      "action_surge",
+      "indomitable"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 6
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_18",
+    "class_id": "fighter",
+    "level": 18,
+    "proficiency_bonus": 6,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 6
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_19",
+    "class_id": "fighter",
+    "level": 19,
+    "proficiency_bonus": 6,
+    "features": [
+      "fighter_epic_boon"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 6
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "fighter_20",
+    "class_id": "fighter",
+    "level": 20,
+    "proficiency_bonus": 6,
+    "features": [
+      "three_extra_attacks"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "second_wind": 4,
+      "weapon_mastery": 6
+    },
+    "spell_slots": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "paladin_1",
+    "class_id": "paladin",
+    "level": 1,
+    "proficiency_bonus": 2,
+    "features": [
+      "lay_on_hands",
+      "paladin_spellcasting",
+      "paladin_weapon_mastery"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 2
+    },
+    "spell_slots": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_2",
+    "class_id": "paladin",
+    "level": 2,
+    "proficiency_bonus": 2,
+    "features": [
+      "paladin_fighting_style",
+      "paladins_smite"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 3
+    },
+    "spell_slots": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_3",
+    "class_id": "paladin",
+    "level": 3,
+    "proficiency_bonus": 2,
+    "features": [
+      "channel_divinity",
+      "divine_sense",
+      "paladin_subclass"
+    ],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 4,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_4",
+    "class_id": "paladin",
+    "level": 4,
+    "proficiency_bonus": 2,
+    "features": [
+      "paladin_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 5,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_5",
+    "class_id": "paladin",
+    "level": 5,
+    "proficiency_bonus": 3,
+    "features": [
+      "paladin_extra_attack",
+      "faithful_steed"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 6,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_6",
+    "class_id": "paladin",
+    "level": 6,
+    "proficiency_bonus": 3,
+    "features": [
+      "aura_of_protection"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 6,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_7",
+    "class_id": "paladin",
+    "level": 7,
+    "proficiency_bonus": 3,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 7,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      3,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_8",
+    "class_id": "paladin",
+    "level": 8,
+    "proficiency_bonus": 3,
+    "features": [
+      "paladin_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 7,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      3,
+      0,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_9",
+    "class_id": "paladin",
+    "level": 9,
+    "proficiency_bonus": 4,
+    "features": [
+      "abjure_foes"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 9,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      3,
+      2,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_10",
+    "class_id": "paladin",
+    "level": 10,
+    "proficiency_bonus": 4,
+    "features": [
+      "aura_of_courage"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 9,
+      "channel_divinity": 2
+    },
+    "spell_slots": [
+      4,
+      3,
+      2,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_11",
+    "class_id": "paladin",
+    "level": 11,
+    "proficiency_bonus": 4,
+    "features": [
+      "radiant_strikes"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 10,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_12",
+    "class_id": "paladin",
+    "level": 12,
+    "proficiency_bonus": 4,
+    "features": [
+      "paladin_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 10,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      0,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_13",
+    "class_id": "paladin",
+    "level": 13,
+    "proficiency_bonus": 5,
+    "features": [],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 11,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      1,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_14",
+    "class_id": "paladin",
+    "level": 14,
+    "proficiency_bonus": 5,
+    "features": [
+      "restoring_touch"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 11,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      1,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_15",
+    "class_id": "paladin",
+    "level": 15,
+    "proficiency_bonus": 5,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 12,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      2,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_16",
+    "class_id": "paladin",
+    "level": 16,
+    "proficiency_bonus": 5,
+    "features": [
+      "paladin_ability_score_improvement"
+    ],
+    "subclass_feature": false,
+    "asi": true,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 12,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      2,
+      0
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_17",
+    "class_id": "paladin",
+    "level": 17,
+    "proficiency_bonus": 6,
+    "features": [],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 14,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      3,
+      1
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_18",
+    "class_id": "paladin",
+    "level": 18,
+    "proficiency_bonus": 6,
+    "features": [
+      "aura_expansion"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 14,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      3,
+      1
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_19",
+    "class_id": "paladin",
+    "level": 19,
+    "proficiency_bonus": 6,
+    "features": [
+      "paladin_epic_boon"
+    ],
+    "subclass_feature": false,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 15,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      3,
+      2
+    ],
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "paladin_20",
+    "class_id": "paladin",
+    "level": 20,
+    "proficiency_bonus": 6,
+    "features": [],
+    "subclass_feature": true,
+    "asi": false,
+    "columns": {
+      "weapon_mastery": 2,
+      "prepared_spells": 15,
+      "channel_divinity": 3
+    },
+    "spell_slots": [
+      4,
+      3,
+      3,
+      3,
+      2
+    ],
+    "source": {
+      "page": 53
+    }
+  }
+]

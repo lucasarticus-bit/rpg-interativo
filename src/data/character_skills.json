@@ -1,0 +1,429 @@
+[
+  {
+    "id": "pc_paladin:lay_on_hands",
+    "character_id": "pc_paladin",
+    "skill_id": "lay_on_hands",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_paladin:paladin_spellcasting",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_spellcasting",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_paladin:paladin_weapon_mastery",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_weapon_mastery",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_paladin:paladin_fighting_style",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_fighting_style",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:paladins_smite",
+    "character_id": "pc_paladin",
+    "skill_id": "paladins_smite",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:channel_divinity",
+    "character_id": "pc_paladin",
+    "skill_id": "channel_divinity",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:divine_sense",
+    "character_id": "pc_paladin",
+    "skill_id": "divine_sense",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:paladin_subclass",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_subclass",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:paladin_ability_score_improvement",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_ability_score_improvement",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:paladin_extra_attack",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_extra_attack",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:faithful_steed",
+    "character_id": "pc_paladin",
+    "skill_id": "faithful_steed",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:aura_of_protection",
+    "character_id": "pc_paladin",
+    "skill_id": "aura_of_protection",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:abjure_foes",
+    "character_id": "pc_paladin",
+    "skill_id": "abjure_foes",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:aura_of_courage",
+    "character_id": "pc_paladin",
+    "skill_id": "aura_of_courage",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:radiant_strikes",
+    "character_id": "pc_paladin",
+    "skill_id": "radiant_strikes",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:restoring_touch",
+    "character_id": "pc_paladin",
+    "skill_id": "restoring_touch",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:aura_expansion",
+    "character_id": "pc_paladin",
+    "skill_id": "aura_expansion",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:paladin_epic_boon",
+    "character_id": "pc_paladin",
+    "skill_id": "paladin_epic_boon",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:oath_of_devotion_spells",
+    "character_id": "pc_paladin",
+    "skill_id": "oath_of_devotion_spells",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:sacred_weapon",
+    "character_id": "pc_paladin",
+    "skill_id": "sacred_weapon",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:aura_of_devotion",
+    "character_id": "pc_paladin",
+    "skill_id": "aura_of_devotion",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:smite_of_protection",
+    "character_id": "pc_paladin",
+    "skill_id": "smite_of_protection",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:holy_nimbus",
+    "character_id": "pc_paladin",
+    "skill_id": "holy_nimbus",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_paladin:resourceful",
+    "character_id": "pc_paladin",
+    "skill_id": "resourceful",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_paladin:skillful",
+    "character_id": "pc_paladin",
+    "skill_id": "skillful",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_paladin:versatile",
+    "character_id": "pc_paladin",
+    "skill_id": "versatile",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:fighter_fighting_style",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_fighting_style",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:second_wind",
+    "character_id": "pc_fighter",
+    "skill_id": "second_wind",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:fighter_weapon_mastery",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_weapon_mastery",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:action_surge",
+    "character_id": "pc_fighter",
+    "skill_id": "action_surge",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:tactical_mind",
+    "character_id": "pc_fighter",
+    "skill_id": "tactical_mind",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:fighter_subclass",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_subclass",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:fighter_ability_score_improvement",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_ability_score_improvement",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:fighter_extra_attack",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_extra_attack",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:tactical_shift",
+    "character_id": "pc_fighter",
+    "skill_id": "tactical_shift",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:indomitable",
+    "character_id": "pc_fighter",
+    "skill_id": "indomitable",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:tactical_master",
+    "character_id": "pc_fighter",
+    "skill_id": "tactical_master",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:two_extra_attacks",
+    "character_id": "pc_fighter",
+    "skill_id": "two_extra_attacks",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:studied_attacks",
+    "character_id": "pc_fighter",
+    "skill_id": "studied_attacks",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:fighter_epic_boon",
+    "character_id": "pc_fighter",
+    "skill_id": "fighter_epic_boon",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:three_extra_attacks",
+    "character_id": "pc_fighter",
+    "skill_id": "three_extra_attacks",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:improved_critical",
+    "character_id": "pc_fighter",
+    "skill_id": "improved_critical",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:remarkable_athlete",
+    "character_id": "pc_fighter",
+    "skill_id": "remarkable_athlete",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:additional_fighting_style",
+    "character_id": "pc_fighter",
+    "skill_id": "additional_fighting_style",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:heroic_warrior",
+    "character_id": "pc_fighter",
+    "skill_id": "heroic_warrior",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:superior_critical",
+    "character_id": "pc_fighter",
+    "skill_id": "superior_critical",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:survivor",
+    "character_id": "pc_fighter",
+    "skill_id": "survivor",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "pc_fighter:draconic_ancestry",
+    "character_id": "pc_fighter",
+    "skill_id": "draconic_ancestry",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:breath_weapon",
+    "character_id": "pc_fighter",
+    "skill_id": "breath_weapon",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:draconic_resistance",
+    "character_id": "pc_fighter",
+    "skill_id": "draconic_resistance",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:dragonborn_darkvision",
+    "character_id": "pc_fighter",
+    "skill_id": "dragonborn_darkvision",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "pc_fighter:draconic_flight",
+    "character_id": "pc_fighter",
+    "skill_id": "draconic_flight",
+    "unlocked": false,
+    "equipped": false
+  },
+  {
+    "id": "npc_orc:pack_tactics",
+    "character_id": "npc_orc",
+    "skill_id": "pack_tactics",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc:adrenaline_rush",
+    "character_id": "npc_orc",
+    "skill_id": "adrenaline_rush",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc:relentless_endurance",
+    "character_id": "npc_orc",
+    "skill_id": "relentless_endurance",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc:orc_darkvision",
+    "character_id": "npc_orc",
+    "skill_id": "orc_darkvision",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc_veteran:multiattack",
+    "character_id": "npc_orc_veteran",
+    "skill_id": "multiattack",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc_veteran:parry",
+    "character_id": "npc_orc_veteran",
+    "skill_id": "parry",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc_veteran:adrenaline_rush",
+    "character_id": "npc_orc_veteran",
+    "skill_id": "adrenaline_rush",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc_veteran:relentless_endurance",
+    "character_id": "npc_orc_veteran",
+    "skill_id": "relentless_endurance",
+    "unlocked": true,
+    "equipped": true
+  },
+  {
+    "id": "npc_orc_veteran:orc_darkvision",
+    "character_id": "npc_orc_veteran",
+    "skill_id": "orc_darkvision",
+    "unlocked": true,
+    "equipped": true
+  }
+]

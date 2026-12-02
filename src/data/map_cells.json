@@ -1,0 +1,172 @@
+[
+  {
+    "id": "ruined_courtyard_5_1",
+    "map_id": "ruined_courtyard",
+    "x": 5,
+    "y": 1,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_3_2",
+    "map_id": "ruined_courtyard",
+    "x": 3,
+    "y": 2,
+    "terrain": "half_cover",
+    "source": {
+      "page": 15
+    }
+  },
+  {
+    "id": "ruined_courtyard_5_2",
+    "map_id": "ruined_courtyard",
+    "x": 5,
+    "y": 2,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_7_2",
+    "map_id": "ruined_courtyard",
+    "x": 7,
+    "y": 2,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_8_2",
+    "map_id": "ruined_courtyard",
+    "x": 8,
+    "y": 2,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_5_3",
+    "map_id": "ruined_courtyard",
+    "x": 5,
+    "y": 3,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_8_3",
+    "map_id": "ruined_courtyard",
+    "x": 8,
+    "y": 3,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_4_4",
+    "map_id": "ruined_courtyard",
+    "x": 4,
+    "y": 4,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_7_4",
+    "map_id": "ruined_courtyard",
+    "x": 7,
+    "y": 4,
+    "terrain": "three_quarters_cover",
+    "source": {
+      "page": 15
+    }
+  },
+  {
+    "id": "ruined_courtyard_4_5",
+    "map_id": "ruined_courtyard",
+    "x": 4,
+    "y": 5,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_5_5",
+    "map_id": "ruined_courtyard",
+    "x": 5,
+    "y": 5,
+    "terrain": "difficult",
+    "source": {
+      "page": 14
+    }
+  },
+  {
+    "id": "ruined_courtyard_9_5",
+    "map_id": "ruined_courtyard",
+    "x": 9,
+    "y": 5,
+    "terrain": "half_cover",
+    "source": {
+      "page": 15
+    }
+  },
+  {
+    "id": "ruined_courtyard_7_6",
+    "map_id": "ruined_courtyard",
+    "x": 7,
+    "y": 6,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_8_6",
+    "map_id": "ruined_courtyard",
+    "x": 8,
+    "y": 6,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_3_7",
+    "map_id": "ruined_courtyard",
+    "x": 3,
+    "y": 7,
+    "terrain": "half_cover",
+    "source": {
+      "page": 15
+    }
+  },
+  {
+    "id": "ruined_courtyard_7_7",
+    "map_id": "ruined_courtyard",
+    "x": 7,
+    "y": 7,
+    "terrain": "wall",
+    "source": {
+      "page": 13
+    }
+  },
+  {
+    "id": "ruined_courtyard_6_8",
+    "map_id": "ruined_courtyard",
+    "x": 6,
+    "y": 8,
+    "terrain": "three_quarters_cover",
+    "source": {
+      "page": 15
+    }
+  }
+]

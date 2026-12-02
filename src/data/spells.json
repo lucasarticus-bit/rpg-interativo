@@ -1,0 +1,2413 @@
+[
+  {
+    "id": "guidance",
+    "name": "Orientação",
+    "name_en": "Guidance",
+    "description": "Toque uma criatura voluntária e escolha uma perícia: até o fim da magia, ela soma 1d4 aos testes de atributo com essa perícia.",
+    "spell_level": 0,
+    "required_level": 1,
+    "class_id": "cleric",
+    "classes": [
+      "cleric",
+      "druid"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "ally",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "check_bonus_die",
+        "die": "1d4"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 138
+    }
+  },
+  {
+    "id": "sacred_flame",
+    "name": "Chama Sagrada",
+    "name_en": "Sacred Flame",
+    "description": "Radiância desce sobre uma criatura visível: resistência de Destreza ou 1d8 de dano radiante. Meia cobertura e três quartos não ajudam. O dano sobe nos níveis de personagem 5, 11 e 17.",
+    "spell_level": 0,
+    "required_level": 1,
+    "class_id": "cleric",
+    "classes": [
+      "cleric"
+    ],
+    "school": "evocation",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": {
+      "ability": "dexterity",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "material": null,
+    "damage": "1d8",
+    "damage_dice": "1d8",
+    "damage_type": "radiant",
+    "scaling": [
+      {
+        "level": 1,
+        "damage_dice": "1d8"
+      },
+      {
+        "level": 5,
+        "damage_dice": "2d8"
+      },
+      {
+        "level": 11,
+        "damage_dice": "3d8"
+      },
+      {
+        "level": 17,
+        "damage_dice": "4d8"
+      }
+    ],
+    "effects": [
+      {
+        "type": "save_damage",
+        "ignore_cover": true
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 159
+    },
+    "scaling_basis": "character"
+  },
+  {
+    "id": "bless",
+    "name": "Bênção",
+    "name_en": "Bless",
+    "description": "Até três criaturas no alcance somam 1d4 às jogadas de ataque e resistências. Um alvo adicional por círculo de espaço acima do 1º. Exige um Símbolo Sagrado de 5+ PO.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "enchantment",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 3,
+      "per_slot": 1
+    },
+    "attack": false,
+    "save": null,
+    "material": {
+      "item_id": "holy_symbol",
+      "consumed": false
+    },
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "bonus_die",
+        "die": "1d4",
+        "applies_to": [
+          "attack",
+          "save"
+        ]
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 113
+    },
+    "material_note": "Símbolo Sagrado de 5+ PO."
+  },
+  {
+    "id": "command",
+    "name": "Comando",
+    "name_en": "Command",
+    "description": "Uma ordem de uma palavra a uma criatura visível: resistência de Sabedoria ou ela cumpre a ordem no próximo turno (Aproxime-se, Largue, Fuja, Deite-se ou Pare). Uma criatura adicional por círculo acima do 1º.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "paladin"
+    ],
+    "school": "enchantment",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 1
+    },
+    "attack": false,
+    "save": {
+      "ability": "wisdom",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "command",
+        "options": [
+          "approach",
+          "flee",
+          "grovel",
+          "halt"
+        ],
+        "log_only_options": [
+          "drop"
+        ]
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "Deite-se e Pare completos; Aproxime-se e Fuja seguem caminho automático. A ordem Largue, quando oferecida, apenas encerra o turno e é registrada, sem desarmar.",
+    "ritual": false,
+    "source": {
+      "page": 116
+    }
+  },
+  {
+    "id": "cure_wounds",
+    "name": "Curar Ferimentos",
+    "name_en": "Cure Wounds",
+    "description": "A criatura tocada recupera 2d8 + modificador de conjuração em PV. +2d8 por círculo de espaço acima do 1º.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "2d8",
+        "bonus": "spell_mod",
+        "per_slot_dice": "2d8"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 121
+    }
+  },
+  {
+    "id": "detect_evil_and_good",
+    "name": "Detectar o Bem e o Mal",
+    "name_en": "Detect Evil and Good",
+    "description": "Percebe a localização de Aberrações, Celestiais, Elementais, Feéricos, Ínferos e Mortos-vivos a até 30 ft, e a presença de Consagrar (Hallow).",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 123
+    }
+  },
+  {
+    "id": "detect_magic",
+    "name": "Detectar Magia",
+    "name_en": "Detect Magic",
+    "description": "Percebe efeitos mágicos a até 30 ft; com a ação de Magia vê a aura e descobre a escola.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": true,
+    "source": {
+      "page": 123
+    }
+  },
+  {
+    "id": "detect_poison_and_disease",
+    "name": "Detectar Veneno e Doença",
+    "name_en": "Detect Poison and Disease",
+    "description": "Percebe venenos, criaturas venenosas e contágios mágicos a até 30 ft e identifica cada tipo.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": true,
+    "source": {
+      "page": 123
+    },
+    "material_note": "Uma folha de teixo."
+  },
+  {
+    "id": "divine_favor",
+    "name": "Favor Divino",
+    "name_en": "Divine Favor",
+    "description": "Até o fim da magia, seus ataques com armas causam 1d4 de dano radiante extra ao acertar. Não usa Concentração.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "paladin"
+    ],
+    "school": "transmutation",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": false,
+      "label": "1 minuto"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": "1d4",
+    "damage_dice": "1d4",
+    "damage_type": "radiant",
+    "scaling": [],
+    "effects": [
+      {
+        "type": "extra_damage",
+        "dice": "1d4",
+        "damage_type": "radiant",
+        "on": "weapon_hit"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 125
+    }
+  },
+  {
+    "id": "divine_smite",
+    "name": "Destruição Divina",
+    "name_en": "Divine Smite",
+    "description": "Ação Bônus logo após acertar com arma corpo a corpo ou Ataque Desarmado: o alvo sofre 2d8 radiante extra, +1d8 se for Ínfero ou Morto-vivo. +1d8 por círculo acima do 1º.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "paladin"
+    ],
+    "school": "evocation",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": "melee_hit"
+    },
+    "range": "self",
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": "2d8",
+    "damage_dice": "2d8",
+    "damage_type": "radiant",
+    "scaling": [],
+    "effects": [
+      {
+        "type": "extra_damage",
+        "dice": "2d8",
+        "damage_type": "radiant",
+        "on": "this_hit",
+        "per_slot_dice": "1d8",
+        "vs": {
+          "creature_types": [
+            "fiend",
+            "undead"
+          ],
+          "dice": "1d8"
+        }
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 125
+    }
+  },
+  {
+    "id": "heroism",
+    "name": "Heroísmo",
+    "name_en": "Heroism",
+    "description": "Uma criatura voluntária tocada fica imune a Amedrontado e ganha PV temporários iguais ao seu modificador de conjuração no início de cada turno dela. Um alvo adicional por círculo acima do 1º.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "paladin"
+    ],
+    "school": "enchantment",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "ally",
+      "count": 1,
+      "per_slot": 1
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "condition_immunity",
+        "condition": "frightened"
+      },
+      {
+        "type": "temp_hp_each_turn",
+        "value": "spell_mod"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 140
+    }
+  },
+  {
+    "id": "protection_from_evil_and_good",
+    "name": "Proteção contra o Bem e o Mal",
+    "name_en": "Protection from Evil and Good",
+    "description": "Protege uma criatura voluntária contra Aberrações, Celestiais, Elementais, Feéricos, Ínferos e Mortos-vivos: eles atacam com Desvantagem e não podem possuí-la, enfeitiçá-la ou amedrontá-la. Consome um frasco de Água Benta.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin",
+      "warlock",
+      "wizard"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "ally",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": {
+      "item_id": "holy_water",
+      "consumed": true
+    },
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "attackers_disadvantage",
+        "creature_types": [
+          "aberration",
+          "celestial",
+          "elemental",
+          "fey",
+          "fiend",
+          "undead"
+        ]
+      },
+      {
+        "type": "condition_immunity",
+        "condition": "charmed",
+        "vs_creature_types": [
+          "aberration",
+          "celestial",
+          "elemental",
+          "fey",
+          "fiend",
+          "undead"
+        ]
+      },
+      {
+        "type": "condition_immunity",
+        "condition": "frightened",
+        "vs_creature_types": [
+          "aberration",
+          "celestial",
+          "elemental",
+          "fey",
+          "fiend",
+          "undead"
+        ]
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "Possessão e novas resistências contra efeitos já ativos não são modeladas.",
+    "ritual": false,
+    "source": {
+      "page": 157
+    },
+    "material_note": "Frasco de Água Benta de 25+ PO, consumido."
+  },
+  {
+    "id": "purify_food_and_drink",
+    "name": "Purificar Alimentos e Bebidas",
+    "name_en": "Purify Food and Drink",
+    "description": "Remove veneno e podridão de comida e bebida não mágicas em uma Esfera de 5 ft de raio.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin"
+    ],
+    "school": "transmutation",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 10,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": true,
+    "source": {
+      "page": 157
+    }
+  },
+  {
+    "id": "searing_smite",
+    "name": "Destruição Cauterizante",
+    "name_en": "Searing Smite",
+    "description": "Ação Bônus logo após acertar: 1d6 de fogo extra. No início de cada turno, o alvo sofre 1d6 de fogo e depois faz resistência de Constituição, encerrando a magia em um sucesso. Todo o dano aumenta 1d6 por círculo acima do 1º.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "paladin"
+    ],
+    "school": "evocation",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": "melee_hit"
+    },
+    "range": "self",
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": false,
+      "label": "1 minuto"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": "1d6",
+    "damage_dice": "1d6",
+    "damage_type": "fire",
+    "scaling": [],
+    "effects": [
+      {
+        "type": "extra_damage",
+        "dice": "1d6",
+        "damage_type": "fire",
+        "on": "this_hit",
+        "per_slot_dice": "1d6"
+      },
+      {
+        "type": "ongoing_damage",
+        "dice": "1d6",
+        "damage_type": "fire",
+        "per_slot_dice": "1d6",
+        "save": {
+          "ability": "constitution",
+          "dc": "spell_dc"
+        },
+        "timing": "turn_start"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 160
+    }
+  },
+  {
+    "id": "shield_of_faith",
+    "name": "Escudo da Fé",
+    "name_en": "Shield of Faith",
+    "description": "Uma criatura no alcance ganha +2 na CA pela duração.",
+    "spell_level": 1,
+    "required_level": 1,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "ac_bonus",
+        "value": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 162
+    },
+    "material_note": "Um pergaminho de oração."
+  },
+  {
+    "id": "aid",
+    "name": "Auxílio",
+    "name_en": "Aid",
+    "description": "Até três criaturas têm o máximo de PV e os PV atuais aumentados em 5 pela duração. +5 por círculo acima do 2º.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "8 horas"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 3,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "hp_max_increase",
+        "value": 5,
+        "per_slot": 5
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 107
+    },
+    "material_note": "Uma tira de pano branco."
+  },
+  {
+    "id": "find_steed",
+    "name": "Convocar Montaria",
+    "name_en": "Find Steed",
+    "description": "Invoca uma montaria sobrenatural leal (Celestial, Feérica ou Ínfera) em um espaço livre no alcance.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "paladin"
+    ],
+    "school": "conjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Montarias estão fora do MVP.",
+    "ritual": false,
+    "source": {
+      "page": 130
+    }
+  },
+  {
+    "id": "gentle_repose",
+    "name": "Repouso Tranquilo",
+    "name_en": "Gentle Repose",
+    "description": "Protege restos mortais da decomposição e de se tornarem Mortos-vivos.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin",
+      "wizard"
+    ],
+    "school": "necromancy",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "10 dias"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": true,
+    "source": {
+      "page": 135
+    },
+    "material_note": "2 peças de cobre, consumidas."
+  },
+  {
+    "id": "lesser_restoration",
+    "name": "Restauração Menor",
+    "name_en": "Lesser Restoration",
+    "description": "Toque uma criatura e encerre uma condição: Cego, Surdo, Paralisado ou Envenenado.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [
+      {
+        "type": "remove_condition",
+        "conditions": [
+          "blinded",
+          "deafened",
+          "paralyzed",
+          "poisoned"
+        ],
+        "count": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 144
+    }
+  },
+  {
+    "id": "locate_object",
+    "name": "Localizar Objeto",
+    "name_en": "Locate Object",
+    "description": "Sente a direção de um objeto conhecido a até 1.000 ft.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "wizard"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 145
+    },
+    "material_note": "Um graveto bifurcado."
+  },
+  {
+    "id": "magic_weapon",
+    "name": "Arma Mágica",
+    "name_en": "Magic Weapon",
+    "description": "Uma arma não mágica tocada torna-se mágica com +1 no ataque e no dano (+2 com espaço de 3º a 5º círculo, +3 com 6º ou mais).",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "paladin",
+      "ranger",
+      "sorcerer",
+      "wizard"
+    ],
+    "school": "transmutation",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 146
+    }
+  },
+  {
+    "id": "prayer_of_healing",
+    "name": "Oração de Cura",
+    "name_en": "Prayer of Healing",
+    "description": "Até cinco criaturas ganham os benefícios de um Descanso Curto e recuperam 2d8 PV (+1d8 por círculo acima do 2º). Uma vez por Descanso Longo para cada criatura.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "long",
+      "trigger": null,
+      "label": "10 minutos"
+    },
+    "range": 30,
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 5,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 154
+    }
+  },
+  {
+    "id": "protection_from_poison",
+    "name": "Proteção contra Veneno",
+    "name_en": "Protection from Poison",
+    "description": "Encerra Envenenado; pela duração, o alvo tem Vantagem em resistências contra essa condição e Resistência a dano de veneno.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 157
+    }
+  },
+  {
+    "id": "shining_smite",
+    "name": "Destruição Reluzente",
+    "name_en": "Shining Smite",
+    "description": "Ação Bônus logo após acertar: 2d6 radiante extra. Pela duração, o alvo brilha, ataques contra ele têm Vantagem e ele não se beneficia de Invisível. +1d6 por círculo acima do 2º.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "paladin"
+    ],
+    "school": "transmutation",
+    "casting_time": {
+      "type": "bonus_action",
+      "trigger": "melee_hit"
+    },
+    "range": "self",
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": "2d6",
+    "damage_dice": "2d6",
+    "damage_type": "radiant",
+    "scaling": [],
+    "effects": [
+      {
+        "type": "extra_damage",
+        "dice": "2d6",
+        "damage_type": "radiant",
+        "on": "this_hit",
+        "per_slot_dice": "1d6"
+      },
+      {
+        "type": "grant_advantage_against"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "ritual": false,
+    "source": {
+      "page": 162
+    }
+  },
+  {
+    "id": "warding_bond",
+    "name": "Vínculo Protetor",
+    "name_en": "Warding Bond",
+    "description": "Liga você a outra criatura voluntária: a até 60 ft ela tem +1 na CA e resistências e Resistência a todo dano, e você sofre o mesmo dano que ela.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "ally",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 173
+    },
+    "material_note": "Dois anéis de platina de 50+ PO cada."
+  },
+  {
+    "id": "zone_of_truth",
+    "name": "Zona da Verdade",
+    "name_en": "Zone of Truth",
+    "description": "Esfera de 15 ft de raio: resistência de Carisma ou a criatura não consegue mentir deliberadamente nela.",
+    "spell_level": 2,
+    "required_level": 5,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "paladin"
+    ],
+    "school": "enchantment",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": false,
+      "label": "10 minutos"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": {
+      "ability": "charisma",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 175
+    }
+  },
+  {
+    "id": "beacon_of_hope",
+    "name": "Sinal de Esperança",
+    "name_en": "Beacon of Hope",
+    "description": "Os alvos têm Vantagem em resistências de Sabedoria e testes contra a morte e recuperam o máximo possível em curas. Magia do Juramento de Devoção.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "cleric",
+    "classes": [
+      "cleric"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 112
+    }
+  },
+  {
+    "id": "create_food_and_water",
+    "name": "Criar Alimentos e Água",
+    "name_en": "Create Food and Water",
+    "description": "Cria 45 libras de comida e 30 galões de água no alcance.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "conjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 120
+    }
+  },
+  {
+    "id": "daylight",
+    "name": "Luz do Dia",
+    "name_en": "Daylight",
+    "description": "Luz solar preenche uma Esfera de 60 ft de raio e dissipa Escuridão mágica de 3º círculo ou menor.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "sorcerer"
+    ],
+    "school": "evocation",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 122
+    }
+  },
+  {
+    "id": "dispel_magic",
+    "name": "Dissipar Magia",
+    "name_en": "Dispel Magic",
+    "description": "Encerra magias de 3º círculo ou menor no alvo; para as superiores, exige um teste de atributo de conjuração (CD 10 + círculo).",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 120,
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 124
+    }
+  },
+  {
+    "id": "magic_circle",
+    "name": "Círculo Mágico",
+    "name_en": "Magic Circle",
+    "description": "Cilindro que repele ou aprisiona tipos de criaturas escolhidos.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin",
+      "warlock",
+      "wizard"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "long",
+      "trigger": null,
+      "label": "1 minuto"
+    },
+    "range": 10,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 145
+    },
+    "material_note": "Sal e pó de prata de 100+ PO, consumidos."
+  },
+  {
+    "id": "remove_curse",
+    "name": "Remover Maldição",
+    "name_en": "Remove Curse",
+    "description": "Encerra maldições em uma criatura ou objeto; em item amaldiçoado, rompe a sintonização.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin",
+      "warlock",
+      "wizard"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 158
+    }
+  },
+  {
+    "id": "revivify",
+    "name": "Revivificar",
+    "name_en": "Revivify",
+    "description": "Revive com 1 PV uma criatura morta há no máximo 1 minuto.",
+    "spell_level": 3,
+    "required_level": 9,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "necromancy",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 159
+    },
+    "material_note": "Diamante de 300+ PO, consumido."
+  },
+  {
+    "id": "aura_of_life",
+    "name": "Aura de Vida",
+    "name_en": "Aura of Life",
+    "description": "Emanação de 30 ft: aliados resistem a dano necrótico, não têm o máximo de PV reduzido e, com 0 PV, recuperam 1 PV ao começar o turno nela.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": 100,
+      "concentration": true,
+      "label": "Concentração, até 10 minutos"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 111
+    }
+  },
+  {
+    "id": "banishment",
+    "name": "Banimento",
+    "name_en": "Banishment",
+    "description": "Resistência de Carisma ou o alvo é transportado a um semiplano e fica Incapacitado pela duração.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin",
+      "sorcerer",
+      "warlock",
+      "wizard"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 1
+    },
+    "attack": false,
+    "save": {
+      "ability": "charisma",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 112
+    },
+    "material_note": "Um pentagrama."
+  },
+  {
+    "id": "death_ward",
+    "name": "Proteção contra a Morte",
+    "name_en": "Death Ward",
+    "description": "Na primeira vez que cairia a 0 PV, o alvo fica com 1 PV e a magia termina; também anula um efeito de morte instantânea.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "8 horas"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 122
+    }
+  },
+  {
+    "id": "freedom_of_movement",
+    "name": "Movimentação Livre",
+    "name_en": "Freedom of Movement",
+    "description": "O alvo ignora Terreno Difícil, não tem o Deslocamento reduzido por magia nem pode ser paralisado ou contido magicamente. Magia do Juramento de Devoção.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "cleric",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "1 hora"
+    },
+    "targets": {
+      "kind": "ally",
+      "count": 1,
+      "per_slot": 1
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 134
+    },
+    "material_note": "Uma tira de couro."
+  },
+  {
+    "id": "guardian_of_faith",
+    "name": "Guardião da Fé",
+    "name_en": "Guardian of Faith",
+    "description": "Um guardião espectral causa 20 de dano radiante (metade com resistência de Destreza) a inimigos próximos, sumindo após 60 de dano. Magia do Juramento de Devoção.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "cleric",
+    "classes": [
+      "cleric"
+    ],
+    "school": "conjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 30,
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "8 horas"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": {
+      "ability": "dexterity",
+      "dc": "spell_dc",
+      "on_success": "half"
+    },
+    "material": null,
+    "damage": "20",
+    "damage_dice": null,
+    "damage_type": "radiant",
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 137
+    }
+  },
+  {
+    "id": "locate_creature",
+    "name": "Localizar Criatura",
+    "name_en": "Locate Creature",
+    "description": "Sente a direção de uma criatura conhecida a até 1.000 ft.",
+    "spell_level": 4,
+    "required_level": 13,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger",
+      "wizard"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": true,
+      "label": "Concentração, até 1 hora"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 145
+    },
+    "material_note": "Pelo de um cão de caça."
+  },
+  {
+    "id": "commune",
+    "name": "Comunhão",
+    "name_en": "Commune",
+    "description": "Faz até três perguntas de sim ou não a uma divindade. Magia do Juramento de Devoção.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "cleric",
+    "classes": [
+      "cleric"
+    ],
+    "school": "divination",
+    "casting_time": {
+      "type": "long",
+      "trigger": null,
+      "label": "1 minuto"
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": false,
+      "label": "1 minuto"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": true,
+    "source": {
+      "page": 116
+    },
+    "material_note": "Incenso."
+  },
+  {
+    "id": "dispel_evil_and_good",
+    "name": "Dissipar o Bem e o Mal",
+    "name_en": "Dispel Evil and Good",
+    "description": "Celestiais, Elementais, Feéricos, Ínferos e Mortos-vivos atacam você com Desvantagem; pode quebrar encantamentos ou expulsar uma criatura desses tipos.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "paladin",
+    "classes": [
+      "cleric",
+      "paladin"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "self",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 10,
+      "concentration": true,
+      "label": "Concentração, até 1 minuto"
+    },
+    "targets": {
+      "kind": "self",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 124
+    },
+    "material_note": "Pó de prata e ferro."
+  },
+  {
+    "id": "flame_strike",
+    "name": "Golpe de Chamas",
+    "name_en": "Flame Strike",
+    "description": "Coluna em Cilindro de 10 ft de raio: resistência de Destreza ou 5d6 de fogo e 5d6 radiante (metade no sucesso). Magia do Juramento de Devoção.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "cleric",
+    "classes": [
+      "cleric"
+    ],
+    "school": "evocation",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": 60,
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 0,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": {
+      "ability": "dexterity",
+      "dc": "spell_dc",
+      "on_success": "half"
+    },
+    "material": null,
+    "damage": "5d6 + 5d6",
+    "damage_dice": "5d6",
+    "damage_type": "fire",
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 132
+    },
+    "material_note": "Uma pitada de enxofre."
+  },
+  {
+    "id": "geas",
+    "name": "Missão",
+    "name_en": "Geas",
+    "description": "Resistência de Sabedoria ou a criatura fica Enfeitiçada e sofre 5d10 psíquico se agir contra a ordem.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "wizard"
+    ],
+    "school": "enchantment",
+    "casting_time": {
+      "type": "long",
+      "trigger": null,
+      "label": "1 minuto"
+    },
+    "range": 60,
+    "components": [
+      "V"
+    ],
+    "duration": {
+      "rounds": null,
+      "concentration": false,
+      "label": "30 dias"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": {
+      "ability": "wisdom",
+      "dc": "spell_dc",
+      "on_success": "none"
+    },
+    "material": null,
+    "damage": "5d10",
+    "damage_dice": "5d10",
+    "damage_type": "psychic",
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 135
+    }
+  },
+  {
+    "id": "greater_restoration",
+    "name": "Restauração Maior",
+    "name_en": "Greater Restoration",
+    "description": "Remove um nível de Exaustão, Enfeitiçado ou Petrificado, uma maldição ou uma redução de atributo ou de PV máximo.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "druid",
+      "paladin",
+      "ranger"
+    ],
+    "school": "abjuration",
+    "casting_time": {
+      "type": "action",
+      "trigger": null
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 137
+    },
+    "material_note": "Pó de diamante de 100+ PO, consumido."
+  },
+  {
+    "id": "raise_dead",
+    "name": "Reviver os Mortos",
+    "name_en": "Raise Dead",
+    "description": "Revive com 1 PV uma criatura morta há até 10 dias, que sofre penalidade nos testes de d20 reduzida a cada Descanso Longo.",
+    "spell_level": 5,
+    "required_level": 17,
+    "class_id": "paladin",
+    "classes": [
+      "bard",
+      "cleric",
+      "paladin"
+    ],
+    "school": "necromancy",
+    "casting_time": {
+      "type": "long",
+      "trigger": null,
+      "label": "1 hora"
+    },
+    "range": "touch",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "duration": {
+      "rounds": 0,
+      "concentration": false,
+      "label": "Instantânea"
+    },
+    "targets": {
+      "kind": "creature",
+      "count": 1,
+      "per_slot": 0
+    },
+    "attack": false,
+    "save": null,
+    "material": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "scaling": [],
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Somente consulta: sem automação neste MVP.",
+    "ritual": false,
+    "source": {
+      "page": 157
+    },
+    "material_note": "Diamante de 500+ PO, consumido."
+  }
+]

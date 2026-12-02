@@ -1,0 +1,6057 @@
+{
+ "pc_paladin": {
+  "id": "pc_paladin",
+  "name": "Aldric Valmonte",
+  "controller": "player",
+  "is_npc": false,
+  "level": 1,
+  "experience": 0,
+  "next_level_xp": 300,
+  "cr": null,
+  "xp": null,
+  "portrait": null,
+  "race": {
+   "id": "human",
+   "name": "Humano",
+   "ancestry": null
+  },
+  "class": {
+   "id": "paladin",
+   "name": "Paladino",
+   "hit_die": 10
+  },
+  "subclass": null,
+  "background": {
+   "id": "acolyte",
+   "name": "Acólito"
+  },
+  "npc_template_id": null,
+  "creature_type": "humanoid",
+  "size": "medium",
+  "darkvision": 0,
+  "proficiency_bonus": 2,
+  "abilities": {
+   "strength": {
+    "score": 15,
+    "mod": 2,
+    "save": 2,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Força",
+      "value": 2
+     }
+    ]
+   },
+   "dexterity": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Destreza",
+      "value": 0
+     }
+    ]
+   },
+   "constitution": {
+    "score": 13,
+    "mod": 1,
+    "save": 1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Constituição",
+      "value": 1
+     }
+    ]
+   },
+   "intelligence": {
+    "score": 8,
+    "mod": -1,
+    "save": -1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Inteligência",
+      "value": -1
+     }
+    ]
+   },
+   "wisdom": {
+    "score": 13,
+    "mod": 1,
+    "save": 3,
+    "save_proficient": true,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Sabedoria",
+      "value": 1
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   "charisma": {
+    "score": 16,
+    "mod": 3,
+    "save": 5,
+    "save_proficient": true,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Carisma",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   }
+  },
+  "checks": {
+   "acrobatics": {
+    "name": "Acrobacia",
+    "ability": "dexterity",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "animal_handling": {
+    "name": "Adestrar Animais",
+    "ability": "wisdom",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "arcana": {
+    "name": "Arcanismo",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "athletics": {
+    "name": "Atletismo",
+    "ability": "strength",
+    "mod": 4,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "deception": {
+    "name": "Enganação",
+    "ability": "charisma",
+    "mod": 3,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "history": {
+    "name": "História",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "insight": {
+    "name": "Intuição",
+    "ability": "wisdom",
+    "mod": 3,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "intimidation": {
+    "name": "Intimidação",
+    "ability": "charisma",
+    "mod": 5,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "investigation": {
+    "name": "Investigação",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "medicine": {
+    "name": "Medicina",
+    "ability": "wisdom",
+    "mod": 3,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "nature": {
+    "name": "Natureza",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "perception": {
+    "name": "Percepção",
+    "ability": "wisdom",
+    "mod": 3,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "performance": {
+    "name": "Atuação",
+    "ability": "charisma",
+    "mod": 3,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "persuasion": {
+    "name": "Persuasão",
+    "ability": "charisma",
+    "mod": 5,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "religion": {
+    "name": "Religião",
+    "ability": "intelligence",
+    "mod": 1,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "sleight_of_hand": {
+    "name": "Prestidigitação",
+    "ability": "dexterity",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "stealth": {
+    "name": "Furtividade",
+    "ability": "dexterity",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": true,
+    "disadvantage_reasons": [
+     "Cota de malha"
+    ]
+   },
+   "survival": {
+    "name": "Sobrevivência",
+    "ability": "wisdom",
+    "mod": 3,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   }
+  },
+  "passive_perception": 13,
+  "hp": {
+   "current": 11,
+   "max": 11,
+   "temp": 0
+  },
+  "hit_dice": {
+   "die": 10,
+   "max": 1,
+   "current": 1
+  },
+  "status": "ok",
+  "death_saves": {
+   "successes": 0,
+   "failures": 0
+  },
+  "ac": {
+   "value": 18,
+   "breakdown": [
+    {
+     "label": "Cota de malha",
+     "value": 16
+    },
+    {
+     "label": "Escudo",
+     "value": 2
+    }
+   ]
+  },
+  "initiative": {
+   "mod": 0,
+   "advantage": false,
+   "disadvantage": false,
+   "breakdown": [
+    {
+     "label": "Modificador de Destreza",
+     "value": 0
+    }
+   ]
+  },
+  "speed": {
+   "value": 30,
+   "squares": 6,
+   "breakdown": [
+    {
+     "label": "Espécie: Humano",
+     "value": 30
+    }
+   ]
+  },
+  "resistances": [],
+  "immunities": [],
+  "vulnerabilities": [],
+  "condition_immunities": [],
+  "armor_penalty": false,
+  "attacks_per_action": 1,
+  "crit_range": 20,
+  "weapon_masteries": [
+   "longsword",
+   "javelin"
+  ],
+  "attacks": [
+   {
+    "id": "pc_paladin:longsword",
+    "inventory_id": "pc_paladin:longsword",
+    "item_id": "longsword",
+    "name": "Espada longa",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": "1d8",
+      "bonus": 2,
+      "type": "slashing"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [
+     "versatile"
+    ],
+    "mastery": "sap",
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": "1d10",
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": true,
+    "slot": "main_hand",
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "pc_paladin:javelin",
+    "inventory_id": "pc_paladin:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": "1d6",
+      "bonus": 2,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 30,
+     "long": 120
+    },
+    "thrown": true,
+    "properties": [
+     "thrown"
+    ],
+    "mastery": "slow",
+    "two_handed": false,
+    "quantity": 6,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "unarmed",
+    "inventory_id": null,
+    "item_id": null,
+    "name": "Ataque Desarmado",
+    "kind": "unarmed",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": null,
+      "bonus": 3,
+      "type": "bludgeoning"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   }
+  ],
+  "spellcasting": {
+   "ability": "charisma",
+   "mod": 3,
+   "save_dc": 13,
+   "attack_bonus": 5
+  },
+  "spells": [
+   {
+    "spell_id": "sacred_flame",
+    "name": "Chama Sagrada",
+    "name_en": "Sacred Flame",
+    "description": "Radiância desce sobre uma criatura visível: resistência de Destreza ou 1d8 de dano radiante. Meia cobertura e três quartos não ajudam. O dano sobe nos níveis de personagem 5, 11 e 17.",
+    "spell_level": 0,
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "free_resource": null,
+    "casting": {
+     "ability": "charisma",
+     "mod": 3,
+     "save_dc": 13,
+     "attack_bonus": 5
+    },
+    "castable": true,
+    "reason": null,
+    "damage_preview": "1d8 (Radiante)",
+    "automation": "full",
+    "automation_note": null
+   },
+   {
+    "spell_id": "guidance",
+    "name": "Orientação",
+    "name_en": "Guidance",
+    "description": "Toque uma criatura voluntária e escolha uma perícia: até o fim da magia, ela soma 1d4 aos testes de atributo com essa perícia.",
+    "spell_level": 0,
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "free_resource": null,
+    "casting": {
+     "ability": "charisma",
+     "mod": 3,
+     "save_dc": 13,
+     "attack_bonus": 5
+    },
+    "castable": true,
+    "reason": null,
+    "damage_preview": null,
+    "automation": "full",
+    "automation_note": null
+   },
+   {
+    "spell_id": "bless",
+    "name": "Bênção",
+    "name_en": "Bless",
+    "description": "Até três criaturas no alcance somam 1d4 às jogadas de ataque e resistências. Um alvo adicional por círculo de espaço acima do 1º. Exige um Símbolo Sagrado de 5+ PO.",
+    "spell_level": 1,
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "free_resource": "magic_initiate_free",
+    "casting": {
+     "ability": "charisma",
+     "mod": 3,
+     "save_dc": 13,
+     "attack_bonus": 5
+    },
+    "castable": true,
+    "reason": null,
+    "damage_preview": null,
+    "automation": "full",
+    "automation_note": null
+   },
+   {
+    "spell_id": "searing_smite",
+    "name": "Destruição Cauterizante",
+    "name_en": "Searing Smite",
+    "description": "Ação Bônus logo após acertar: 1d6 de fogo extra. No início de cada turno, o alvo sofre 1d6 de fogo e depois faz resistência de Constituição, encerrando a magia em um sucesso. Todo o dano aumenta 1d6 por círculo acima do 1º.",
+    "spell_level": 1,
+    "prepared": true,
+    "always_prepared": false,
+    "origin": "class",
+    "free_resource": null,
+    "casting": {
+     "ability": "charisma",
+     "mod": 3,
+     "save_dc": 13,
+     "attack_bonus": 5
+    },
+    "castable": true,
+    "reason": null,
+    "damage_preview": "1d6 (Fogo)",
+    "automation": "full",
+    "automation_note": null
+   },
+   {
+    "spell_id": "heroism",
+    "name": "Heroísmo",
+    "name_en": "Heroism",
+    "description": "Uma criatura voluntária tocada fica imune a Amedrontado e ganha PV temporários iguais ao seu modificador de conjuração no início de cada turno dela. Um alvo adicional por círculo acima do 1º.",
+    "spell_level": 1,
+    "prepared": true,
+    "always_prepared": false,
+    "origin": "class",
+    "free_resource": null,
+    "casting": {
+     "ability": "charisma",
+     "mod": 3,
+     "save_dc": 13,
+     "attack_bonus": 5
+    },
+    "castable": true,
+    "reason": null,
+    "damage_preview": null,
+    "automation": "full",
+    "automation_note": null
+   }
+  ],
+  "spell_swap_available": false,
+  "slots": [
+   {
+    "level": 1,
+    "current": 2,
+    "max": 2
+   }
+  ],
+  "resources": [
+   {
+    "key": "lay_on_hands",
+    "name": "Imposição de Mãos",
+    "current": 5,
+    "max": 5,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   },
+   {
+    "key": "heroic_inspiration",
+    "name": "Inspiração Heroica",
+    "current": 1,
+    "max": 1,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   },
+   {
+    "key": "magic_initiate_free",
+    "name": "Iniciado em Magia (sem espaço)",
+    "current": 1,
+    "max": 1,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   },
+   {
+    "key": "spell_slot_1",
+    "name": "Espaços de magia de 1º círculo",
+    "current": 2,
+    "max": 2,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   }
+  ],
+  "skills": [
+   {
+    "skill_id": "lay_on_hands",
+    "name": "Imposição de Mãos",
+    "name_en": "Lay On Hands",
+    "description": "Reserva de cura igual a 5 vezes o nível de Paladino. Como Ação Bônus, toque uma criatura (inclusive você) e restaure PV até o limite da reserva. Gastando 5 pontos, remove Envenenado. A reserva volta no Descanso Longo.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 5,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "healing_pool",
+      "resource": "lay_on_hands",
+      "cure": [
+       {
+        "condition": "poisoned",
+        "cost": 5
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "key": "lay_on_hands",
+     "cost": 1
+    },
+    "resource_key": "lay_on_hands",
+    "requirements": [
+     "Alvo ao alcance do toque",
+     "Reserva disponível"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 53
+    }
+   },
+   {
+    "skill_id": "paladin_spellcasting",
+    "name": "Conjuração",
+    "name_en": "Spellcasting",
+    "description": "Prepara e conjura magias de Paladino usando Carisma; o foco é o Símbolo Sagrado. Espaços e magias preparadas seguem a tabela; troca 1 magia por Descanso Longo.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 54
+    }
+   },
+   {
+    "skill_id": "paladin_weapon_mastery",
+    "name": "Maestria em Armas",
+    "name_en": "Weapon Mastery",
+    "description": "Usa a maestria de 2 tipos de armas com as quais tem proficiência. Ao fim de um Descanso Longo, pode trocar os tipos escolhidos.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "weapon_mastery",
+      "column": "weapon_mastery"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "partial",
+    "automation_note": "A troca de armas após o Descanso Longo não é oferecida na tela.",
+    "source": {
+     "page": 54
+    }
+   },
+   {
+    "skill_id": "paladin_fighting_style",
+    "name": "Estilo de Luta",
+    "name_en": "Fighting Style",
+    "description": "Ganha um talento de Estilo de Luta ou a opção Guerreiro Abençoado (dois truques de Clérigo).",
+    "origin": "class",
+    "required_level": 2,
+    "unlocked": false,
+    "locked_reason": "Requer nível 2 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "fighting_style",
+      "count": 1,
+      "extra_options": [
+       "blessed_warrior"
+      ]
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 54
+    }
+   },
+   {
+    "skill_id": "paladins_smite",
+    "name": "Castigo do Paladino",
+    "name_en": "Paladin's Smite",
+    "description": "A magia Destruição Divina fica sempre preparada e pode ser conjurada uma vez sem gastar espaço de magia, recarregando no Descanso Longo.",
+    "origin": "class",
+    "required_level": 2,
+    "unlocked": false,
+    "locked_reason": "Requer nível 2 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "grant_spell",
+      "spell_id": "divine_smite",
+      "free_resource": "paladin_smite_free"
+     }
+    ],
+    "resource": null,
+    "resource_key": "paladin_smite_free",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 54
+    }
+   },
+   {
+    "skill_id": "channel_divinity",
+    "name": "Canalizar Divindade",
+    "name_en": "Channel Divinity",
+    "description": "Usos de energia divina que alimentam efeitos como Sentido Divino e outros. São 2 usos (3 a partir do nível 11); recupera 1 no Descanso Curto e todos no Descanso Longo. A CD usa a CD de magia.",
+    "origin": "class",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": "channel_divinity",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 54
+    }
+   },
+   {
+    "skill_id": "divine_sense",
+    "name": "Sentido Divino",
+    "name_en": "Divine Sense",
+    "description": "Por 10 minutos, ou até ficar Incapacitado, percebe a localização e o tipo de Celestiais, Ínferos e Mortos-vivos a até 60 ft, além de locais consagrados ou profanados.",
+    "origin": "class",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Paladino",
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 60,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": {
+     "key": "channel_divinity",
+     "cost": 1
+    },
+    "resource_key": "channel_divinity",
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "Efeito de exploração, sem automação.",
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "paladin_subclass",
+    "name": "Subclasse de Paladino",
+    "name_en": "Paladin Subclass",
+    "description": "Escolhe uma subclasse (Juramento de Devoção). Você recebe as características dela de nível igual ou inferior ao seu nível de Paladino.",
+    "origin": "class",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "subclass",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "paladin_ability_score_improvement",
+    "name": "Aumento de Atributo",
+    "name_en": "Ability Score Improvement",
+    "description": "Ganha o talento Aumento de Atributo ou outro para o qual se qualifique. Repete nos níveis 8, 12 e 16 de Paladino.",
+    "origin": "class",
+    "required_level": 4,
+    "unlocked": false,
+    "locked_reason": "Requer nível 4 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "feat",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "paladin_extra_attack",
+    "name": "Ataque Extra",
+    "name_en": "Extra Attack",
+    "description": "Ao usar a ação Atacar no seu turno, ataca duas vezes.",
+    "origin": "class",
+    "required_level": 5,
+    "unlocked": false,
+    "locked_reason": "Requer nível 5 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "attacks_per_action",
+      "value": 2
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "faithful_steed",
+    "name": "Corcel Fiel",
+    "name_en": "Faithful Steed",
+    "description": "A magia Convocar Montaria fica sempre preparada e pode ser conjurada uma vez sem espaço de magia por Descanso Longo.",
+    "origin": "class",
+    "required_level": 5,
+    "unlocked": false,
+    "locked_reason": "Requer nível 5 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "grant_spell",
+      "spell_id": "find_steed",
+      "free_resource": "faithful_steed_free"
+     }
+    ],
+    "resource": null,
+    "resource_key": "faithful_steed_free",
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "Montarias estão fora do MVP.",
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "aura_of_protection",
+    "name": "Aura de Proteção",
+    "name_en": "Aura of Protection",
+    "description": "Emanação de 10 ft, inativa se você estiver Incapacitado: você e aliados nela somam o modificador de Carisma (mínimo +1) às resistências. Só uma Aura de Proteção beneficia a criatura por vez.",
+    "origin": "class",
+    "required_level": 6,
+    "unlocked": false,
+    "locked_reason": "Requer nível 6 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": [
+     {
+      "shape": "emanation",
+      "size": 10
+     }
+    ],
+    "save": null,
+    "effects": [
+     {
+      "type": "aura",
+      "radius": 10,
+      "effect": {
+       "type": "save_bonus",
+       "value": 3,
+       "min": 1
+      }
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [
+     "Não estar Incapacitado"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "abjure_foes",
+    "name": "Repelir Inimigos",
+    "name_en": "Abjure Foes",
+    "description": "Ação de Magia e um uso de Canalizar Divindade: até modificador de Carisma (mínimo 1) criaturas visíveis a até 60 ft fazem resistência de Sabedoria ou ficam Amedrontadas por 1 minuto ou até sofrer dano. Enquanto isso, no turno só podem mover-se, agir ou usar a Ação Bônus.",
+    "origin": "class",
+    "required_level": 9,
+    "unlocked": false,
+    "locked_reason": "Requer nível 9 de Paladino",
+    "action_type": "magic_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 60,
+    "area": null,
+    "save": {
+     "ability": "wisdom",
+     "dc": 13,
+     "on_success": "none",
+     "dc_formula": "spell_dc"
+    },
+    "effects": [
+     {
+      "type": "save_condition",
+      "condition": "frightened",
+      "targets": 3,
+      "min_targets": 1,
+      "duration_rounds": 10,
+      "ends_on_damage": true,
+      "one_of_move_action_bonus": true
+     }
+    ],
+    "resource": {
+     "key": "channel_divinity",
+     "cost": 1
+    },
+    "resource_key": "channel_divinity",
+    "requirements": [],
+    "automation": "partial",
+    "automation_note": "A restrição de mover, agir ou usar Ação Bônus é aplicada à IA; efeitos narrativos ficam de fora.",
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "aura_of_courage",
+    "name": "Aura de Coragem",
+    "name_en": "Aura of Courage",
+    "description": "Você e aliados na Aura de Proteção têm Imunidade à condição Amedrontado; um aliado já amedrontado ignora a condição enquanto estiver nela.",
+    "origin": "class",
+    "required_level": 10,
+    "unlocked": false,
+    "locked_reason": "Requer nível 10 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "aura",
+      "radius": "protection",
+      "effect": {
+       "type": "condition_immunity",
+       "condition": "frightened"
+      }
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "radiant_strikes",
+    "name": "Golpes Radiantes",
+    "name_en": "Radiant Strikes",
+    "description": "Ao acertar uma jogada de ataque com arma corpo a corpo ou Ataque Desarmado, causa 1d8 de dano radiante extra.",
+    "origin": "class",
+    "required_level": 11,
+    "unlocked": false,
+    "locked_reason": "Requer nível 11 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": "1d8",
+    "damage_dice": "1d8",
+    "damage_type": "radiant",
+    "damage_preview": "1d8 (Radiante)",
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "extra_damage",
+      "dice": "1d8",
+      "damage_type": "radiant",
+      "on": "melee_weapon_or_unarmed_hit"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "restoring_touch",
+    "name": "Toque Restaurador",
+    "name_en": "Restoring Touch",
+    "description": "Ao usar Imposição de Mãos, pode remover Cego, Enfeitiçado, Surdo, Amedrontado, Paralisado ou Atordoado, gastando 5 pontos da reserva por condição (esses pontos não curam).",
+    "origin": "class",
+    "required_level": 14,
+    "unlocked": false,
+    "locked_reason": "Requer nível 14 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "extend_cure",
+      "conditions": [
+       "blinded",
+       "charmed",
+       "deafened",
+       "frightened",
+       "paralyzed",
+       "stunned"
+      ],
+      "cost": 5
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "aura_expansion",
+    "name": "Expansão da Aura",
+    "name_en": "Aura Expansion",
+    "description": "A Aura de Proteção passa a ser uma Emanação de 30 ft.",
+    "origin": "class",
+    "required_level": 18,
+    "unlocked": false,
+    "locked_reason": "Requer nível 18 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "aura_radius",
+      "value": 30
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "paladin_epic_boon",
+    "name": "Dádiva Épica",
+    "name_en": "Epic Boon",
+    "description": "Ganha um talento de Dádiva Épica ou outro para o qual se qualifique (Visão Verdadeira é o recomendado).",
+    "origin": "class",
+    "required_level": 19,
+    "unlocked": false,
+    "locked_reason": "Requer nível 19 de Paladino",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "epic_boon",
+      "count": 1,
+      "recommended": "boon_of_truesight"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 55
+    }
+   },
+   {
+    "skill_id": "oath_of_devotion_spells",
+    "name": "Magias do Juramento de Devoção",
+    "name_en": "Oath of Devotion Spells",
+    "description": "Nos níveis 3, 5, 9, 13 e 17 de Paladino, as magias listadas na tabela do juramento passam a estar sempre preparadas e não contam no limite.",
+    "origin": "subclass",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Paladino e a subclasse Juramento de Devoção",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 56
+    }
+   },
+   {
+    "skill_id": "sacred_weapon",
+    "name": "Arma Sagrada",
+    "name_en": "Sacred Weapon",
+    "description": "Ao realizar a ação Atacar, gaste um uso de Canalizar Divindade para imbuir uma arma corpo a corpo empunhada por 10 minutos: soma o modificador de Carisma (mínimo +1) aos ataques e cada acerto pode causar dano radiante.",
+    "origin": "subclass",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Paladino e a subclasse Juramento de Devoção",
+    "action_type": "no_action",
+    "trigger": "attack_action",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "weapon_imbue",
+      "attack_bonus": 3,
+      "min": 1,
+      "damage_type_option": "radiant",
+      "duration_rounds": 100
+     }
+    ],
+    "resource": {
+     "key": "channel_divinity",
+     "cost": 1
+    },
+    "resource_key": "channel_divinity",
+    "requirements": [
+     "Realizar a ação Atacar",
+     "Empunhar uma arma corpo a corpo"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 56
+    }
+   },
+   {
+    "skill_id": "aura_of_devotion",
+    "name": "Aura de Devoção",
+    "name_en": "Aura of Devotion",
+    "description": "Você e aliados na Aura de Proteção têm Imunidade à condição Enfeitiçado; um aliado já enfeitiçado ignora a condição enquanto estiver nela.",
+    "origin": "subclass",
+    "required_level": 7,
+    "unlocked": false,
+    "locked_reason": "Requer nível 7 de Paladino e a subclasse Juramento de Devoção",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "aura",
+      "radius": "protection",
+      "effect": {
+       "type": "condition_immunity",
+       "condition": "charmed"
+      }
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 56
+    }
+   },
+   {
+    "skill_id": "smite_of_protection",
+    "name": "Castigo Protetor",
+    "name_en": "Smite of Protection",
+    "description": "Sempre que conjurar Destruição Divina, você e aliados na Aura de Proteção têm Meia Cobertura até o início do seu próximo turno.",
+    "origin": "subclass",
+    "required_level": 15,
+    "unlocked": false,
+    "locked_reason": "Requer nível 15 de Paladino e a subclasse Juramento de Devoção",
+    "action_type": "triggered",
+    "trigger": "divine_smite",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "aura_cover",
+      "cover": "half",
+      "trigger": "divine_smite",
+      "until": "next_turn_start"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 57
+    }
+   },
+   {
+    "skill_id": "holy_nimbus",
+    "name": "Nimbo Sagrado",
+    "name_en": "Holy Nimbus",
+    "description": "Por 10 minutos, a Aura de Proteção concede Vantagem em resistências forçadas por Ínferos ou Mortos-vivos, causa dano radiante (modificador de Carisma + Bônus de Proficiência) a inimigos que começam o turno nela e emite luz solar. 1 uso por Descanso Longo, restaurável gastando um espaço de 5º círculo.",
+    "origin": "subclass",
+    "required_level": 20,
+    "unlocked": false,
+    "locked_reason": "Requer nível 20 de Paladino e a subclasse Juramento de Devoção",
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": "cha_mod + pb",
+    "damage_dice": null,
+    "damage_type": "radiant",
+    "damage_preview": "5 (Radiante)",
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "nimbus",
+      "damage": 5,
+      "damage_type": "radiant",
+      "duration_rounds": 100,
+      "advantage_vs": [
+       "fiend",
+       "undead"
+      ],
+      "radius": "protection"
+     }
+    ],
+    "resource": {
+     "key": "holy_nimbus",
+     "cost": 1
+    },
+    "resource_key": "holy_nimbus",
+    "requirements": [],
+    "automation": "partial",
+    "automation_note": "A luz solar não tem efeito no MVP.",
+    "source": {
+     "page": 57
+    }
+   },
+   {
+    "skill_id": "resourceful",
+    "name": "Engenhoso",
+    "name_en": "Resourceful",
+    "description": "Ganha Inspiração Heroica ao terminar um Descanso Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "gain_inspiration",
+      "timing": "long_rest"
+     }
+    ],
+    "resource": null,
+    "resource_key": "heroic_inspiration",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "skillful",
+    "name": "Hábil",
+    "name_en": "Skillful",
+    "description": "Ganha proficiência em uma perícia à escolha.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "skill",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "versatile",
+    "name": "Versátil",
+    "name_en": "Versatile",
+    "description": "Ganha um talento de Origem à escolha (Habilidoso é o recomendado).",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "origin_feat",
+      "count": 1,
+      "recommended": "skilled"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   }
+  ],
+  "feats": [
+   {
+    "id": "pc_paladin:magic_initiate",
+    "feat_id": "magic_initiate",
+    "name": "Iniciado em Magia",
+    "name_en": "Magic Initiate",
+    "description": "Aprende dois truques e uma magia de 1º círculo da lista de Clérigo, Druida ou Mago, com Inteligência, Sabedoria ou Carisma. A magia fica sempre preparada, pode ser conjurada uma vez sem espaço por Descanso Longo e também com espaços. Repetível com outra lista.",
+    "category": "origin",
+    "level": 1,
+    "options": {
+     "spell_list": "cleric",
+     "spellcasting_ability": "charisma",
+     "cantrips": [
+      "sacred_flame",
+      "guidance"
+     ],
+     "spell_id": "bless"
+    },
+    "automation": "partial",
+    "automation_note": "Apenas as magias presentes no catálogo podem ser escolhidas; a troca de magia ao subir de nível não é oferecida."
+   },
+   {
+    "id": "pc_paladin:skilled",
+    "feat_id": "skilled",
+    "name": "Habilidoso",
+    "name_en": "Skilled",
+    "description": "Ganha proficiência em três perícias ou ferramentas, em qualquer combinação. Repetível.",
+    "category": "origin",
+    "level": 1,
+    "options": {
+     "skills": [
+      "medicine",
+      "intimidation",
+      "survival"
+     ]
+    },
+    "automation": "full",
+    "automation_note": null
+   }
+  ],
+  "effects": [
+   {
+    "type": "healing_pool",
+    "resource": "lay_on_hands",
+    "cure": [
+     {
+      "condition": "poisoned",
+      "cost": 5
+     }
+    ],
+    "origin_id": "lay_on_hands",
+    "origin_name": "Imposição de Mãos",
+    "origin_type": "skill"
+   },
+   {
+    "type": "weapon_mastery",
+    "column": "weapon_mastery",
+    "origin_id": "paladin_weapon_mastery",
+    "origin_name": "Maestria em Armas",
+    "origin_type": "skill"
+   },
+   {
+    "type": "gain_inspiration",
+    "timing": "long_rest",
+    "origin_id": "resourceful",
+    "origin_name": "Engenhoso",
+    "origin_type": "skill"
+   },
+   {
+    "type": "choice",
+    "choice": "skill",
+    "count": 1,
+    "origin_id": "skillful",
+    "origin_name": "Hábil",
+    "origin_type": "skill"
+   },
+   {
+    "type": "choice",
+    "choice": "origin_feat",
+    "count": 1,
+    "recommended": "skilled",
+    "origin_id": "versatile",
+    "origin_name": "Versátil",
+    "origin_type": "skill"
+   },
+   {
+    "type": "grant_spell",
+    "spell_id": null,
+    "from_option": "cantrips",
+    "free_resource": null,
+    "spell_ids": [
+     "sacred_flame",
+     "guidance"
+    ],
+    "casting_ability": "charisma",
+    "origin_id": "magic_initiate",
+    "origin_name": "Iniciado em Magia",
+    "origin_type": "feat"
+   },
+   {
+    "type": "grant_spell",
+    "spell_id": "bless",
+    "from_option": "spell_id",
+    "free_resource": "magic_initiate_free",
+    "spell_ids": [
+     "bless"
+    ],
+    "casting_ability": "charisma",
+    "origin_id": "magic_initiate",
+    "origin_name": "Iniciado em Magia",
+    "origin_type": "feat"
+   },
+   {
+    "type": "choice",
+    "choice": "skill",
+    "count": 3,
+    "include_tools": true,
+    "origin_id": "skilled",
+    "origin_name": "Habilidoso",
+    "origin_type": "feat"
+   }
+  ],
+  "vars": {
+   "pb": 2,
+   "level": 1,
+   "class_level": 1,
+   "spell_mod": 3,
+   "spell_dc": 13,
+   "str_mod": 2,
+   "dex_mod": 0,
+   "con_mod": 1,
+   "int_mod": -1,
+   "wis_mod": 1,
+   "cha_mod": 3
+  },
+  "inventory": [
+   {
+    "inventory_id": "pc_paladin:longsword",
+    "item_id": "longsword",
+    "name": "Espada longa",
+    "name_en": "Longsword",
+    "description": "Arma marcial corpo a corpo: 1d8 cortante. Propriedades: Versátil (1d10). Maestria: Atordoar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 3,
+    "value": 15,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d8 Cortante · Versátil (1d10) · Maestria: Atordoar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Espada longa já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Espada longa não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Espada longa não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:shield",
+    "item_id": "shield",
+    "name": "Escudo",
+    "name_en": "Shield",
+    "description": "Escudo: +2 na CA para quem tem treino. Colocar ou tirar exige a ação Usar.",
+    "item_type": "shield",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "shield",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 6,
+    "value": 10,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "+2 CA",
+    "equippable_slots": [
+     "shield"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Escudo já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Escudo não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Escudo não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:chain_mail",
+    "item_id": "chain_mail",
+    "name": "Cota de malha",
+    "name_en": "Chain Mail",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 55,
+    "value": 75,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "CA 16 · Armadura pesada · Força 13 · Desvantagem em Furtividade",
+    "equippable_slots": [
+     "armor"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Cota de malha já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Cota de malha não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Cota de malha não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "name_en": "Javelin",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (30/120 ft). Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 6,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d6 Perfurante · Arremesso (30/120 pés) · Maestria: Retardar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Azagaia não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Azagaia não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:holy_symbol",
+    "item_id": "holy_symbol",
+    "name": "Símbolo Sagrado",
+    "name_en": "Holy Symbol",
+    "description": "Foco de conjuração de Clérigos e Paladinos (amuleto, emblema ou relicário). Material de Bênção.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Usado apenas como componente material e foco.",
+    "summary": "Foco de conjuração de Clérigos e Paladinos (amuleto, emblema ou relicário). Material de Bênção.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Símbolo Sagrado não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Símbolo Sagrado não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Símbolo Sagrado não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:holy_water",
+    "item_id": "holy_water",
+    "name": "Água Benta",
+    "name_en": "Holy Water",
+    "description": "Frasco arremessável contra Ínferos e Mortos-vivos. Material consumido por Proteção contra o Bem e o Mal.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 25,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Usada apenas como componente material consumido; o arremesso não é automatizado.",
+    "summary": "Frasco arremessável contra Ínferos e Mortos-vivos. Material consumido por Proteção contra o Bem e o Mal.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Água Benta não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Água Benta não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Água Benta não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:backpack",
+    "item_id": "backpack",
+    "name": "Mochila",
+    "name_en": "Backpack",
+    "description": "Carrega até 30 libras.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 2,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Carrega até 30 libras.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Mochila não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Mochila não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Mochila não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:blanket",
+    "item_id": "blanket",
+    "name": "Cobertor",
+    "name_en": "Blanket",
+    "description": "Vantagem contra frio extremo enquanto enrolado.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 3,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Vantagem contra frio extremo enquanto enrolado.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Cobertor não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Cobertor não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Cobertor não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:lamp",
+    "item_id": "lamp",
+    "name": "Lamparina",
+    "name_en": "Lamp",
+    "description": "Queima óleo para iluminar.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Queima óleo para iluminar.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Lamparina não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Lamparina não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Lamparina não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:rations",
+    "item_id": "rations",
+    "name": "Rações (1 dia)",
+    "name_en": "Rations",
+    "description": "Comida de viagem para um dia.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 7,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Comida de viagem para um dia.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Rações (1 dia) não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Rações (1 dia) não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Rações (1 dia) não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:robe",
+    "item_id": "robe",
+    "name": "Manto",
+    "name_en": "Robe",
+    "description": "Veste cerimonial ou vocacional.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 4,
+    "value": 1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Veste cerimonial ou vocacional.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Manto não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Manto não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Manto não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:tinderbox",
+    "item_id": "tinderbox",
+    "name": "Isqueiro",
+    "name_en": "Tinderbox",
+    "description": "Pederneira, aço e mecha para acender fogo.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Pederneira, aço e mecha para acender fogo.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Isqueiro não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Isqueiro não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Isqueiro não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:calligraphers_supplies",
+    "item_id": "calligraphers_supplies",
+    "name": "Suprimentos de calígrafo",
+    "name_en": "Calligrapher's Supplies",
+    "description": "Ferramentas de artesão para escrita ornamentada.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 10,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Ferramentas de artesão para escrita ornamentada.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Suprimentos de calígrafo não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Suprimentos de calígrafo não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Suprimentos de calígrafo não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:book",
+    "item_id": "book",
+    "name": "Livro",
+    "name_en": "Book",
+    "description": "Livro (no pacote do Acólito, um livro de orações).",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 25,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Livro (no pacote do Acólito, um livro de orações).",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Livro não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Livro não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Livro não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_paladin:parchment",
+    "item_id": "parchment",
+    "name": "Pergaminho (folha)",
+    "name_en": "Parchment",
+    "description": "Uma folha para escrita.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 0,
+    "value": 0.1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Uma folha para escrita.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Pergaminho (folha) não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Pergaminho (folha) não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Pergaminho (folha) não tem uso automatizado fora de combate."
+   }
+  ],
+  "carried_weight": 121,
+  "carrying_capacity": 225,
+  "warnings": []
+ },
+ "pc_fighter": {
+  "id": "pc_fighter",
+  "name": "Karvax Brasaviva",
+  "controller": "player",
+  "is_npc": false,
+  "level": 1,
+  "experience": 0,
+  "next_level_xp": 300,
+  "cr": null,
+  "xp": null,
+  "portrait": null,
+  "race": {
+   "id": "dragonborn",
+   "name": "Draconato",
+   "ancestry": {
+    "id": "red",
+    "name": "Vermelho",
+    "name_en": "Red",
+    "damage_type": "fire"
+   }
+  },
+  "class": {
+   "id": "fighter",
+   "name": "Guerreiro",
+   "hit_die": 10
+  },
+  "subclass": null,
+  "background": {
+   "id": "soldier",
+   "name": "Soldado"
+  },
+  "npc_template_id": null,
+  "creature_type": "humanoid",
+  "size": "medium",
+  "darkvision": 60,
+  "proficiency_bonus": 2,
+  "abilities": {
+   "strength": {
+    "score": 17,
+    "mod": 3,
+    "save": 5,
+    "save_proficient": true,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   "dexterity": {
+    "score": 14,
+    "mod": 2,
+    "save": 2,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Destreza",
+      "value": 2
+     }
+    ]
+   },
+   "constitution": {
+    "score": 14,
+    "mod": 2,
+    "save": 4,
+    "save_proficient": true,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Constituição",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   "intelligence": {
+    "score": 8,
+    "mod": -1,
+    "save": -1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Inteligência",
+      "value": -1
+     }
+    ]
+   },
+   "wisdom": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Sabedoria",
+      "value": 0
+     }
+    ]
+   },
+   "charisma": {
+    "score": 12,
+    "mod": 1,
+    "save": 1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Carisma",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "checks": {
+   "acrobatics": {
+    "name": "Acrobacia",
+    "ability": "dexterity",
+    "mod": 2,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "animal_handling": {
+    "name": "Adestrar Animais",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "arcana": {
+    "name": "Arcanismo",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "athletics": {
+    "name": "Atletismo",
+    "ability": "strength",
+    "mod": 5,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "deception": {
+    "name": "Enganação",
+    "ability": "charisma",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "history": {
+    "name": "História",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "insight": {
+    "name": "Intuição",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "intimidation": {
+    "name": "Intimidação",
+    "ability": "charisma",
+    "mod": 3,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "investigation": {
+    "name": "Investigação",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "medicine": {
+    "name": "Medicina",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "nature": {
+    "name": "Natureza",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "perception": {
+    "name": "Percepção",
+    "ability": "wisdom",
+    "mod": 2,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "performance": {
+    "name": "Atuação",
+    "ability": "charisma",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "persuasion": {
+    "name": "Persuasão",
+    "ability": "charisma",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "religion": {
+    "name": "Religião",
+    "ability": "intelligence",
+    "mod": -1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "sleight_of_hand": {
+    "name": "Prestidigitação",
+    "ability": "dexterity",
+    "mod": 2,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "stealth": {
+    "name": "Furtividade",
+    "ability": "dexterity",
+    "mod": 2,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": true,
+    "disadvantage_reasons": [
+     "Cota de malha"
+    ]
+   },
+   "survival": {
+    "name": "Sobrevivência",
+    "ability": "wisdom",
+    "mod": 2,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   }
+  },
+  "passive_perception": 12,
+  "hp": {
+   "current": 12,
+   "max": 12,
+   "temp": 0
+  },
+  "hit_dice": {
+   "die": 10,
+   "max": 1,
+   "current": 1
+  },
+  "status": "ok",
+  "death_saves": {
+   "successes": 0,
+   "failures": 0
+  },
+  "ac": {
+   "value": 17,
+   "breakdown": [
+    {
+     "label": "Cota de malha",
+     "value": 16
+    },
+    {
+     "label": "Defesa",
+     "value": 1
+    }
+   ]
+  },
+  "initiative": {
+   "mod": 2,
+   "advantage": false,
+   "disadvantage": false,
+   "breakdown": [
+    {
+     "label": "Modificador de Destreza",
+     "value": 2
+    }
+   ]
+  },
+  "speed": {
+   "value": 30,
+   "squares": 6,
+   "breakdown": [
+    {
+     "label": "Espécie: Draconato",
+     "value": 30
+    }
+   ]
+  },
+  "resistances": [
+   "fire"
+  ],
+  "immunities": [],
+  "vulnerabilities": [],
+  "condition_immunities": [],
+  "armor_penalty": false,
+  "attacks_per_action": 1,
+  "crit_range": 20,
+  "weapon_masteries": [
+   "greatsword",
+   "flail",
+   "javelin"
+  ],
+  "attacks": [
+   {
+    "id": "pc_fighter:greatsword",
+    "inventory_id": "pc_fighter:greatsword",
+    "item_id": "greatsword",
+    "name": "Espada grande",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": "2d6",
+      "bonus": 3,
+      "type": "slashing"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [
+     "heavy",
+     "two_handed"
+    ],
+    "mastery": "graze",
+    "two_handed": true,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": true,
+    "slot": "main_hand",
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "pc_fighter:flail",
+    "inventory_id": "pc_fighter:flail",
+    "item_id": "flail",
+    "name": "Mangual",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": "1d8",
+      "bonus": 3,
+      "type": "bludgeoning"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [],
+    "mastery": "sap",
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "pc_fighter:javelin",
+    "inventory_id": "pc_fighter:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": "1d6",
+      "bonus": 3,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 30,
+     "long": 120
+    },
+    "thrown": true,
+    "properties": [
+     "thrown"
+    ],
+    "mastery": "slow",
+    "two_handed": false,
+    "quantity": 8,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "pc_fighter:spear",
+    "inventory_id": "pc_fighter:spear",
+    "item_id": "spear",
+    "name": "Lança",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": "1d6",
+      "bonus": 3,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 20,
+     "long": 60
+    },
+    "thrown": true,
+    "properties": [
+     "thrown",
+     "versatile"
+    ],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": 1,
+    "versatile_dice": "1d8",
+    "versatile_available": true,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "pc_fighter:shortbow",
+    "inventory_id": "pc_fighter:shortbow",
+    "item_id": "shortbow",
+    "name": "Arco curto",
+    "kind": "ranged",
+    "ability": "dexterity",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": "1d6",
+      "bonus": 2,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 80,
+     "long": 320
+    },
+    "thrown": false,
+    "properties": [
+     "ammunition",
+     "two_handed"
+    ],
+    "mastery": null,
+    "two_handed": true,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": {
+     "item_id": "arrows",
+     "quantity": 20
+    },
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Destreza",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "id": "unarmed",
+    "inventory_id": null,
+    "item_id": null,
+    "name": "Ataque Desarmado",
+    "kind": "unarmed",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": null,
+      "bonus": 4,
+      "type": "bludgeoning"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   }
+  ],
+  "spellcasting": null,
+  "spells": [],
+  "spell_swap_available": false,
+  "slots": [],
+  "resources": [
+   {
+    "key": "second_wind",
+    "name": "Retomar o Fôlego",
+    "current": 2,
+    "max": 2,
+    "recharge": {
+     "short": 1,
+     "long": "all"
+    }
+   },
+   {
+    "key": "breath_weapon",
+    "name": "Sopro Dracônico",
+    "current": 2,
+    "max": 2,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   }
+  ],
+  "skills": [
+   {
+    "skill_id": "fighter_fighting_style",
+    "name": "Estilo de Luta",
+    "name_en": "Fighting Style",
+    "description": "Ganha um talento de Estilo de Luta (Defesa é o recomendado). A cada nível de Guerreiro, pode trocá-lo por outro talento de Estilo de Luta.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "fighting_style",
+      "count": 1,
+      "replace_on_level_up": true,
+      "recommended": "defense"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 47
+    }
+   },
+   {
+    "skill_id": "second_wind",
+    "name": "Retomar o Fôlego",
+    "name_en": "Second Wind",
+    "description": "Como Ação Bônus, recupera 1d10 + nível de Guerreiro em PV. Os usos seguem a tabela da classe; recupera 1 uso no Descanso Curto e todos no Descanso Longo.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "heal",
+      "dice": "1d10",
+      "bonus": 1,
+      "target": "self"
+     }
+    ],
+    "resource": {
+     "key": "second_wind",
+     "cost": 1
+    },
+    "resource_key": "second_wind",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "fighter_weapon_mastery",
+    "name": "Maestria em Armas",
+    "name_en": "Weapon Mastery",
+    "description": "Usa a propriedade de maestria de uma quantidade de tipos de armas simples ou marciais definida pela tabela. Ao fim de um Descanso Longo, pode trocar uma escolha.",
+    "origin": "class",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "weapon_mastery",
+      "column": "weapon_mastery"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "partial",
+    "automation_note": "A troca de uma arma após o Descanso Longo não é oferecida na tela.",
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "action_surge",
+    "name": "Surto de Ação",
+    "name_en": "Action Surge",
+    "description": "No seu turno, ganha uma ação adicional, exceto a ação de Magia. Recarrega em Descanso Curto ou Longo. No nível 17 há 2 usos, mas apenas 1 por turno.",
+    "origin": "class",
+    "required_level": 2,
+    "unlocked": false,
+    "locked_reason": "Requer nível 2 de Guerreiro",
+    "action_type": "no_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "extra_action",
+      "exclude": [
+       "magic"
+      ],
+      "per_turn": 1
+     }
+    ],
+    "resource": {
+     "key": "action_surge",
+     "cost": 1
+    },
+    "resource_key": "action_surge",
+    "requirements": [
+     "Somente no seu turno",
+     "No máximo 1 uso por turno"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "tactical_mind",
+    "name": "Mente Tática",
+    "name_en": "Tactical Mind",
+    "description": "Ao falhar em um teste de atributo, gaste um uso de Retomar o Fôlego e some 1d10 ao teste. Se ainda assim falhar, o uso não é gasto.",
+    "origin": "class",
+    "required_level": 2,
+    "unlocked": false,
+    "locked_reason": "Requer nível 2 de Guerreiro",
+    "action_type": "triggered",
+    "trigger": "ability_check_failed",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "add_die_to_check",
+      "die": "1d10",
+      "resource": "second_wind",
+      "refund_on_fail": true
+     }
+    ],
+    "resource": {
+     "key": "second_wind",
+     "cost": 1
+    },
+    "resource_key": "second_wind",
+    "requirements": [
+     "Falhar em um teste de atributo",
+     "Ter um uso de Retomar o Fôlego"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "fighter_subclass",
+    "name": "Subclasse de Guerreiro",
+    "name_en": "Fighter Subclass",
+    "description": "Escolhe uma subclasse (Campeão). Você recebe as características dela de nível igual ou inferior ao seu nível de Guerreiro.",
+    "origin": "class",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "subclass",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "fighter_ability_score_improvement",
+    "name": "Aumento de Atributo",
+    "name_en": "Ability Score Improvement",
+    "description": "Ganha o talento Aumento de Atributo ou outro talento para o qual se qualifique. Repete nos níveis 6, 8, 12, 14 e 16 de Guerreiro.",
+    "origin": "class",
+    "required_level": 4,
+    "unlocked": false,
+    "locked_reason": "Requer nível 4 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "feat",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "fighter_extra_attack",
+    "name": "Ataque Extra",
+    "name_en": "Extra Attack",
+    "description": "Ao usar a ação Atacar no seu turno, ataca duas vezes.",
+    "origin": "class",
+    "required_level": 5,
+    "unlocked": false,
+    "locked_reason": "Requer nível 5 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "attacks_per_action",
+      "value": 2
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "tactical_shift",
+    "name": "Mudança Tática",
+    "name_en": "Tactical Shift",
+    "description": "Ao ativar Retomar o Fôlego, pode mover-se até metade do Deslocamento sem provocar Ataques de Oportunidade.",
+    "origin": "class",
+    "required_level": 5,
+    "unlocked": false,
+    "locked_reason": "Requer nível 5 de Guerreiro",
+    "action_type": "triggered",
+    "trigger": "second_wind",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "move_after",
+      "trigger": "second_wind",
+      "fraction": 0.5,
+      "no_opportunity_attacks": true
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [
+     "Ativar Retomar o Fôlego"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "indomitable",
+    "name": "Indomável",
+    "name_en": "Indomitable",
+    "description": "Ao falhar em uma resistência, pode rolar novamente somando o nível de Guerreiro; vale o novo resultado. 1 uso por Descanso Longo, 2 no nível 13 e 3 no nível 17.",
+    "origin": "class",
+    "required_level": 9,
+    "unlocked": false,
+    "locked_reason": "Requer nível 9 de Guerreiro",
+    "action_type": "triggered",
+    "trigger": "save_failed",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "reroll_save",
+      "bonus": 1
+     }
+    ],
+    "resource": {
+     "key": "indomitable",
+     "cost": 1
+    },
+    "resource_key": "indomitable",
+    "requirements": [
+     "Falhar em uma resistência"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "tactical_master",
+    "name": "Mestre Tático",
+    "name_en": "Tactical Master",
+    "description": "Ao atacar com uma arma cuja maestria você pode usar, pode substituí-la por Empurrar, Atordoar ou Retardar naquele ataque.",
+    "origin": "class",
+    "required_level": 9,
+    "unlocked": false,
+    "locked_reason": "Requer nível 9 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "mastery_override",
+      "options": [
+       "push",
+       "sap",
+       "slow"
+      ]
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [
+     "Arma com maestria liberada"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "two_extra_attacks",
+    "name": "Dois Ataques Extras",
+    "name_en": "Two Extra Attacks",
+    "description": "Ao usar a ação Atacar no seu turno, ataca três vezes.",
+    "origin": "class",
+    "required_level": 11,
+    "unlocked": false,
+    "locked_reason": "Requer nível 11 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "attacks_per_action",
+      "value": 3
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "studied_attacks",
+    "name": "Ataques Estudados",
+    "name_en": "Studied Attacks",
+    "description": "Se errar um ataque contra uma criatura, tem Vantagem na próxima jogada de ataque contra ela antes do fim do seu próximo turno.",
+    "origin": "class",
+    "required_level": 13,
+    "unlocked": false,
+    "locked_reason": "Requer nível 13 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "advantage_after_miss"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "fighter_epic_boon",
+    "name": "Dádiva Épica",
+    "name_en": "Epic Boon",
+    "description": "Ganha um talento de Dádiva Épica ou outro para o qual se qualifique (Proeza de Combate é o recomendado).",
+    "origin": "class",
+    "required_level": 19,
+    "unlocked": false,
+    "locked_reason": "Requer nível 19 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "epic_boon",
+      "count": 1,
+      "recommended": "boon_of_combat_prowess"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "three_extra_attacks",
+    "name": "Três Ataques Extras",
+    "name_en": "Three Extra Attacks",
+    "description": "Ao usar a ação Atacar no seu turno, ataca quatro vezes.",
+    "origin": "class",
+    "required_level": 20,
+    "unlocked": false,
+    "locked_reason": "Requer nível 20 de Guerreiro",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "attacks_per_action",
+      "value": 4
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 48
+    }
+   },
+   {
+    "skill_id": "improved_critical",
+    "name": "Crítico Aprimorado",
+    "name_en": "Improved Critical",
+    "description": "Ataques com armas e Ataques Desarmados são críticos com 19 ou 20 no d20.",
+    "origin": "subclass",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "crit_range",
+      "value": 19
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "remarkable_athlete",
+    "name": "Atleta Notável",
+    "name_en": "Remarkable Athlete",
+    "description": "Vantagem em iniciativa e em testes de Força (Atletismo). Logo após um crítico, pode mover-se até metade do Deslocamento sem provocar Ataques de Oportunidade.",
+    "origin": "subclass",
+    "required_level": 3,
+    "unlocked": false,
+    "locked_reason": "Requer nível 3 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "advantage",
+      "on": "initiative"
+     },
+     {
+      "type": "advantage",
+      "on": "check:athletics"
+     },
+     {
+      "type": "move_after",
+      "trigger": "critical_hit",
+      "fraction": 0.5,
+      "no_opportunity_attacks": true
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "additional_fighting_style",
+    "name": "Estilo de Luta Adicional",
+    "name_en": "Additional Fighting Style",
+    "description": "Ganha mais um talento de Estilo de Luta.",
+    "origin": "subclass",
+    "required_level": 7,
+    "unlocked": false,
+    "locked_reason": "Requer nível 7 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "choice",
+      "choice": "fighting_style",
+      "count": 1
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "heroic_warrior",
+    "name": "Guerreiro Heroico",
+    "name_en": "Heroic Warrior",
+    "description": "Em combate, ao começar o turno sem Inspiração Heroica, pode concedê-la a si mesmo.",
+    "origin": "subclass",
+    "required_level": 10,
+    "unlocked": false,
+    "locked_reason": "Requer nível 10 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "gain_inspiration",
+      "timing": "turn_start"
+     }
+    ],
+    "resource": null,
+    "resource_key": "heroic_inspiration",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "superior_critical",
+    "name": "Crítico Superior",
+    "name_en": "Superior Critical",
+    "description": "Ataques com armas e Ataques Desarmados são críticos com 18 a 20 no d20.",
+    "origin": "subclass",
+    "required_level": 15,
+    "unlocked": false,
+    "locked_reason": "Requer nível 15 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "crit_range",
+      "value": 18
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "survivor",
+    "name": "Sobrevivente",
+    "name_en": "Survivor",
+    "description": "Desafiar a Morte: Vantagem em testes contra a morte, e 18 a 20 valem como 20. Reagrupamento Heroico: no início do turno, se estiver Sangrando e com ao menos 1 PV, recupera 5 + modificador de Constituição.",
+    "origin": "subclass",
+    "required_level": 18,
+    "unlocked": false,
+    "locked_reason": "Requer nível 18 de Guerreiro e a subclasse Campeão",
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "advantage",
+      "on": "death_save"
+     },
+     {
+      "type": "death_save_crit_range",
+      "value": 18
+     },
+     {
+      "type": "regen",
+      "amount": 7,
+      "timing": "turn_start",
+      "when": "bloodied_and_conscious"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 49
+    }
+   },
+   {
+    "skill_id": "draconic_ancestry",
+    "name": "Ancestralidade Dracônica",
+    "name_en": "Draconic Ancestry",
+    "description": "O dragão ancestral escolhido define o tipo de dano do Sopro Dracônico e da Resistência a Dano.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 84
+    }
+   },
+   {
+    "skill_id": "breath_weapon",
+    "name": "Sopro Dracônico",
+    "name_en": "Breath Weapon",
+    "description": "Na ação Atacar, substitua um ataque por um sopro em cone de 15 ft ou linha de 30 ft por 5 ft. Resistência de Destreza (CD 8 + modificador de Constituição + Bônus de Proficiência): falha sofre o dano do ancestral, sucesso sofre metade. Usos iguais ao Bônus de Proficiência, recuperados no Descanso Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "attack_replacement",
+    "trigger": null,
+    "damage": "1d10",
+    "damage_dice": "1d10",
+    "damage_type": "fire",
+    "damage_preview": "1d10 (Fogo)",
+    "range": null,
+    "area": [
+     {
+      "shape": "cone",
+      "size": 15
+     },
+     {
+      "shape": "line",
+      "size": 30,
+      "width": 5
+     }
+    ],
+    "save": {
+     "ability": "dexterity",
+     "dc": 12,
+     "on_success": "half",
+     "dc_formula": "8 + con_mod + pb"
+    },
+    "effects": [
+     {
+      "type": "area_damage"
+     }
+    ],
+    "resource": {
+     "key": "breath_weapon",
+     "cost": 1
+    },
+    "resource_key": "breath_weapon",
+    "requirements": [
+     "Substitui um ataque da ação Atacar"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 84
+    }
+   },
+   {
+    "skill_id": "draconic_resistance",
+    "name": "Resistência a Dano",
+    "name_en": "Damage Resistance",
+    "description": "Resistência ao tipo de dano do dragão ancestral.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "resistance",
+      "damage_type": "fire"
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 84
+    }
+   },
+   {
+    "skill_id": "dragonborn_darkvision",
+    "name": "Visão no Escuro",
+    "name_en": "Darkvision",
+    "description": "Visão no Escuro com alcance de 60 ft.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 60,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "O MVP não modela luz nem escuridão.",
+    "source": {
+     "page": 84
+    }
+   },
+   {
+    "skill_id": "draconic_flight",
+    "name": "Voo Dracônico",
+    "name_en": "Draconic Flight",
+    "description": "Como Ação Bônus, cria asas por 10 minutos, com Deslocamento de voo igual ao Deslocamento. 1 uso por Descanso Longo.",
+    "origin": "race",
+    "required_level": 5,
+    "unlocked": false,
+    "locked_reason": "Requer nível 5 de personagem",
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": {
+     "key": "draconic_flight",
+     "cost": 1
+    },
+    "resource_key": "draconic_flight",
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "O tabuleiro não tem altura.",
+    "source": {
+     "page": 84
+    }
+   }
+  ],
+  "feats": [
+   {
+    "id": "pc_fighter:savage_attacker",
+    "feat_id": "savage_attacker",
+    "name": "Atacante Selvagem",
+    "name_en": "Savage Attacker",
+    "description": "Uma vez por turno, ao acertar com uma arma, rola os dados de dano da arma duas vezes e usa um dos resultados.",
+    "category": "origin",
+    "level": 1,
+    "options": {},
+    "automation": "full",
+    "automation_note": null
+   },
+   {
+    "id": "pc_fighter:defense",
+    "feat_id": "defense",
+    "name": "Defesa",
+    "name_en": "Defense",
+    "description": "+1 na CA enquanto usar armadura leve, média ou pesada.",
+    "category": "fighting_style",
+    "level": 1,
+    "options": {},
+    "automation": "full",
+    "automation_note": null
+   }
+  ],
+  "effects": [
+   {
+    "type": "choice",
+    "choice": "fighting_style",
+    "count": 1,
+    "replace_on_level_up": true,
+    "recommended": "defense",
+    "origin_id": "fighter_fighting_style",
+    "origin_name": "Estilo de Luta",
+    "origin_type": "skill"
+   },
+   {
+    "type": "heal",
+    "dice": "1d10",
+    "bonus": 1,
+    "target": "self",
+    "origin_id": "second_wind",
+    "origin_name": "Retomar o Fôlego",
+    "origin_type": "skill"
+   },
+   {
+    "type": "weapon_mastery",
+    "column": "weapon_mastery",
+    "origin_id": "fighter_weapon_mastery",
+    "origin_name": "Maestria em Armas",
+    "origin_type": "skill"
+   },
+   {
+    "type": "area_damage",
+    "origin_id": "breath_weapon",
+    "origin_name": "Sopro Dracônico",
+    "origin_type": "skill"
+   },
+   {
+    "type": "resistance",
+    "damage_type": "fire",
+    "origin_id": "draconic_resistance",
+    "origin_name": "Resistência a Dano",
+    "origin_type": "skill"
+   },
+   {
+    "type": "savage_attacker",
+    "once_per": "turn",
+    "origin_id": "savage_attacker",
+    "origin_name": "Atacante Selvagem",
+    "origin_type": "feat"
+   },
+   {
+    "type": "ac_bonus",
+    "value": 1,
+    "condition": "wearing_armor",
+    "origin_id": "defense",
+    "origin_name": "Defesa",
+    "origin_type": "feat"
+   }
+  ],
+  "vars": {
+   "pb": 2,
+   "level": 1,
+   "class_level": 1,
+   "spell_mod": 0,
+   "spell_dc": 0,
+   "str_mod": 3,
+   "dex_mod": 2,
+   "con_mod": 2,
+   "int_mod": -1,
+   "wis_mod": 0,
+   "cha_mod": 1
+  },
+  "inventory": [
+   {
+    "inventory_id": "pc_fighter:greatsword",
+    "item_id": "greatsword",
+    "name": "Espada grande",
+    "name_en": "Greatsword",
+    "description": "Arma marcial corpo a corpo: 2d6 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Raspar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 6,
+    "value": 50,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "2d6 Cortante · Pesada, Duas Mãos · Maestria: Raspar",
+    "equippable_slots": [
+     "main_hand"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Espada grande já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Espada grande não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Espada grande não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:chain_mail",
+    "item_id": "chain_mail",
+    "name": "Cota de malha",
+    "name_en": "Chain Mail",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 55,
+    "value": 75,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "CA 16 · Armadura pesada · Força 13 · Desvantagem em Furtividade",
+    "equippable_slots": [
+     "armor"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Cota de malha já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Cota de malha não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Cota de malha não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:flail",
+    "item_id": "flail",
+    "name": "Mangual",
+    "name_en": "Flail",
+    "description": "Arma marcial corpo a corpo: 1d8 contundente. Propriedades: nenhuma. Maestria: Atordoar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 10,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d8 Contundente · Maestria: Atordoar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Mangual não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Mangual não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "name_en": "Javelin",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (30/120 ft). Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 8,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d6 Perfurante · Arremesso (30/120 pés) · Maestria: Retardar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Azagaia não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Azagaia não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:spear",
+    "item_id": "spear",
+    "name": "Lança",
+    "name_en": "Spear",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (20/60 ft), Versátil (1d8). Maestria: Atordoar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 3,
+    "value": 1,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d6 Perfurante · Arremesso (20/60 pés), Versátil (1d8) · Maestria: Atordoar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Lança não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Lança não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:shortbow",
+    "item_id": "shortbow",
+    "name": "Arco curto",
+    "name_en": "Shortbow",
+    "description": "Arma simples à distância: 1d6 perfurante. Propriedades: Munição (80/320 ft), Duas Mãos. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 25,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d6 Perfurante · Munição (80/320 pés), Duas Mãos · Maestria: Afligir",
+    "equippable_slots": [
+     "main_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Arco curto não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Arco curto não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:arrows",
+    "item_id": "arrows",
+    "name": "Flecha",
+    "name_en": "Arrow",
+    "description": "Munição; comprada em lotes de 20.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 20,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 0.05,
+    "value": 0.05,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "summary": "Munição; comprada em lotes de 20.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Flecha não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Flecha não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Flecha não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:quiver",
+    "item_id": "quiver",
+    "name": "Aljava",
+    "name_en": "Quiver",
+    "description": "Guarda até 20 flechas.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Guarda até 20 flechas.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Aljava não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Aljava não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Aljava não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:healers_kit",
+    "item_id": "healers_kit",
+    "name": "Kit de Curandeiro",
+    "name_en": "Healer's Kit",
+    "description": "Dez usos: com a ação Usar, estabiliza uma criatura com 0 PV sem teste.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 3,
+    "value": 5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Dez usos: com a ação Usar, estabiliza uma criatura com 0 PV sem teste.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Kit de Curandeiro não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Kit de Curandeiro não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Kit de Curandeiro não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:gaming_set",
+    "item_id": "gaming_set",
+    "name": "Conjunto de jogos (dados)",
+    "name_en": "Gaming Set (Dice)",
+    "description": "Dados para jogos.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 0,
+    "value": 0.1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Dados para jogos.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Conjunto de jogos (dados) não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Conjunto de jogos (dados) não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Conjunto de jogos (dados) não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:travelers_clothes",
+    "item_id": "travelers_clothes",
+    "name": "Roupas de viajante",
+    "name_en": "Traveler's Clothes",
+    "description": "Roupas resistentes para viagem.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 4,
+    "value": 2,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Roupas resistentes para viagem.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Roupas de viajante não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Roupas de viajante não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Roupas de viajante não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:backpack",
+    "item_id": "backpack",
+    "name": "Mochila",
+    "name_en": "Backpack",
+    "description": "Carrega até 30 libras.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 2,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Carrega até 30 libras.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Mochila não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Mochila não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Mochila não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:caltrops",
+    "item_id": "caltrops",
+    "name": "Estrepes",
+    "name_en": "Caltrops",
+    "description": "Espalhados no chão, ferem quem entra na área.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Espalhados no chão, ferem quem entra na área.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Estrepes não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Estrepes não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Estrepes não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:crowbar",
+    "item_id": "crowbar",
+    "name": "Pé de cabra",
+    "name_en": "Crowbar",
+    "description": "Vantagem em testes de Força em que a alavanca ajude.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 2,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Vantagem em testes de Força em que a alavanca ajude.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Pé de cabra não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Pé de cabra não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Pé de cabra não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:oil",
+    "item_id": "oil",
+    "name": "Frasco de óleo",
+    "name_en": "Oil",
+    "description": "Combustível; pode encharcar alvos ou o chão.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 0.1,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Combustível; pode encharcar alvos ou o chão.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Frasco de óleo não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Frasco de óleo não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Frasco de óleo não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:rations",
+    "item_id": "rations",
+    "name": "Rações (1 dia)",
+    "name_en": "Rations",
+    "description": "Comida de viagem para um dia.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Comida de viagem para um dia.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Rações (1 dia) não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Rações (1 dia) não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Rações (1 dia) não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:rope",
+    "item_id": "rope",
+    "name": "Corda",
+    "name_en": "Rope",
+    "description": "Corda para amarrar e escalar.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 1,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Corda para amarrar e escalar.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Corda não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Corda não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Corda não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:tinderbox",
+    "item_id": "tinderbox",
+    "name": "Isqueiro",
+    "name_en": "Tinderbox",
+    "description": "Pederneira, aço e mecha para acender fogo.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Pederneira, aço e mecha para acender fogo.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Isqueiro não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Isqueiro não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Isqueiro não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:torch",
+    "item_id": "torch",
+    "name": "Tocha",
+    "name_en": "Torch",
+    "description": "Ilumina por 1 hora.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 1,
+    "value": 0.01,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Ilumina por 1 hora.",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Tocha não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Tocha não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Tocha não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "pc_fighter:waterskin",
+    "item_id": "waterskin",
+    "name": "Cantil",
+    "name_en": "Waterskin",
+    "description": "Guarda até 4 pintas de líquido (peso cheio).",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 5,
+    "value": 0.2,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "summary": "Guarda até 4 pintas de líquido (peso cheio).",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Cantil não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Cantil não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Cantil não tem uso automatizado fora de combate."
+   }
+  ],
+  "carried_weight": 148,
+  "carrying_capacity": 255,
+  "warnings": []
+ },
+ "npc_orc": {
+  "id": "npc_orc",
+  "name": "Grumak Presa-de-Ferro",
+  "controller": "ai",
+  "is_npc": true,
+  "level": 0,
+  "experience": 0,
+  "next_level_xp": null,
+  "cr": "1/2",
+  "xp": 100,
+  "portrait": null,
+  "race": {
+   "id": "orc",
+   "name": "Orc",
+   "ancestry": null
+  },
+  "class": null,
+  "subclass": null,
+  "background": null,
+  "npc_template_id": "orc_tough",
+  "creature_type": "humanoid",
+  "size": "medium",
+  "darkvision": 120,
+  "proficiency_bonus": 2,
+  "abilities": {
+   "strength": {
+    "score": 15,
+    "mod": 2,
+    "save": 2,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 2
+     }
+    ]
+   },
+   "dexterity": {
+    "score": 12,
+    "mod": 1,
+    "save": 1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 1
+     }
+    ]
+   },
+   "constitution": {
+    "score": 14,
+    "mod": 2,
+    "save": 2,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 2
+     }
+    ]
+   },
+   "intelligence": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   },
+   "wisdom": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   },
+   "charisma": {
+    "score": 11,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "checks": {
+   "acrobatics": {
+    "name": "Acrobacia",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "animal_handling": {
+    "name": "Adestrar Animais",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "arcana": {
+    "name": "Arcanismo",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "athletics": {
+    "name": "Atletismo",
+    "ability": "strength",
+    "mod": 2,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "deception": {
+    "name": "Enganação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "history": {
+    "name": "História",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "insight": {
+    "name": "Intuição",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "intimidation": {
+    "name": "Intimidação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "investigation": {
+    "name": "Investigação",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "medicine": {
+    "name": "Medicina",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "nature": {
+    "name": "Natureza",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "perception": {
+    "name": "Percepção",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "performance": {
+    "name": "Atuação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "persuasion": {
+    "name": "Persuasão",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "religion": {
+    "name": "Religião",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "sleight_of_hand": {
+    "name": "Prestidigitação",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "stealth": {
+    "name": "Furtividade",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "survival": {
+    "name": "Sobrevivência",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   }
+  },
+  "passive_perception": 10,
+  "hp": {
+   "current": 32,
+   "max": 32,
+   "temp": 0
+  },
+  "hit_dice": null,
+  "status": "ok",
+  "death_saves": {
+   "successes": 0,
+   "failures": 0
+  },
+  "ac": {
+   "value": 12,
+   "breakdown": [
+    {
+     "label": "Armadura de couro",
+     "value": 11
+    },
+    {
+     "label": "Modificador de Destreza",
+     "value": 1
+    }
+   ]
+  },
+  "initiative": {
+   "mod": 1,
+   "advantage": false,
+   "disadvantage": false,
+   "breakdown": [
+    {
+     "label": "Ficha do monstro",
+     "value": 1
+    }
+   ]
+  },
+  "speed": {
+   "value": 30,
+   "squares": 6,
+   "breakdown": [
+    {
+     "label": "Ficha do monstro",
+     "value": 30
+    }
+   ]
+  },
+  "resistances": [],
+  "immunities": [],
+  "vulnerabilities": [],
+  "condition_immunities": [],
+  "armor_penalty": false,
+  "attacks_per_action": 1,
+  "crit_range": 20,
+  "weapon_masteries": [],
+  "attacks": [
+   {
+    "id": "orc_tough_greataxe",
+    "inventory_id": "npc_orc:greataxe",
+    "item_id": "greataxe",
+    "name": "Machado grande",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": "1d12",
+      "bonus": 2,
+      "type": "slashing"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [
+     "heavy",
+     "two_handed"
+    ],
+    "mastery": null,
+    "two_handed": true,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": true,
+    "slot": "main_hand",
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 4
+     }
+    ]
+   },
+   {
+    "id": "orc_tough_javelin",
+    "inventory_id": "npc_orc:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": "1d6",
+      "bonus": 2,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 30,
+     "long": 120
+    },
+    "thrown": true,
+    "properties": [
+     "thrown"
+    ],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": 4,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 4
+     }
+    ]
+   },
+   {
+    "id": "unarmed",
+    "inventory_id": null,
+    "item_id": null,
+    "name": "Ataque Desarmado",
+    "kind": "unarmed",
+    "ability": "strength",
+    "attack_bonus": 4,
+    "damage": [
+     {
+      "dice": null,
+      "bonus": 3,
+      "type": "bludgeoning"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 2
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   }
+  ],
+  "spellcasting": null,
+  "spells": [],
+  "spell_swap_available": false,
+  "slots": [],
+  "resources": [
+   {
+    "key": "adrenaline_rush",
+    "name": "Surto de Adrenalina",
+    "current": 2,
+    "max": 2,
+    "recharge": {
+     "short": "all",
+     "long": "all"
+    }
+   },
+   {
+    "key": "relentless_endurance",
+    "name": "Resistência Implacável",
+    "current": 1,
+    "max": 1,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   }
+  ],
+  "skills": [
+   {
+    "skill_id": "pack_tactics",
+    "name": "Táticas de Matilha",
+    "name_en": "Pack Tactics",
+    "description": "Vantagem no ataque contra uma criatura se ao menos um aliado estiver a até 5 ft dela e não estiver Incapacitado.",
+    "origin": "monster",
+    "required_level": 0,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "pack_tactics",
+      "range": 5
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 332
+    }
+   },
+   {
+    "skill_id": "adrenaline_rush",
+    "name": "Surto de Adrenalina",
+    "name_en": "Adrenaline Rush",
+    "description": "Realize a Disparada como Ação Bônus e ganhe PV temporários iguais ao Bônus de Proficiência. Usos iguais ao Bônus de Proficiência, recuperados em Descanso Curto ou Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "dash"
+     },
+     {
+      "type": "temp_hp",
+      "value": 2
+     }
+    ],
+    "resource": {
+     "key": "adrenaline_rush",
+     "cost": 1
+    },
+    "resource_key": "adrenaline_rush",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "relentless_endurance",
+    "name": "Resistência Implacável",
+    "name_en": "Relentless Endurance",
+    "description": "Ao ser reduzido a 0 PV sem morrer na hora, pode ficar com 1 PV. 1 uso por Descanso Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "triggered",
+    "trigger": "reduced_to_0_hp",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "survive_at_1",
+      "hp": 1
+     }
+    ],
+    "resource": {
+     "key": "relentless_endurance",
+     "cost": 1
+    },
+    "resource_key": "relentless_endurance",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "orc_darkvision",
+    "name": "Visão no Escuro",
+    "name_en": "Darkvision",
+    "description": "Visão no Escuro com alcance de 120 ft.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 120,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "O MVP não modela luz nem escuridão.",
+    "source": {
+     "page": 86
+    }
+   }
+  ],
+  "feats": [],
+  "effects": [
+   {
+    "type": "pack_tactics",
+    "range": 5,
+    "origin_id": "pack_tactics",
+    "origin_name": "Táticas de Matilha",
+    "origin_type": "monster"
+   },
+   {
+    "type": "dash",
+    "origin_id": "adrenaline_rush",
+    "origin_name": "Surto de Adrenalina",
+    "origin_type": "skill"
+   },
+   {
+    "type": "temp_hp",
+    "value": 2,
+    "origin_id": "adrenaline_rush",
+    "origin_name": "Surto de Adrenalina",
+    "origin_type": "skill"
+   },
+   {
+    "type": "survive_at_1",
+    "hp": 1,
+    "origin_id": "relentless_endurance",
+    "origin_name": "Resistência Implacável",
+    "origin_type": "skill"
+   }
+  ],
+  "vars": {
+   "pb": 2,
+   "level": 0,
+   "class_level": 0,
+   "spell_mod": 0,
+   "spell_dc": 0,
+   "str_mod": 2,
+   "dex_mod": 1,
+   "con_mod": 2,
+   "int_mod": 0,
+   "wis_mod": 0,
+   "cha_mod": 0
+  },
+  "inventory": [
+   {
+    "inventory_id": "npc_orc:greataxe",
+    "item_id": "greataxe",
+    "name": "Machado grande",
+    "name_en": "Greataxe",
+    "description": "Arma marcial corpo a corpo: 1d12 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Trespassar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 7,
+    "value": 30,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d12 Cortante · Pesada, Duas Mãos · Maestria: Trespassar",
+    "equippable_slots": [
+     "main_hand"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Machado grande já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Machado grande não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Machado grande não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "npc_orc:javelin",
+    "item_id": "javelin",
+    "name": "Azagaia",
+    "name_en": "Javelin",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (30/120 ft). Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 4,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 2,
+    "value": 0.5,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d6 Perfurante · Arremesso (30/120 pés) · Maestria: Retardar",
+    "equippable_slots": [
+     "main_hand",
+     "off_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Azagaia não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Azagaia não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "npc_orc:leather_armor",
+    "item_id": "leather_armor",
+    "name": "Armadura de couro",
+    "name_en": "Leather Armor",
+    "description": "Armadura leve: CA 11 + modificador de Destreza.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 10,
+    "value": 10,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "CA 11 + Des · Armadura leve",
+    "equippable_slots": [
+     "armor"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Armadura de couro já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Armadura de couro não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Armadura de couro não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "npc_orc:potion_resistance_fire",
+    "item_id": "potion_resistance_fire",
+    "name": "Poção de Resistência (Fogo)",
+    "name_en": "Potion of Resistance (Fire)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de fogo por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": null,
+    "value": 200,
+    "consumable": true,
+    "effects": [
+     {
+      "type": "resistance",
+      "damage_type": "fire",
+      "duration_rounds": 600
+     }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "Resistência a Fogo por 1 hora",
+    "equippable_slots": [],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Poção de Resistência (Fogo) não pode ser equipado.",
+    "can_attune": false,
+    "attune_reason": "Poção de Resistência (Fogo) não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Poção de Resistência (Fogo): o efeito temporário só é aplicado durante o combate."
+   }
+  ],
+  "carried_weight": 25,
+  "carrying_capacity": 225,
+  "warnings": []
+ },
+ "npc_orc_veteran": {
+  "id": "npc_orc_veteran",
+  "name": "Ushga Punho-Cinzento",
+  "controller": "ai",
+  "is_npc": true,
+  "level": 0,
+  "experience": 0,
+  "next_level_xp": null,
+  "cr": "3",
+  "xp": 700,
+  "portrait": null,
+  "race": {
+   "id": "orc",
+   "name": "Orc",
+   "ancestry": null
+  },
+  "class": null,
+  "subclass": null,
+  "background": null,
+  "npc_template_id": "orc_veteran",
+  "creature_type": "humanoid",
+  "size": "medium",
+  "darkvision": 120,
+  "proficiency_bonus": 2,
+  "abilities": {
+   "strength": {
+    "score": 16,
+    "mod": 3,
+    "save": 3,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 3
+     }
+    ]
+   },
+   "dexterity": {
+    "score": 13,
+    "mod": 1,
+    "save": 1,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 1
+     }
+    ]
+   },
+   "constitution": {
+    "score": 14,
+    "mod": 2,
+    "save": 2,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 2
+     }
+    ]
+   },
+   "intelligence": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   },
+   "wisdom": {
+    "score": 11,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   },
+   "charisma": {
+    "score": 10,
+    "mod": 0,
+    "save": 0,
+    "save_proficient": false,
+    "save_disadvantage": false,
+    "save_breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "checks": {
+   "acrobatics": {
+    "name": "Acrobacia",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "animal_handling": {
+    "name": "Adestrar Animais",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "arcana": {
+    "name": "Arcanismo",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "athletics": {
+    "name": "Atletismo",
+    "ability": "strength",
+    "mod": 5,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "deception": {
+    "name": "Enganação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "history": {
+    "name": "História",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "insight": {
+    "name": "Intuição",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "intimidation": {
+    "name": "Intimidação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "investigation": {
+    "name": "Investigação",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "medicine": {
+    "name": "Medicina",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "nature": {
+    "name": "Natureza",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "perception": {
+    "name": "Percepção",
+    "ability": "wisdom",
+    "mod": 2,
+    "proficient": true,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "performance": {
+    "name": "Atuação",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "persuasion": {
+    "name": "Persuasão",
+    "ability": "charisma",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "religion": {
+    "name": "Religião",
+    "ability": "intelligence",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "sleight_of_hand": {
+    "name": "Prestidigitação",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "stealth": {
+    "name": "Furtividade",
+    "ability": "dexterity",
+    "mod": 1,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   },
+   "survival": {
+    "name": "Sobrevivência",
+    "ability": "wisdom",
+    "mod": 0,
+    "proficient": false,
+    "advantage": false,
+    "disadvantage": false,
+    "disadvantage_reasons": []
+   }
+  },
+  "passive_perception": 12,
+  "hp": {
+   "current": 65,
+   "max": 65,
+   "temp": 0
+  },
+  "hit_dice": null,
+  "status": "ok",
+  "death_saves": {
+   "successes": 0,
+   "failures": 0
+  },
+  "ac": {
+   "value": 17,
+   "breakdown": [
+    {
+     "label": "Armadura de talas",
+     "value": 17
+    }
+   ]
+  },
+  "initiative": {
+   "mod": 3,
+   "advantage": false,
+   "disadvantage": false,
+   "breakdown": [
+    {
+     "label": "Ficha do monstro",
+     "value": 3
+    }
+   ]
+  },
+  "speed": {
+   "value": 30,
+   "squares": 6,
+   "breakdown": [
+    {
+     "label": "Ficha do monstro",
+     "value": 30
+    }
+   ]
+  },
+  "resistances": [],
+  "immunities": [],
+  "vulnerabilities": [],
+  "condition_immunities": [],
+  "armor_penalty": false,
+  "attacks_per_action": 2,
+  "crit_range": 20,
+  "weapon_masteries": [],
+  "attacks": [
+   {
+    "id": "orc_veteran_greatsword",
+    "inventory_id": "npc_orc_veteran:greatsword",
+    "item_id": "greatsword",
+    "name": "Espada grande",
+    "kind": "melee",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": "2d6",
+      "bonus": 3,
+      "type": "slashing"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [
+     "heavy",
+     "two_handed"
+    ],
+    "mastery": null,
+    "two_handed": true,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": true,
+    "slot": "main_hand",
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "id": "orc_veteran_heavy_crossbow",
+    "inventory_id": "npc_orc_veteran:heavy_crossbow",
+    "item_id": "heavy_crossbow",
+    "name": "Besta pesada",
+    "kind": "ranged",
+    "ability": "dexterity",
+    "attack_bonus": 3,
+    "damage": [
+     {
+      "dice": "2d10",
+      "bonus": 1,
+      "type": "piercing"
+     }
+    ],
+    "reach": 5,
+    "range": {
+     "normal": 100,
+     "long": 400
+    },
+    "thrown": false,
+    "properties": [
+     "ammunition",
+     "heavy",
+     "loading",
+     "two_handed"
+    ],
+    "mastery": null,
+    "two_handed": true,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Ficha do monstro",
+      "value": 3
+     }
+    ]
+   },
+   {
+    "id": "unarmed",
+    "inventory_id": null,
+    "item_id": null,
+    "name": "Ataque Desarmado",
+    "kind": "unarmed",
+    "ability": "strength",
+    "attack_bonus": 5,
+    "damage": [
+     {
+      "dice": null,
+      "bonus": 4,
+      "type": "bludgeoning"
+     }
+    ],
+    "reach": 5,
+    "range": null,
+    "thrown": false,
+    "properties": [],
+    "mastery": null,
+    "two_handed": false,
+    "quantity": null,
+    "versatile_dice": null,
+    "versatile_available": false,
+    "ammunition": null,
+    "proficient": true,
+    "magic_bonus": 0,
+    "equipped": false,
+    "slot": null,
+    "disadvantage": false,
+    "disadvantage_reasons": [],
+    "breakdown": [
+     {
+      "label": "Força",
+      "value": 3
+     },
+     {
+      "label": "Proficiência",
+      "value": 2
+     }
+    ]
+   }
+  ],
+  "spellcasting": null,
+  "spells": [],
+  "spell_swap_available": false,
+  "slots": [],
+  "resources": [
+   {
+    "key": "adrenaline_rush",
+    "name": "Surto de Adrenalina",
+    "current": 2,
+    "max": 2,
+    "recharge": {
+     "short": "all",
+     "long": "all"
+    }
+   },
+   {
+    "key": "relentless_endurance",
+    "name": "Resistência Implacável",
+    "current": 1,
+    "max": 1,
+    "recharge": {
+     "short": 0,
+     "long": "all"
+    }
+   }
+  ],
+  "skills": [
+   {
+    "skill_id": "multiattack",
+    "name": "Ataques Múltiplos",
+    "name_en": "Multiattack",
+    "description": "Ao atacar, faz dois ataques com Espada Grande ou Besta Pesada.",
+    "origin": "monster",
+    "required_level": 0,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "attacks_per_action",
+      "value": 2
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 337
+    }
+   },
+   {
+    "skill_id": "parry",
+    "name": "Aparar",
+    "name_en": "Parry",
+    "description": "Reação ao ser atingido por um ataque corpo a corpo enquanto empunha uma arma: soma 2 à CA contra aquele ataque, o que pode fazê-lo errar.",
+    "origin": "monster",
+    "required_level": 0,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "reaction",
+    "trigger": "hit_by_melee_attack",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "parry",
+      "ac_bonus": 2
+     }
+    ],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [
+     "Ser atingido por ataque corpo a corpo",
+     "Empunhar uma arma"
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 337
+    }
+   },
+   {
+    "skill_id": "adrenaline_rush",
+    "name": "Surto de Adrenalina",
+    "name_en": "Adrenaline Rush",
+    "description": "Realize a Disparada como Ação Bônus e ganhe PV temporários iguais ao Bônus de Proficiência. Usos iguais ao Bônus de Proficiência, recuperados em Descanso Curto ou Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "bonus_action",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "dash"
+     },
+     {
+      "type": "temp_hp",
+      "value": 2
+     }
+    ],
+    "resource": {
+     "key": "adrenaline_rush",
+     "cost": 1
+    },
+    "resource_key": "adrenaline_rush",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "relentless_endurance",
+    "name": "Resistência Implacável",
+    "name_en": "Relentless Endurance",
+    "description": "Ao ser reduzido a 0 PV sem morrer na hora, pode ficar com 1 PV. 1 uso por Descanso Longo.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "triggered",
+    "trigger": "reduced_to_0_hp",
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": null,
+    "area": null,
+    "save": null,
+    "effects": [
+     {
+      "type": "survive_at_1",
+      "hp": 1
+     }
+    ],
+    "resource": {
+     "key": "relentless_endurance",
+     "cost": 1
+    },
+    "resource_key": "relentless_endurance",
+    "requirements": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+     "page": 86
+    }
+   },
+   {
+    "skill_id": "orc_darkvision",
+    "name": "Visão no Escuro",
+    "name_en": "Darkvision",
+    "description": "Visão no Escuro com alcance de 120 ft.",
+    "origin": "race",
+    "required_level": 1,
+    "unlocked": true,
+    "locked_reason": null,
+    "action_type": "passive",
+    "trigger": null,
+    "damage": null,
+    "damage_dice": null,
+    "damage_type": null,
+    "damage_preview": null,
+    "range": 120,
+    "area": null,
+    "save": null,
+    "effects": [],
+    "resource": null,
+    "resource_key": null,
+    "requirements": [],
+    "automation": "reference",
+    "automation_note": "O MVP não modela luz nem escuridão.",
+    "source": {
+     "page": 86
+    }
+   }
+  ],
+  "feats": [],
+  "effects": [
+   {
+    "type": "attacks_per_action",
+    "value": 2,
+    "origin_id": "multiattack",
+    "origin_name": "Ataques Múltiplos",
+    "origin_type": "monster"
+   },
+   {
+    "type": "parry",
+    "ac_bonus": 2,
+    "origin_id": "parry",
+    "origin_name": "Aparar",
+    "origin_type": "monster"
+   },
+   {
+    "type": "dash",
+    "origin_id": "adrenaline_rush",
+    "origin_name": "Surto de Adrenalina",
+    "origin_type": "skill"
+   },
+   {
+    "type": "temp_hp",
+    "value": 2,
+    "origin_id": "adrenaline_rush",
+    "origin_name": "Surto de Adrenalina",
+    "origin_type": "skill"
+   },
+   {
+    "type": "survive_at_1",
+    "hp": 1,
+    "origin_id": "relentless_endurance",
+    "origin_name": "Resistência Implacável",
+    "origin_type": "skill"
+   }
+  ],
+  "vars": {
+   "pb": 2,
+   "level": 0,
+   "class_level": 0,
+   "spell_mod": 0,
+   "spell_dc": 0,
+   "str_mod": 3,
+   "dex_mod": 1,
+   "con_mod": 2,
+   "int_mod": 0,
+   "wis_mod": 0,
+   "cha_mod": 0
+  },
+  "inventory": [
+   {
+    "inventory_id": "npc_orc_veteran:greatsword",
+    "item_id": "greatsword",
+    "name": "Espada grande",
+    "name_en": "Greatsword",
+    "description": "Arma marcial corpo a corpo: 2d6 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Raspar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 6,
+    "value": 50,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "2d6 Cortante · Pesada, Duas Mãos · Maestria: Raspar",
+    "equippable_slots": [
+     "main_hand"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Espada grande já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Espada grande não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Espada grande não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "npc_orc_veteran:heavy_crossbow",
+    "item_id": "heavy_crossbow",
+    "name": "Besta pesada",
+    "name_en": "Heavy Crossbow",
+    "description": "Arma marcial à distância: 1d10 perfurante. Propriedades: Munição (100/400 ft), Pesada, Recarga, Duas Mãos. Maestria: Empurrar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 18,
+    "value": 50,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "1d10 Perfurante · Munição (100/400 pés), Pesada, Recarga, Duas Mãos · Maestria: Empurrar",
+    "equippable_slots": [
+     "main_hand"
+    ],
+    "open_slots": [
+     "main_hand"
+    ],
+    "can_equip": true,
+    "equip_reason": null,
+    "can_attune": false,
+    "attune_reason": "Besta pesada não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Besta pesada não tem uso automatizado fora de combate."
+   },
+   {
+    "inventory_id": "npc_orc_veteran:splint_armor",
+    "item_id": "splint_armor",
+    "name": "Armadura de talas",
+    "name_en": "Splint Armor",
+    "description": "Armadura pesada: CA 17. Requer Força 15, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false,
+    "requires_attunement": false,
+    "weight": 60,
+    "value": 200,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "summary": "CA 17 · Armadura pesada · Força 15 · Desvantagem em Furtividade",
+    "equippable_slots": [
+     "armor"
+    ],
+    "open_slots": [],
+    "can_equip": false,
+    "equip_reason": "Armadura de talas já está equipado.",
+    "can_attune": false,
+    "attune_reason": "Armadura de talas não exige sintonização.",
+    "can_use": false,
+    "use_reason": "Armadura de talas não tem uso automatizado fora de combate."
+   }
+  ],
+  "carried_weight": 84,
+  "carrying_capacity": 240,
+  "warnings": []
+ }
+}

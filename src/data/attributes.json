@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pc_paladin",
+    "character_id": "pc_paladin",
+    "strength": 15,
+    "dexterity": 10,
+    "constitution": 13,
+    "intelligence": 8,
+    "wisdom": 13,
+    "charisma": 16
+  },
+  {
+    "id": "pc_fighter",
+    "character_id": "pc_fighter",
+    "strength": 17,
+    "dexterity": 14,
+    "constitution": 14,
+    "intelligence": 8,
+    "wisdom": 10,
+    "charisma": 12
+  },
+  {
+    "id": "npc_orc",
+    "character_id": "npc_orc",
+    "strength": 15,
+    "dexterity": 12,
+    "constitution": 14,
+    "intelligence": 10,
+    "wisdom": 10,
+    "charisma": 11
+  },
+  {
+    "id": "npc_orc_veteran",
+    "character_id": "npc_orc_veteran",
+    "strength": 16,
+    "dexterity": 13,
+    "constitution": 14,
+    "intelligence": 10,
+    "wisdom": 11,
+    "charisma": 10
+  }
+]

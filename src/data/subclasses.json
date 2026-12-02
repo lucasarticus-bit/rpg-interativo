@@ -1,0 +1,47 @@
+[
+  {
+    "id": "champion",
+    "class_id": "fighter",
+    "name": "Campeão",
+    "name_en": "Champion",
+    "description": "Busca a excelência marcial: golpes críticos mais frequentes, vigor atlético e grande resistência.",
+    "required_level": 3,
+    "spells_by_level": {},
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "oath_of_devotion",
+    "class_id": "paladin",
+    "name": "Juramento de Devoção",
+    "name_en": "Oath of Devotion",
+    "description": "Ideais de justiça e ordem: arma sagrada, auras protetoras e magias do juramento sempre preparadas.",
+    "required_level": 3,
+    "spells_by_level": {
+      "3": [
+        "protection_from_evil_and_good",
+        "shield_of_faith"
+      ],
+      "5": [
+        "aid",
+        "zone_of_truth"
+      ],
+      "9": [
+        "beacon_of_hope",
+        "dispel_magic"
+      ],
+      "13": [
+        "freedom_of_movement",
+        "guardian_of_faith"
+      ],
+      "17": [
+        "commune",
+        "flame_strike"
+      ]
+    },
+    "source": {
+      "page": 56
+    }
+  }
+]

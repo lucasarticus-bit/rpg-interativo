@@ -1,0 +1,380 @@
+[
+  {
+    "id": "pc_paladin:longsword",
+    "character_id": "pc_paladin",
+    "item_id": "longsword",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:shield",
+    "character_id": "pc_paladin",
+    "item_id": "shield",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "shield",
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:chain_mail",
+    "character_id": "pc_paladin",
+    "item_id": "chain_mail",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:javelin",
+    "character_id": "pc_paladin",
+    "item_id": "javelin",
+    "quantity": 6,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:holy_symbol",
+    "character_id": "pc_paladin",
+    "item_id": "holy_symbol",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:holy_water",
+    "character_id": "pc_paladin",
+    "item_id": "holy_water",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:backpack",
+    "character_id": "pc_paladin",
+    "item_id": "backpack",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:blanket",
+    "character_id": "pc_paladin",
+    "item_id": "blanket",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:lamp",
+    "character_id": "pc_paladin",
+    "item_id": "lamp",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:rations",
+    "character_id": "pc_paladin",
+    "item_id": "rations",
+    "quantity": 7,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:robe",
+    "character_id": "pc_paladin",
+    "item_id": "robe",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:tinderbox",
+    "character_id": "pc_paladin",
+    "item_id": "tinderbox",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:calligraphers_supplies",
+    "character_id": "pc_paladin",
+    "item_id": "calligraphers_supplies",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:book",
+    "character_id": "pc_paladin",
+    "item_id": "book",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_paladin:parchment",
+    "character_id": "pc_paladin",
+    "item_id": "parchment",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:greatsword",
+    "character_id": "pc_fighter",
+    "item_id": "greatsword",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:chain_mail",
+    "character_id": "pc_fighter",
+    "item_id": "chain_mail",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:flail",
+    "character_id": "pc_fighter",
+    "item_id": "flail",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:javelin",
+    "character_id": "pc_fighter",
+    "item_id": "javelin",
+    "quantity": 8,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:spear",
+    "character_id": "pc_fighter",
+    "item_id": "spear",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:shortbow",
+    "character_id": "pc_fighter",
+    "item_id": "shortbow",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:arrows",
+    "character_id": "pc_fighter",
+    "item_id": "arrows",
+    "quantity": 20,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:quiver",
+    "character_id": "pc_fighter",
+    "item_id": "quiver",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:healers_kit",
+    "character_id": "pc_fighter",
+    "item_id": "healers_kit",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:gaming_set",
+    "character_id": "pc_fighter",
+    "item_id": "gaming_set",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:travelers_clothes",
+    "character_id": "pc_fighter",
+    "item_id": "travelers_clothes",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:backpack",
+    "character_id": "pc_fighter",
+    "item_id": "backpack",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:caltrops",
+    "character_id": "pc_fighter",
+    "item_id": "caltrops",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:crowbar",
+    "character_id": "pc_fighter",
+    "item_id": "crowbar",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:oil",
+    "character_id": "pc_fighter",
+    "item_id": "oil",
+    "quantity": 2,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:rations",
+    "character_id": "pc_fighter",
+    "item_id": "rations",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:rope",
+    "character_id": "pc_fighter",
+    "item_id": "rope",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:tinderbox",
+    "character_id": "pc_fighter",
+    "item_id": "tinderbox",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:torch",
+    "character_id": "pc_fighter",
+    "item_id": "torch",
+    "quantity": 10,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "pc_fighter:waterskin",
+    "character_id": "pc_fighter",
+    "item_id": "waterskin",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "npc_orc:greataxe",
+    "character_id": "npc_orc",
+    "item_id": "greataxe",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false
+  },
+  {
+    "id": "npc_orc:javelin",
+    "character_id": "npc_orc",
+    "item_id": "javelin",
+    "quantity": 4,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "npc_orc:leather_armor",
+    "character_id": "npc_orc",
+    "item_id": "leather_armor",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false
+  },
+  {
+    "id": "npc_orc:potion_resistance_fire",
+    "character_id": "npc_orc",
+    "item_id": "potion_resistance_fire",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "npc_orc_veteran:greatsword",
+    "character_id": "npc_orc_veteran",
+    "item_id": "greatsword",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "main_hand",
+    "attuned": false
+  },
+  {
+    "id": "npc_orc_veteran:heavy_crossbow",
+    "character_id": "npc_orc_veteran",
+    "item_id": "heavy_crossbow",
+    "quantity": 1,
+    "equipped": false,
+    "slot": null,
+    "attuned": false
+  },
+  {
+    "id": "npc_orc_veteran:splint_armor",
+    "character_id": "npc_orc_veteran",
+    "item_id": "splint_armor",
+    "quantity": 1,
+    "equipped": true,
+    "slot": "armor",
+    "attuned": false
+  }
+]

@@ -1,0 +1,515 @@
+[
+  {
+    "id": "barbarian",
+    "name": "Bárbaro",
+    "name_en": "Barbarian",
+    "description": "Guerreiro movido pela fúria. Apenas referência neste MVP.",
+    "hit_die": 12,
+    "primary_attributes": [
+      "strength"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "strength",
+      "constitution"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial"
+    ],
+    "armor_training": [
+      "light",
+      "medium",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "animal_handling",
+        "athletics",
+        "intimidation",
+        "nature",
+        "perception",
+        "survival"
+      ]
+    },
+    "spellcasting": null,
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 28
+    }
+  },
+  {
+    "id": "bard",
+    "name": "Bardo",
+    "name_en": "Bard",
+    "description": "Artista conjurador. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "charisma"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "dexterity",
+      "charisma"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [
+      "light"
+    ],
+    "skill_choices": {
+      "count": 3,
+      "from": [
+        "acrobatics",
+        "animal_handling",
+        "arcana",
+        "athletics",
+        "deception",
+        "history",
+        "insight",
+        "intimidation",
+        "investigation",
+        "medicine",
+        "nature",
+        "perception",
+        "performance",
+        "persuasion",
+        "religion",
+        "sleight_of_hand",
+        "stealth",
+        "survival"
+      ]
+    },
+    "spellcasting": {
+      "ability": "charisma"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 31
+    }
+  },
+  {
+    "id": "cleric",
+    "name": "Clérigo",
+    "name_en": "Cleric",
+    "description": "Conjurador divino. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "wisdom"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "wisdom",
+      "charisma"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [
+      "light",
+      "medium",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "history",
+        "insight",
+        "medicine",
+        "persuasion",
+        "religion"
+      ]
+    },
+    "spellcasting": {
+      "ability": "wisdom"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 36
+    }
+  },
+  {
+    "id": "druid",
+    "name": "Druida",
+    "name_en": "Druid",
+    "description": "Conjurador da natureza. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "wisdom"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "intelligence",
+      "wisdom"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [
+      "light",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "animal_handling",
+        "arcana",
+        "insight",
+        "medicine",
+        "nature",
+        "perception",
+        "religion",
+        "survival"
+      ]
+    },
+    "spellcasting": {
+      "ability": "wisdom"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 41
+    }
+  },
+  {
+    "id": "fighter",
+    "name": "Guerreiro",
+    "name_en": "Fighter",
+    "description": "Especialista em armas e armaduras, capaz de se recuperar e agir mais vezes em combate.",
+    "hit_die": 10,
+    "primary_attributes": [
+      "strength",
+      "dexterity"
+    ],
+    "primary_mode": "any",
+    "saving_throws": [
+      "strength",
+      "constitution"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial"
+    ],
+    "armor_training": [
+      "light",
+      "medium",
+      "heavy",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "acrobatics",
+        "animal_handling",
+        "athletics",
+        "history",
+        "insight",
+        "intimidation",
+        "persuasion",
+        "perception",
+        "survival"
+      ]
+    },
+    "spellcasting": null,
+    "progression_table": "class_levels",
+    "playable": true,
+    "source": {
+      "page": 47
+    }
+  },
+  {
+    "id": "monk",
+    "name": "Monge",
+    "name_en": "Monk",
+    "description": "Combatente marcial ágil. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "dexterity",
+      "wisdom"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "strength",
+      "dexterity"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial_light"
+    ],
+    "armor_training": [],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "acrobatics",
+        "athletics",
+        "history",
+        "insight",
+        "religion",
+        "stealth"
+      ]
+    },
+    "spellcasting": null,
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "paladin",
+    "name": "Paladino",
+    "name_en": "Paladin",
+    "description": "Campeão de um juramento sagrado: combate com armas, cura pelo toque e magias divinas.",
+    "hit_die": 10,
+    "primary_attributes": [
+      "strength",
+      "charisma"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "wisdom",
+      "charisma"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial"
+    ],
+    "armor_training": [
+      "light",
+      "medium",
+      "heavy",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "athletics",
+        "insight",
+        "intimidation",
+        "medicine",
+        "persuasion",
+        "religion"
+      ]
+    },
+    "spellcasting": {
+      "ability": "charisma"
+    },
+    "progression_table": "class_levels",
+    "playable": true,
+    "source": {
+      "page": 53
+    }
+  },
+  {
+    "id": "ranger",
+    "name": "Patrulheiro",
+    "name_en": "Ranger",
+    "description": "Caçador e explorador. Apenas referência neste MVP.",
+    "hit_die": 10,
+    "primary_attributes": [
+      "dexterity",
+      "wisdom"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "strength",
+      "dexterity"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial"
+    ],
+    "armor_training": [
+      "light",
+      "medium",
+      "shield"
+    ],
+    "skill_choices": {
+      "count": 3,
+      "from": [
+        "animal_handling",
+        "athletics",
+        "insight",
+        "investigation",
+        "nature",
+        "perception",
+        "stealth",
+        "survival"
+      ]
+    },
+    "spellcasting": {
+      "ability": "wisdom"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 57
+    }
+  },
+  {
+    "id": "rogue",
+    "name": "Ladino",
+    "name_en": "Rogue",
+    "description": "Especialista em furtividade e precisão. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "dexterity"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "dexterity",
+      "intelligence"
+    ],
+    "weapon_proficiencies": [
+      "simple",
+      "martial_finesse_or_light"
+    ],
+    "armor_training": [
+      "light"
+    ],
+    "skill_choices": {
+      "count": 4,
+      "from": [
+        "acrobatics",
+        "athletics",
+        "deception",
+        "insight",
+        "intimidation",
+        "investigation",
+        "perception",
+        "persuasion",
+        "sleight_of_hand",
+        "stealth"
+      ]
+    },
+    "spellcasting": null,
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 61
+    }
+  },
+  {
+    "id": "sorcerer",
+    "name": "Feiticeiro",
+    "name_en": "Sorcerer",
+    "description": "Conjurador de magia inata. Apenas referência neste MVP.",
+    "hit_die": 6,
+    "primary_attributes": [
+      "charisma"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "constitution",
+      "charisma"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "arcana",
+        "deception",
+        "insight",
+        "intimidation",
+        "persuasion",
+        "religion"
+      ]
+    },
+    "spellcasting": {
+      "ability": "charisma"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 64
+    }
+  },
+  {
+    "id": "warlock",
+    "name": "Bruxo",
+    "name_en": "Warlock",
+    "description": "Conjurador ligado a um patrono. Apenas referência neste MVP.",
+    "hit_die": 8,
+    "primary_attributes": [
+      "charisma"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "wisdom",
+      "charisma"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [
+      "light"
+    ],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "arcana",
+        "deception",
+        "history",
+        "intimidation",
+        "investigation",
+        "nature",
+        "religion"
+      ]
+    },
+    "spellcasting": {
+      "ability": "charisma"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 70
+    }
+  },
+  {
+    "id": "wizard",
+    "name": "Mago",
+    "name_en": "Wizard",
+    "description": "Estudioso da magia arcana. Apenas referência neste MVP.",
+    "hit_die": 6,
+    "primary_attributes": [
+      "intelligence"
+    ],
+    "primary_mode": "all",
+    "saving_throws": [
+      "intelligence",
+      "wisdom"
+    ],
+    "weapon_proficiencies": [
+      "simple"
+    ],
+    "armor_training": [],
+    "skill_choices": {
+      "count": 2,
+      "from": [
+        "arcana",
+        "history",
+        "insight",
+        "investigation",
+        "medicine",
+        "nature",
+        "religion"
+      ]
+    },
+    "spellcasting": {
+      "ability": "intelligence"
+    },
+    "progression_table": "class_levels",
+    "playable": false,
+    "source": {
+      "page": 77
+    }
+  }
+]

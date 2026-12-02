@@ -1,0 +1,484 @@
+[
+  {
+    "id": "alert",
+    "name": "Alerta",
+    "name_en": "Alert",
+    "description": "Soma o Bônus de Proficiência à iniciativa. Logo após rolar, pode trocar sua iniciativa com a de um aliado voluntário, se nenhum dos dois estiver Incapacitado.",
+    "category": "origin",
+    "prerequisite": null,
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "initiative_bonus",
+        "value": "pb"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "A troca de iniciativa com aliado não é oferecida.",
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "magic_initiate",
+    "name": "Iniciado em Magia",
+    "name_en": "Magic Initiate",
+    "description": "Aprende dois truques e uma magia de 1º círculo da lista de Clérigo, Druida ou Mago, com Inteligência, Sabedoria ou Carisma. A magia fica sempre preparada, pode ser conjurada uma vez sem espaço por Descanso Longo e também com espaços. Repetível com outra lista.",
+    "category": "origin",
+    "prerequisite": null,
+    "ability_increase": null,
+    "repeatable": true,
+    "effects": [
+      {
+        "type": "grant_spell",
+        "spell_id": null,
+        "from_option": "cantrips",
+        "free_resource": null
+      },
+      {
+        "type": "grant_spell",
+        "spell_id": null,
+        "from_option": "spell_id",
+        "free_resource": "magic_initiate_free"
+      }
+    ],
+    "automation": "partial",
+    "automation_note": "Apenas as magias presentes no catálogo podem ser escolhidas; a troca de magia ao subir de nível não é oferecida.",
+    "source": {
+      "page": 87
+    },
+    "grants_resource": {
+      "key": "magic_initiate_free",
+      "name": "Iniciado em Magia (sem espaço)",
+      "max": 1,
+      "recharge": {
+        "short": 0,
+        "long": "all"
+      }
+    },
+    "options": {
+      "spell_lists": [
+        "cleric",
+        "druid",
+        "wizard"
+      ],
+      "spellcasting_abilities": [
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "cantrip_count": 2,
+      "spell_count": 1,
+      "spell_level": 1
+    }
+  },
+  {
+    "id": "savage_attacker",
+    "name": "Atacante Selvagem",
+    "name_en": "Savage Attacker",
+    "description": "Uma vez por turno, ao acertar com uma arma, rola os dados de dano da arma duas vezes e usa um dos resultados.",
+    "category": "origin",
+    "prerequisite": null,
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "savage_attacker",
+        "once_per": "turn"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "skilled",
+    "name": "Habilidoso",
+    "name_en": "Skilled",
+    "description": "Ganha proficiência em três perícias ou ferramentas, em qualquer combinação. Repetível.",
+    "category": "origin",
+    "prerequisite": null,
+    "ability_increase": null,
+    "repeatable": true,
+    "effects": [
+      {
+        "type": "choice",
+        "choice": "skill",
+        "count": 3,
+        "include_tools": true
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "ability_score_improvement",
+    "name": "Aumento de Atributo",
+    "name_en": "Ability Score Improvement",
+    "description": "Aumente um atributo em 2 ou dois atributos em 1, sem passar de 20. Repetível.",
+    "category": "general",
+    "prerequisite": {
+      "level": 4
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 2,
+      "count": 1,
+      "max": 20
+    },
+    "repeatable": true,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "grappler",
+    "name": "Agarrador",
+    "name_en": "Grappler",
+    "description": "+1 em Força ou Destreza (máx. 20). Uma vez por turno, um Ataque Desarmado da ação Atacar aplica dano e agarrar. Vantagem em ataques contra quem você agarra; sem custo extra para arrastar agarrados do seu tamanho ou menores.",
+    "category": "general",
+    "prerequisite": {
+      "level": 4,
+      "abilities": {
+        "strength": 13,
+        "dexterity": 13
+      },
+      "abilities_mode": "any"
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 20
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado.",
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "archery",
+    "name": "Arquearia",
+    "name_en": "Archery",
+    "description": "+2 nas jogadas de ataque com armas à distância.",
+    "category": "fighting_style",
+    "prerequisite": {
+      "feature": "fighting_style"
+    },
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "attack_bonus",
+        "value": 2,
+        "filter": "ranged_weapon"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 87
+    }
+  },
+  {
+    "id": "defense",
+    "name": "Defesa",
+    "name_en": "Defense",
+    "description": "+1 na CA enquanto usar armadura leve, média ou pesada.",
+    "category": "fighting_style",
+    "prerequisite": {
+      "feature": "fighting_style"
+    },
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "ac_bonus",
+        "value": 1,
+        "condition": "wearing_armor"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "great_weapon_fighting",
+    "name": "Luta com Armas Grandes",
+    "name_en": "Great Weapon Fighting",
+    "description": "No dano de ataques com arma corpo a corpo empunhada com as duas mãos (Duas Mãos ou Versátil), trate 1 e 2 nos dados como 3.",
+    "category": "fighting_style",
+    "prerequisite": {
+      "feature": "fighting_style"
+    },
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "damage_die_min",
+        "min": 3,
+        "filter": "two_handed_melee"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "two_weapon_fighting",
+    "name": "Combate com Duas Armas",
+    "name_en": "Two-Weapon Fighting",
+    "description": "No ataque extra da propriedade Leve, soma o modificador de atributo ao dano.",
+    "category": "fighting_style",
+    "prerequisite": {
+      "feature": "fighting_style"
+    },
+    "ability_increase": null,
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "offhand_ability_damage"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_combat_prowess",
+    "name": "Dádiva da Proeza de Combate",
+    "name_en": "Boon of Combat Prowess",
+    "description": "+1 em um atributo permitido (máx. 30). Mira Inigualável: ao errar uma jogada de ataque, pode acertar; recarrega no início do seu próximo turno.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [
+      {
+        "type": "miss_to_hit",
+        "once_per": "turn"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_dimensional_travel",
+    "name": "Dádiva da Viagem Dimensional",
+    "name_en": "Boon of Dimensional Travel",
+    "description": "+1 em um atributo permitido (máx. 30). Logo após a ação Atacar ou Magia, pode teleportar-se até 30 ft para um espaço livre visível.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_fate",
+    "name": "Dádiva do Destino",
+    "name_en": "Boon of Fate",
+    "description": "+1 em um atributo permitido (máx. 30). Quando você ou uma criatura a até 60 ft passar ou falhar em um teste de d20, pode aplicar 2d4 como bônus ou penalidade. Recarrega ao rolar iniciativa ou descansar.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_irresistible_offense",
+    "name": "Dádiva da Ofensiva Irresistível",
+    "name_en": "Boon of Irresistible Offense",
+    "description": "+1 em um atributo permitido (máx. 30). Seu dano contundente, perfurante e cortante ignora Resistência; com 20 natural, causa dano extra igual ao valor do atributo aumentado.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_spell_recall",
+    "name": "Dádiva da Recordação de Magia",
+    "name_en": "Boon of Spell Recall",
+    "description": "+1 em um atributo permitido (máx. 30). Ao conjurar com espaço de 1º a 4º círculo, role 1d4: se igualar o círculo, o espaço não é gasto.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19,
+      "feature": "spellcasting"
+    },
+    "ability_increase": {
+      "options": [
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_the_night_spirit",
+    "name": "Dádiva do Espírito Noturno",
+    "name_en": "Boon of the Night Spirit",
+    "description": "+1 em um atributo permitido (máx. 30). Em penumbra ou escuridão, pode ficar Invisível com uma Ação Bônus e tem Resistência a todo dano, exceto psíquico e radiante.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  },
+  {
+    "id": "boon_of_truesight",
+    "name": "Dádiva da Visão Verdadeira",
+    "name_en": "Boon of Truesight",
+    "description": "+1 em um atributo permitido (máx. 30). Visão Verdadeira com alcance de 60 ft.",
+    "category": "epic_boon",
+    "prerequisite": {
+      "level": 19
+    },
+    "ability_increase": {
+      "options": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "amount": 1,
+      "count": 1,
+      "max": 30
+    },
+    "repeatable": false,
+    "effects": [],
+    "automation": "partial",
+    "automation_note": "Só o aumento de atributo é aplicado; o benefício fica como referência.",
+    "source": {
+      "page": 88
+    }
+  }
+]

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "acrobatics",
+    "name": "Acrobacia",
+    "name_en": "Acrobatics",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "dexterity"
+  },
+  {
+    "id": "animal_handling",
+    "name": "Adestrar Animais",
+    "name_en": "Animal Handling",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "arcana",
+    "name": "Arcanismo",
+    "name_en": "Arcana",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "athletics",
+    "name": "Atletismo",
+    "name_en": "Athletics",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "strength"
+  },
+  {
+    "id": "deception",
+    "name": "Enganação",
+    "name_en": "Deception",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "charisma"
+  },
+  {
+    "id": "history",
+    "name": "História",
+    "name_en": "History",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "insight",
+    "name": "Intuição",
+    "name_en": "Insight",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "intimidation",
+    "name": "Intimidação",
+    "name_en": "Intimidation",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "charisma"
+  },
+  {
+    "id": "investigation",
+    "name": "Investigação",
+    "name_en": "Investigation",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "medicine",
+    "name": "Medicina",
+    "name_en": "Medicine",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "nature",
+    "name": "Natureza",
+    "name_en": "Nature",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "perception",
+    "name": "Percepção",
+    "name_en": "Perception",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "performance",
+    "name": "Atuação",
+    "name_en": "Performance",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "charisma"
+  },
+  {
+    "id": "persuasion",
+    "name": "Persuasão",
+    "name_en": "Persuasion",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "charisma"
+  },
+  {
+    "id": "religion",
+    "name": "Religião",
+    "name_en": "Religion",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "sleight_of_hand",
+    "name": "Prestidigitação",
+    "name_en": "Sleight of Hand",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "dexterity"
+  },
+  {
+    "id": "stealth",
+    "name": "Furtividade",
+    "name_en": "Stealth",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "dexterity"
+  },
+  {
+    "id": "survival",
+    "name": "Sobrevivência",
+    "name_en": "Survival",
+    "type": "skill",
+    "source": {
+      "page": 9
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "save_strength",
+    "name": "Resistência de Força",
+    "name_en": "Strength Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "strength"
+  },
+  {
+    "id": "save_dexterity",
+    "name": "Resistência de Destreza",
+    "name_en": "Dexterity Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "dexterity"
+  },
+  {
+    "id": "save_constitution",
+    "name": "Resistência de Constituição",
+    "name_en": "Constitution Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "constitution"
+  },
+  {
+    "id": "save_intelligence",
+    "name": "Resistência de Inteligência",
+    "name_en": "Intelligence Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "intelligence"
+  },
+  {
+    "id": "save_wisdom",
+    "name": "Resistência de Sabedoria",
+    "name_en": "Wisdom Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "wisdom"
+  },
+  {
+    "id": "save_charisma",
+    "name": "Resistência de Carisma",
+    "name_en": "Charisma Saving Throw",
+    "type": "save",
+    "source": {
+      "page": 7
+    },
+    "ability": "charisma"
+  },
+  {
+    "id": "simple",
+    "name": "Armas simples",
+    "name_en": "Simple Weapons",
+    "type": "weapon",
+    "source": {
+      "page": 89
+    }
+  },
+  {
+    "id": "martial",
+    "name": "Armas marciais",
+    "name_en": "Martial Weapons",
+    "type": "weapon",
+    "source": {
+      "page": 89
+    }
+  },
+  {
+    "id": "martial_light",
+    "name": "Armas marciais Leves",
+    "name_en": "Martial Weapons (Light)",
+    "type": "weapon",
+    "source": {
+      "page": 49
+    }
+  },
+  {
+    "id": "martial_finesse_or_light",
+    "name": "Armas marciais com Acuidade ou Leves",
+    "name_en": "Martial Weapons (Finesse or Light)",
+    "type": "weapon",
+    "source": {
+      "page": 61
+    }
+  },
+  {
+    "id": "light",
+    "name": "Armaduras leves",
+    "name_en": "Light Armor",
+    "type": "armor",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "medium",
+    "name": "Armaduras médias",
+    "name_en": "Medium Armor",
+    "type": "armor",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "heavy",
+    "name": "Armaduras pesadas",
+    "name_en": "Heavy Armor",
+    "type": "armor",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "shield",
+    "name": "Escudos",
+    "name_en": "Shields",
+    "type": "armor",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "calligraphers_supplies",
+    "name": "Suprimentos de calígrafo",
+    "name_en": "Calligrapher's Supplies",
+    "type": "tool",
+    "source": {
+      "page": 93
+    },
+    "ability": "dexterity"
+  },
+  {
+    "id": "gaming_set",
+    "name": "Conjunto de jogos",
+    "name_en": "Gaming Set",
+    "type": "tool",
+    "source": {
+      "page": 94
+    },
+    "ability": "wisdom"
+  }
+]

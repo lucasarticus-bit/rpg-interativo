@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pc_paladin:heroism",
+    "character_id": "pc_paladin",
+    "spell_id": "heroism",
+    "prepared": true,
+    "always_prepared": false,
+    "origin": "class",
+    "casting_ability": "charisma",
+    "free_resource": null
+  },
+  {
+    "id": "pc_paladin:searing_smite",
+    "character_id": "pc_paladin",
+    "spell_id": "searing_smite",
+    "prepared": true,
+    "always_prepared": false,
+    "origin": "class",
+    "casting_ability": "charisma",
+    "free_resource": null
+  },
+  {
+    "id": "pc_paladin:bless",
+    "character_id": "pc_paladin",
+    "spell_id": "bless",
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "casting_ability": "charisma",
+    "free_resource": "magic_initiate_free"
+  },
+  {
+    "id": "pc_paladin:sacred_flame",
+    "character_id": "pc_paladin",
+    "spell_id": "sacred_flame",
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "casting_ability": "charisma",
+    "free_resource": null
+  },
+  {
+    "id": "pc_paladin:guidance",
+    "character_id": "pc_paladin",
+    "spell_id": "guidance",
+    "prepared": true,
+    "always_prepared": true,
+    "origin": "feat",
+    "casting_ability": "charisma",
+    "free_resource": null
+  }
+]

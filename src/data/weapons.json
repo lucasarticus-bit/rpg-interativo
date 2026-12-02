@@ -1,0 +1,862 @@
+[
+  {
+    "id": "club",
+    "item_id": "club",
+    "base_item_id": "club",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d4",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "light"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "slow",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "dagger",
+    "item_id": "dagger",
+    "base_item_id": "dagger",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d4",
+    "damage_type": "piercing",
+    "properties": [
+      "finesse",
+      "light",
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "nick",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greatclub",
+    "item_id": "greatclub",
+    "base_item_id": "greatclub",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "push",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "handaxe",
+    "item_id": "handaxe",
+    "base_item_id": "handaxe",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "slashing",
+    "properties": [
+      "light",
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "vex",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "javelin",
+    "item_id": "javelin",
+    "base_item_id": "javelin",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 30,
+      "long": 120
+    },
+    "mastery": "slow",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "light_hammer",
+    "item_id": "light_hammer",
+    "base_item_id": "light_hammer",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d4",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "light",
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "nick",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "mace",
+    "item_id": "mace",
+    "base_item_id": "mace",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "quarterstaff",
+    "item_id": "quarterstaff",
+    "base_item_id": "quarterstaff",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d8",
+    "range": null,
+    "mastery": "topple",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "sickle",
+    "item_id": "sickle",
+    "base_item_id": "sickle",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d4",
+    "damage_type": "slashing",
+    "properties": [
+      "light"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "nick",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "spear",
+    "item_id": "spear",
+    "base_item_id": "spear",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown",
+      "versatile"
+    ],
+    "versatile_dice": "1d8",
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "dart",
+    "item_id": "dart",
+    "base_item_id": "dart",
+    "category": "simple",
+    "kind": "ranged",
+    "damage_dice": "1d4",
+    "damage_type": "piercing",
+    "properties": [
+      "finesse",
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "vex",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "light_crossbow",
+    "item_id": "light_crossbow",
+    "base_item_id": "light_crossbow",
+    "category": "simple",
+    "kind": "ranged",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "loading",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 80,
+      "long": 320
+    },
+    "mastery": "slow",
+    "ammunition_item_id": "bolts",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "shortbow",
+    "item_id": "shortbow",
+    "base_item_id": "shortbow",
+    "category": "simple",
+    "kind": "ranged",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 80,
+      "long": 320
+    },
+    "mastery": "vex",
+    "ammunition_item_id": "arrows",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "sling",
+    "item_id": "sling",
+    "base_item_id": "sling",
+    "category": "simple",
+    "kind": "ranged",
+    "damage_dice": "1d4",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "ammunition"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 30,
+      "long": 120
+    },
+    "mastery": "slow",
+    "ammunition_item_id": "sling_bullets",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "battleaxe",
+    "item_id": "battleaxe",
+    "base_item_id": "battleaxe",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "slashing",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": null,
+    "mastery": "topple",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "flail",
+    "item_id": "flail",
+    "base_item_id": "flail",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "bludgeoning",
+    "properties": [],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "glaive",
+    "item_id": "glaive",
+    "base_item_id": "glaive",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d10",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "reach",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "graze",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greataxe",
+    "item_id": "greataxe",
+    "base_item_id": "greataxe",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d12",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "cleave",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greatsword",
+    "item_id": "greatsword",
+    "base_item_id": "greatsword",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "2d6",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "graze",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "halberd",
+    "item_id": "halberd",
+    "base_item_id": "halberd",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d10",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "reach",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "cleave",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "lance",
+    "item_id": "lance",
+    "base_item_id": "lance",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "heavy",
+      "reach",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "topple",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longsword",
+    "item_id": "longsword",
+    "base_item_id": "longsword",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "slashing",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "maul",
+    "item_id": "maul",
+    "base_item_id": "maul",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "2d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "heavy",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "topple",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "morningstar",
+    "item_id": "morningstar",
+    "base_item_id": "morningstar",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "pike",
+    "item_id": "pike",
+    "base_item_id": "pike",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "heavy",
+      "reach",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "push",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "rapier",
+    "item_id": "rapier",
+    "base_item_id": "rapier",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "finesse"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "vex",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "scimitar",
+    "item_id": "scimitar",
+    "base_item_id": "scimitar",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "slashing",
+    "properties": [
+      "finesse",
+      "light"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "nick",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "shortsword",
+    "item_id": "shortsword",
+    "base_item_id": "shortsword",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "finesse",
+      "light"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "vex",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "trident",
+    "item_id": "trident",
+    "base_item_id": "trident",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown",
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": {
+      "normal": 20,
+      "long": 60
+    },
+    "mastery": "topple",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "warhammer",
+    "item_id": "warhammer",
+    "base_item_id": "warhammer",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": null,
+    "mastery": "push",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "war_pick",
+    "item_id": "war_pick",
+    "base_item_id": "war_pick",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "whip",
+    "item_id": "whip",
+    "base_item_id": "whip",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d4",
+    "damage_type": "slashing",
+    "properties": [
+      "finesse",
+      "reach"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "slow",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "blowgun",
+    "item_id": "blowgun",
+    "base_item_id": "blowgun",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "loading"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 25,
+      "long": 100
+    },
+    "mastery": "vex",
+    "ammunition_item_id": "needles",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "hand_crossbow",
+    "item_id": "hand_crossbow",
+    "base_item_id": "hand_crossbow",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "light",
+      "loading"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 30,
+      "long": 120
+    },
+    "mastery": "vex",
+    "ammunition_item_id": "bolts",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "heavy_crossbow",
+    "item_id": "heavy_crossbow",
+    "base_item_id": "heavy_crossbow",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "heavy",
+      "loading",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 100,
+      "long": 400
+    },
+    "mastery": "push",
+    "ammunition_item_id": "bolts",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longbow",
+    "item_id": "longbow",
+    "base_item_id": "longbow",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "heavy",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 150,
+      "long": 600
+    },
+    "mastery": "slow",
+    "ammunition_item_id": "arrows",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "musket",
+    "item_id": "musket",
+    "base_item_id": "musket",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1d12",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "loading",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 40,
+      "long": 120
+    },
+    "mastery": "slow",
+    "ammunition_item_id": "firearm_bullets",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "pistol",
+    "item_id": "pistol",
+    "base_item_id": "pistol",
+    "category": "martial",
+    "kind": "ranged",
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "loading"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 30,
+      "long": 90
+    },
+    "mastery": "vex",
+    "ammunition_item_id": "firearm_bullets",
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longsword_plus1",
+    "item_id": "longsword_plus1",
+    "base_item_id": "longsword",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "1d8",
+    "damage_type": "slashing",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_dice": "1d10",
+    "range": null,
+    "mastery": "sap",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greatsword_plus1",
+    "item_id": "greatsword_plus1",
+    "base_item_id": "greatsword",
+    "category": "martial",
+    "kind": "melee",
+    "damage_dice": "2d6",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "two_handed"
+    ],
+    "versatile_dice": null,
+    "range": null,
+    "mastery": "graze",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "javelin_plus1",
+    "item_id": "javelin_plus1",
+    "base_item_id": "javelin",
+    "category": "simple",
+    "kind": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown"
+    ],
+    "versatile_dice": null,
+    "range": {
+      "normal": 30,
+      "long": 120
+    },
+    "mastery": "slow",
+    "ammunition_item_id": null,
+    "source": {
+      "page": 91
+    }
+  }
+]

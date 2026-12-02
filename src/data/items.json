@@ -1,0 +1,2529 @@
+[
+  {
+    "id": "club",
+    "name": "Clava",
+    "name_en": "Club",
+    "description": "Arma simples corpo a corpo: 1d4 contundente. Propriedades: Leve. Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 0.1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "dagger",
+    "name": "Adaga",
+    "name_en": "Dagger",
+    "description": "Arma simples corpo a corpo: 1d4 perfurante. Propriedades: Acuidade, Leve, Arremesso (20/60 ft). Maestria: Talho Rápido.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greatclub",
+    "name": "Clava grande",
+    "name_en": "Greatclub",
+    "description": "Arma simples corpo a corpo: 1d8 contundente. Propriedades: Duas Mãos. Maestria: Empurrar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 10,
+    "value": 0.2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "handaxe",
+    "name": "Machadinha",
+    "name_en": "Handaxe",
+    "description": "Arma simples corpo a corpo: 1d6 cortante. Propriedades: Leve, Arremesso (20/60 ft). Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "javelin",
+    "name": "Azagaia",
+    "name_en": "Javelin",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (30/120 ft). Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 0.5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "light_hammer",
+    "name": "Martelo leve",
+    "name_en": "Light Hammer",
+    "description": "Arma simples corpo a corpo: 1d4 contundente. Propriedades: Leve, Arremesso (20/60 ft). Maestria: Talho Rápido.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "mace",
+    "name": "Maça",
+    "name_en": "Mace",
+    "description": "Arma simples corpo a corpo: 1d6 contundente. Propriedades: nenhuma. Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Bordão",
+    "name_en": "Quarterstaff",
+    "description": "Arma simples corpo a corpo: 1d6 contundente. Propriedades: Versátil (1d8). Maestria: Derrubar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 0.2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "sickle",
+    "name": "Foice curta",
+    "name_en": "Sickle",
+    "description": "Arma simples corpo a corpo: 1d4 cortante. Propriedades: Leve. Maestria: Talho Rápido.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "spear",
+    "name": "Lança",
+    "name_en": "Spear",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (20/60 ft), Versátil (1d8). Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "dart",
+    "name": "Dardo",
+    "name_en": "Dart",
+    "description": "Arma simples à distância: 1d4 perfurante. Propriedades: Acuidade, Arremesso (20/60 ft). Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 0.25,
+    "value": 0.05,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "light_crossbow",
+    "name": "Besta leve",
+    "name_en": "Light Crossbow",
+    "description": "Arma simples à distância: 1d8 perfurante. Propriedades: Munição (80/320 ft), Recarga, Duas Mãos. Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "shortbow",
+    "name": "Arco curto",
+    "name_en": "Shortbow",
+    "description": "Arma simples à distância: 1d6 perfurante. Propriedades: Munição (80/320 ft), Duas Mãos. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "sling",
+    "name": "Funda",
+    "name_en": "Sling",
+    "description": "Arma simples à distância: 1d4 contundente. Propriedades: Munição (30/120 ft). Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 0,
+    "value": 0.1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "battleaxe",
+    "name": "Machado de batalha",
+    "name_en": "Battleaxe",
+    "description": "Arma marcial corpo a corpo: 1d8 cortante. Propriedades: Versátil (1d10). Maestria: Derrubar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "flail",
+    "name": "Mangual",
+    "name_en": "Flail",
+    "description": "Arma marcial corpo a corpo: 1d8 contundente. Propriedades: nenhuma. Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "glaive",
+    "name": "Glaive",
+    "name_en": "Glaive",
+    "description": "Arma marcial corpo a corpo: 1d10 cortante. Propriedades: Pesada, Alcance estendido, Duas Mãos. Maestria: Raspar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 6,
+    "value": 20,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greataxe",
+    "name": "Machado grande",
+    "name_en": "Greataxe",
+    "description": "Arma marcial corpo a corpo: 1d12 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Trespassar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 7,
+    "value": 30,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "greatsword",
+    "name": "Espada grande",
+    "name_en": "Greatsword",
+    "description": "Arma marcial corpo a corpo: 2d6 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Raspar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 6,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "halberd",
+    "name": "Alabarda",
+    "name_en": "Halberd",
+    "description": "Arma marcial corpo a corpo: 1d10 cortante. Propriedades: Pesada, Alcance estendido, Duas Mãos. Maestria: Trespassar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 6,
+    "value": 20,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "lance",
+    "name": "Lança de cavalaria",
+    "name_en": "Lance",
+    "description": "Arma marcial corpo a corpo: 1d10 perfurante. Propriedades: Pesada, Alcance estendido, Duas Mãos. Maestria: Derrubar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 6,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longsword",
+    "name": "Espada longa",
+    "name_en": "Longsword",
+    "description": "Arma marcial corpo a corpo: 1d8 cortante. Propriedades: Versátil (1d10). Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 15,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "maul",
+    "name": "Malho",
+    "name_en": "Maul",
+    "description": "Arma marcial corpo a corpo: 2d6 contundente. Propriedades: Pesada, Duas Mãos. Maestria: Derrubar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 10,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "morningstar",
+    "name": "Maça-estrela",
+    "name_en": "Morningstar",
+    "description": "Arma marcial corpo a corpo: 1d8 perfurante. Propriedades: nenhuma. Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 15,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "pike",
+    "name": "Pique",
+    "name_en": "Pike",
+    "description": "Arma marcial corpo a corpo: 1d10 perfurante. Propriedades: Pesada, Alcance estendido, Duas Mãos. Maestria: Empurrar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 18,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "rapier",
+    "name": "Rapieira",
+    "name_en": "Rapier",
+    "description": "Arma marcial corpo a corpo: 1d8 perfurante. Propriedades: Acuidade. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "scimitar",
+    "name": "Cimitarra",
+    "name_en": "Scimitar",
+    "description": "Arma marcial corpo a corpo: 1d6 cortante. Propriedades: Acuidade, Leve. Maestria: Talho Rápido.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "shortsword",
+    "name": "Espada curta",
+    "name_en": "Shortsword",
+    "description": "Arma marcial corpo a corpo: 1d6 perfurante. Propriedades: Acuidade, Leve. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "trident",
+    "name": "Tridente",
+    "name_en": "Trident",
+    "description": "Arma marcial corpo a corpo: 1d8 perfurante. Propriedades: Arremesso (20/60 ft), Versátil (1d10). Maestria: Derrubar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "warhammer",
+    "name": "Martelo de guerra",
+    "name_en": "Warhammer",
+    "description": "Arma marcial corpo a corpo: 1d8 contundente. Propriedades: Versátil (1d10). Maestria: Empurrar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 15,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "war_pick",
+    "name": "Picareta de guerra",
+    "name_en": "War Pick",
+    "description": "Arma marcial corpo a corpo: 1d8 perfurante. Propriedades: Versátil (1d10). Maestria: Debilitar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "whip",
+    "name": "Chicote",
+    "name_en": "Whip",
+    "description": "Arma marcial corpo a corpo: 1d4 cortante. Propriedades: Acuidade, Alcance estendido. Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "blowgun",
+    "name": "Zarabatana",
+    "name_en": "Blowgun",
+    "description": "Arma marcial à distância: 1 perfurante. Propriedades: Munição (25/100 ft), Recarga. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "hand_crossbow",
+    "name": "Besta de mão",
+    "name_en": "Hand Crossbow",
+    "description": "Arma marcial à distância: 1d6 perfurante. Propriedades: Munição (30/120 ft), Leve, Recarga. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 75,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "heavy_crossbow",
+    "name": "Besta pesada",
+    "name_en": "Heavy Crossbow",
+    "description": "Arma marcial à distância: 1d10 perfurante. Propriedades: Munição (100/400 ft), Pesada, Recarga, Duas Mãos. Maestria: Empurrar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 18,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longbow",
+    "name": "Arco longo",
+    "name_en": "Longbow",
+    "description": "Arma marcial à distância: 1d8 perfurante. Propriedades: Munição (150/600 ft), Pesada, Duas Mãos. Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "musket",
+    "name": "Mosquete",
+    "name_en": "Musket",
+    "description": "Arma marcial à distância: 1d12 perfurante. Propriedades: Munição (40/120 ft), Recarga, Duas Mãos. Maestria: Retardar.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 10,
+    "value": 500,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "pistol",
+    "name": "Pistola",
+    "name_en": "Pistol",
+    "description": "Arma marcial à distância: 1d10 perfurante. Propriedades: Munição (30/90 ft), Recarga. Maestria: Afligir.",
+    "item_type": "weapon",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 250,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 91
+    }
+  },
+  {
+    "id": "longsword_plus1",
+    "name": "Espada longa +1",
+    "name_en": "+1 Longsword",
+    "description": "Arma marcial corpo a corpo: 1d8 cortante. Propriedades: Versátil (1d10). Maestria: Debilitar. Arma mágica: +1 nas jogadas de ataque e de dano.",
+    "item_type": "weapon",
+    "rarity": "uncommon",
+    "weight": 3,
+    "value": 415,
+    "magic_bonus": 1,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 253
+    }
+  },
+  {
+    "id": "greatsword_plus1",
+    "name": "Espada grande +1",
+    "name_en": "+1 Greatsword",
+    "description": "Arma marcial corpo a corpo: 2d6 cortante. Propriedades: Pesada, Duas Mãos. Maestria: Raspar. Arma mágica: +1 nas jogadas de ataque e de dano.",
+    "item_type": "weapon",
+    "rarity": "uncommon",
+    "weight": 6,
+    "value": 450,
+    "magic_bonus": 1,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 253
+    }
+  },
+  {
+    "id": "javelin_plus1",
+    "name": "Azagaia +1",
+    "name_en": "+1 Javelin",
+    "description": "Arma simples corpo a corpo: 1d6 perfurante. Propriedades: Arremesso (30/120 ft). Maestria: Retardar. Arma mágica: +1 nas jogadas de ataque e de dano.",
+    "item_type": "weapon",
+    "rarity": "uncommon",
+    "weight": 2,
+    "value": 400.5,
+    "magic_bonus": 1,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 253
+    }
+  },
+  {
+    "id": "padded_armor",
+    "name": "Armadura acolchoada",
+    "name_en": "Padded Armor",
+    "description": "Armadura leve: CA 11 + modificador de Destreza. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 8,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "leather_armor",
+    "name": "Armadura de couro",
+    "name_en": "Leather Armor",
+    "description": "Armadura leve: CA 11 + modificador de Destreza.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 10,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "studded_leather_armor",
+    "name": "Armadura de couro batido",
+    "name_en": "Studded Leather Armor",
+    "description": "Armadura leve: CA 12 + modificador de Destreza.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 13,
+    "value": 45,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "hide_armor",
+    "name": "Gibão de peles",
+    "name_en": "Hide Armor",
+    "description": "Armadura média: CA 12 + modificador de Destreza (máx. 2).",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 12,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_shirt",
+    "name": "Camisão de malha",
+    "name_en": "Chain Shirt",
+    "description": "Armadura média: CA 13 + modificador de Destreza (máx. 2).",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 20,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "scale_mail",
+    "name": "Brunea",
+    "name_en": "Scale Mail",
+    "description": "Armadura média: CA 14 + modificador de Destreza (máx. 2). Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 45,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "breastplate",
+    "name": "Peitoral",
+    "name_en": "Breastplate",
+    "description": "Armadura média: CA 14 + modificador de Destreza (máx. 2).",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 20,
+    "value": 400,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "half_plate_armor",
+    "name": "Meia armadura",
+    "name_en": "Half Plate Armor",
+    "description": "Armadura média: CA 15 + modificador de Destreza (máx. 2). Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 40,
+    "value": 750,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "ring_mail",
+    "name": "Cota de anéis",
+    "name_en": "Ring Mail",
+    "description": "Armadura pesada: CA 14. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 40,
+    "value": 30,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_mail",
+    "name": "Cota de malha",
+    "name_en": "Chain Mail",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 55,
+    "value": 75,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "splint_armor",
+    "name": "Armadura de talas",
+    "name_en": "Splint Armor",
+    "description": "Armadura pesada: CA 17. Requer Força 15, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 60,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "plate_armor",
+    "name": "Armadura de placas",
+    "name_en": "Plate Armor",
+    "description": "Armadura pesada: CA 18. Requer Força 15, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade.",
+    "item_type": "armor",
+    "rarity": "mundane",
+    "weight": 65,
+    "value": 1500,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "shield",
+    "name": "Escudo",
+    "name_en": "Shield",
+    "description": "Escudo: +2 na CA para quem tem treino. Colocar ou tirar exige a ação Usar.",
+    "item_type": "shield",
+    "rarity": "mundane",
+    "weight": 6,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_mail_plus1",
+    "name": "Cota de malha +1",
+    "name_en": "+1 Chain Mail",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Armadura mágica: +1 na CA enquanto vestida.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 1,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "shield_plus1",
+    "name": "Escudo +1",
+    "name_en": "+1 Shield",
+    "description": "Escudo mágico: +1 na CA além do bônus normal, enquanto empunhado.",
+    "item_type": "shield",
+    "rarity": "uncommon",
+    "weight": 6,
+    "value": 410,
+    "magic_bonus": 1,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 243
+    }
+  },
+  {
+    "id": "potion_healing",
+    "name": "Poção de Cura",
+    "name_en": "Potion of Healing",
+    "description": "Ação Bônus: beba ou administre a uma criatura a até 5 ft. Recupera 2d4 + 2 PV.",
+    "item_type": "potion",
+    "rarity": "common",
+    "weight": 0.5,
+    "value": 50,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "2d4",
+        "bonus": 2
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 99
+    },
+    "action_type": "bonus_action",
+    "range": 5
+  },
+  {
+    "id": "potion_healing_greater",
+    "name": "Poção de Cura Maior",
+    "name_en": "Potion of Healing (greater)",
+    "description": "Ação Bônus: beba ou administre a uma criatura a até 5 ft. Recupera 4d4 + 4 PV.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "4d4",
+        "bonus": 4
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5
+  },
+  {
+    "id": "potion_healing_superior",
+    "name": "Poção de Cura Superior",
+    "name_en": "Potion of Healing (superior)",
+    "description": "Ação Bônus: beba ou administre a uma criatura a até 5 ft. Recupera 8d4 + 8 PV.",
+    "item_type": "potion",
+    "rarity": "rare",
+    "weight": null,
+    "value": 2000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "8d4",
+        "bonus": 8
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5
+  },
+  {
+    "id": "potion_healing_supreme",
+    "name": "Poção de Cura Suprema",
+    "name_en": "Potion of Healing (supreme)",
+    "description": "Ação Bônus: beba ou administre a uma criatura a até 5 ft. Recupera 10d4 + 20 PV.",
+    "item_type": "potion",
+    "rarity": "very_rare",
+    "weight": null,
+    "value": 20000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "heal",
+        "dice": "10d4",
+        "bonus": 20
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5
+  },
+  {
+    "id": "potion_resistance_acid",
+    "name": "Poção de Resistência (Ácido)",
+    "name_en": "Potion of Resistance (Acid)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de ácido por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "acid",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_cold",
+    "name": "Poção de Resistência (Frio)",
+    "name_en": "Potion of Resistance (Cold)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de frio por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "cold",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_fire",
+    "name": "Poção de Resistência (Fogo)",
+    "name_en": "Potion of Resistance (Fire)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de fogo por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "fire",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_force",
+    "name": "Poção de Resistência (Energia)",
+    "name_en": "Potion of Resistance (Force)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de energia por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "force",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_lightning",
+    "name": "Poção de Resistência (Eletricidade)",
+    "name_en": "Potion of Resistance (Lightning)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de eletricidade por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "lightning",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_necrotic",
+    "name": "Poção de Resistência (Necrose)",
+    "name_en": "Potion of Resistance (Necrotic)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de necrose por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "necrotic",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_poison",
+    "name": "Poção de Resistência (Veneno)",
+    "name_en": "Potion of Resistance (Poison)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de veneno por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "poison",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_psychic",
+    "name": "Poção de Resistência (Dano Psíquico)",
+    "name_en": "Potion of Resistance (Psychic)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de dano psíquico por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "psychic",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_radiant",
+    "name": "Poção de Resistência (Radiância)",
+    "name_en": "Potion of Resistance (Radiant)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de radiância por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "radiant",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "potion_resistance_thunder",
+    "name": "Poção de Resistência (Trovão)",
+    "name_en": "Potion of Resistance (Thunder)",
+    "description": "Ação Bônus: beba ou administre. Concede Resistência a dano de trovão por 1 hora.",
+    "item_type": "potion",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 200,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "thunder",
+        "duration_rounds": 600
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 236
+    },
+    "action_type": "bonus_action",
+    "range": 5,
+    "duration_hours": 1
+  },
+  {
+    "id": "ring_resistance_acid",
+    "name": "Anel de Resistência (Ácido)",
+    "name_en": "Ring of Resistance (Acid)",
+    "description": "Anel com pérola: Resistência a dano de ácido enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "acid"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_cold",
+    "name": "Anel de Resistência (Frio)",
+    "name_en": "Ring of Resistance (Cold)",
+    "description": "Anel com turmalina: Resistência a dano de frio enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "cold"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_fire",
+    "name": "Anel de Resistência (Fogo)",
+    "name_en": "Ring of Resistance (Fire)",
+    "description": "Anel com granada: Resistência a dano de fogo enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "fire"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_force",
+    "name": "Anel de Resistência (Energia)",
+    "name_en": "Ring of Resistance (Force)",
+    "description": "Anel com safira: Resistência a dano de energia enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "force"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_lightning",
+    "name": "Anel de Resistência (Eletricidade)",
+    "name_en": "Ring of Resistance (Lightning)",
+    "description": "Anel com citrino: Resistência a dano de eletricidade enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "lightning"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_necrotic",
+    "name": "Anel de Resistência (Necrose)",
+    "name_en": "Ring of Resistance (Necrotic)",
+    "description": "Anel com azeviche: Resistência a dano de necrose enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "necrotic"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_poison",
+    "name": "Anel de Resistência (Veneno)",
+    "name_en": "Ring of Resistance (Poison)",
+    "description": "Anel com ametista: Resistência a dano de veneno enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "poison"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_psychic",
+    "name": "Anel de Resistência (Dano Psíquico)",
+    "name_en": "Ring of Resistance (Psychic)",
+    "description": "Anel com jade: Resistência a dano de dano psíquico enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "psychic"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_radiant",
+    "name": "Anel de Resistência (Radiância)",
+    "name_en": "Ring of Resistance (Radiant)",
+    "description": "Anel com topázio: Resistência a dano de radiância enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "radiant"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "ring_resistance_thunder",
+    "name": "Anel de Resistência (Trovão)",
+    "name_en": "Ring of Resistance (Thunder)",
+    "description": "Anel com espinélio: Resistência a dano de trovão enquanto usado. Não exige sintonização.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "thunder"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "armor_resistance_acid_chain_mail",
+    "name": "Cota de malha de Resistência (Ácido)",
+    "name_en": "Chain Mail of Acid Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de ácido.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "acid"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_cold_chain_mail",
+    "name": "Cota de malha de Resistência (Frio)",
+    "name_en": "Chain Mail of Cold Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de frio.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "cold"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_fire_chain_mail",
+    "name": "Cota de malha de Resistência (Fogo)",
+    "name_en": "Chain Mail of Fire Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de fogo.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "fire"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_force_chain_mail",
+    "name": "Cota de malha de Resistência (Energia)",
+    "name_en": "Chain Mail of Force Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de energia.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "force"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_lightning_chain_mail",
+    "name": "Cota de malha de Resistência (Eletricidade)",
+    "name_en": "Chain Mail of Lightning Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de eletricidade.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "lightning"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_necrotic_chain_mail",
+    "name": "Cota de malha de Resistência (Necrose)",
+    "name_en": "Chain Mail of Necrotic Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de necrose.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "necrotic"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_poison_chain_mail",
+    "name": "Cota de malha de Resistência (Veneno)",
+    "name_en": "Chain Mail of Poison Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de veneno.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "poison"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_psychic_chain_mail",
+    "name": "Cota de malha de Resistência (Dano Psíquico)",
+    "name_en": "Chain Mail of Psychic Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de dano psíquico.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "psychic"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_radiant_chain_mail",
+    "name": "Cota de malha de Resistência (Radiância)",
+    "name_en": "Chain Mail of Radiant Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de radiância.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "radiant"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "armor_resistance_thunder_chain_mail",
+    "name": "Cota de malha de Resistência (Trovão)",
+    "name_en": "Chain Mail of Thunder Resistance",
+    "description": "Armadura pesada: CA 16. Requer Força 13, ou o Deslocamento cai 10 ft. Desvantagem em Furtividade. Sintonizada e vestida, concede Resistência a dano de trovão.",
+    "item_type": "armor",
+    "rarity": "rare",
+    "weight": 55,
+    "value": 4075,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "resistance",
+        "damage_type": "thunder"
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 210
+    }
+  },
+  {
+    "id": "ring_of_protection",
+    "name": "Anel de Proteção",
+    "name_en": "Ring of Protection",
+    "description": "+1 na CA e nas resistências enquanto usado e sintonizado.",
+    "item_type": "ring",
+    "rarity": "rare",
+    "weight": null,
+    "value": 4000,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "ac_bonus",
+        "value": 1
+      },
+      {
+        "type": "save_bonus",
+        "value": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 238
+    }
+  },
+  {
+    "id": "cloak_of_protection",
+    "name": "Manto de Proteção",
+    "name_en": "Cloak of Protection",
+    "description": "+1 na CA e nas resistências enquanto vestido e sintonizado.",
+    "item_type": "wondrous",
+    "rarity": "uncommon",
+    "weight": null,
+    "value": 400,
+    "magic_bonus": 0,
+    "requires_attunement": true,
+    "consumable": false,
+    "effects": [
+      {
+        "type": "ac_bonus",
+        "value": 1
+      },
+      {
+        "type": "save_bonus",
+        "value": 1
+      }
+    ],
+    "automation": "full",
+    "automation_note": null,
+    "source": {
+      "page": 216
+    },
+    "slot": "cloak"
+  },
+  {
+    "id": "holy_symbol",
+    "name": "Símbolo Sagrado",
+    "name_en": "Holy Symbol",
+    "description": "Foco de conjuração de Clérigos e Paladinos (amuleto, emblema ou relicário). Material de Bênção.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Usado apenas como componente material e foco.",
+    "source": {
+      "page": 97
+    }
+  },
+  {
+    "id": "holy_water",
+    "name": "Água Benta",
+    "name_en": "Holy Water",
+    "description": "Frasco arremessável contra Ínferos e Mortos-vivos. Material consumido por Proteção contra o Bem e o Mal.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Usada apenas como componente material consumido; o arremesso não é automatizado.",
+    "source": {
+      "page": 97
+    }
+  },
+  {
+    "id": "healers_kit",
+    "name": "Kit de Curandeiro",
+    "name_en": "Healer's Kit",
+    "description": "Dez usos: com a ação Usar, estabiliza uma criatura com 0 PV sem teste.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 97
+    },
+    "uses": 10
+  },
+  {
+    "id": "backpack",
+    "name": "Mochila",
+    "name_en": "Backpack",
+    "description": "Carrega até 30 libras.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 96
+    }
+  },
+  {
+    "id": "blanket",
+    "name": "Cobertor",
+    "name_en": "Blanket",
+    "description": "Vantagem contra frio extremo enquanto enrolado.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 3,
+    "value": 0.5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 96
+    }
+  },
+  {
+    "id": "lamp",
+    "name": "Lamparina",
+    "name_en": "Lamp",
+    "description": "Queima óleo para iluminar.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 0.5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 98
+    }
+  },
+  {
+    "id": "rations",
+    "name": "Rações (1 dia)",
+    "name_en": "Rations",
+    "description": "Comida de viagem para um dia.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 0.5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "robe",
+    "name": "Manto",
+    "name_en": "Robe",
+    "description": "Veste cerimonial ou vocacional.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "tinderbox",
+    "name": "Isqueiro",
+    "name_en": "Tinderbox",
+    "description": "Pederneira, aço e mecha para acender fogo.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 0.5,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 100
+    }
+  },
+  {
+    "id": "caltrops",
+    "name": "Estrepes",
+    "name_en": "Caltrops",
+    "description": "Espalhados no chão, ferem quem entra na área.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 2,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 96
+    }
+  },
+  {
+    "id": "crowbar",
+    "name": "Pé de cabra",
+    "name_en": "Crowbar",
+    "description": "Vantagem em testes de Força em que a alavanca ajude.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 97
+    }
+  },
+  {
+    "id": "oil",
+    "name": "Frasco de óleo",
+    "name_en": "Oil",
+    "description": "Combustível; pode encharcar alvos ou o chão.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 0.1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 98
+    }
+  },
+  {
+    "id": "rope",
+    "name": "Corda",
+    "name_en": "Rope",
+    "description": "Corda para amarrar e escalar.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "torch",
+    "name": "Tocha",
+    "name_en": "Torch",
+    "description": "Ilumina por 1 hora.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 0.01,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 100
+    }
+  },
+  {
+    "id": "waterskin",
+    "name": "Cantil",
+    "name_en": "Waterskin",
+    "description": "Guarda até 4 pintas de líquido (peso cheio).",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 0.2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 100
+    }
+  },
+  {
+    "id": "quiver",
+    "name": "Aljava",
+    "name_en": "Quiver",
+    "description": "Guarda até 20 flechas.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 1,
+    "value": 1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "book",
+    "name": "Livro",
+    "name_en": "Book",
+    "description": "Livro (no pacote do Acólito, um livro de orações).",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 25,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 96
+    }
+  },
+  {
+    "id": "parchment",
+    "name": "Pergaminho (folha)",
+    "name_en": "Parchment",
+    "description": "Uma folha para escrita.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0,
+    "value": 0.1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "travelers_clothes",
+    "name": "Roupas de viajante",
+    "name_en": "Traveler's Clothes",
+    "description": "Roupas resistentes para viagem.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 4,
+    "value": 2,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 97
+    }
+  },
+  {
+    "id": "calligraphers_supplies",
+    "name": "Suprimentos de calígrafo",
+    "name_en": "Calligrapher's Supplies",
+    "description": "Ferramentas de artesão para escrita ornamentada.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 5,
+    "value": 10,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 93
+    }
+  },
+  {
+    "id": "gaming_set",
+    "name": "Conjunto de jogos (dados)",
+    "name_en": "Gaming Set (Dice)",
+    "description": "Dados para jogos.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0,
+    "value": 0.1,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 94
+    }
+  },
+  {
+    "id": "priests_pack",
+    "name": "Pacote de Sacerdote",
+    "name_en": "Priest's Pack",
+    "description": "Mochila, cobertor, água benta, lamparina, 7 dias de rações, manto e isqueiro.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 29,
+    "value": 33,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 99
+    }
+  },
+  {
+    "id": "dungeoneers_pack",
+    "name": "Pacote de Masmorra",
+    "name_en": "Dungeoneer's Pack",
+    "description": "Mochila, estrepes, pé de cabra, 2 frascos de óleo, 10 dias de rações, corda, isqueiro, 10 tochas e cantil.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 55,
+    "value": 12,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": false,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "Item de inventário sem efeito automatizado.",
+    "source": {
+      "page": 97
+    }
+  },
+  {
+    "id": "arrows",
+    "name": "Flecha",
+    "name_en": "Arrow",
+    "description": "Munição; comprada em lotes de 20.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0.05,
+    "value": 0.05,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "source": {
+      "page": 96
+    },
+    "bundle_size": 20
+  },
+  {
+    "id": "bolts",
+    "name": "Virote",
+    "name_en": "Bolt",
+    "description": "Munição; comprada em lotes de 20.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0.075,
+    "value": 0.05,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "source": {
+      "page": 96
+    },
+    "bundle_size": 20
+  },
+  {
+    "id": "firearm_bullets",
+    "name": "Bala de arma de fogo",
+    "name_en": "Firearm Bullet",
+    "description": "Munição; comprada em lotes de 10.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0.2,
+    "value": 0.3,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "source": {
+      "page": 96
+    },
+    "bundle_size": 10
+  },
+  {
+    "id": "sling_bullets",
+    "name": "Bala de funda",
+    "name_en": "Sling Bullet",
+    "description": "Munição; comprada em lotes de 20.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0.075,
+    "value": 0.002,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "source": {
+      "page": 96
+    },
+    "bundle_size": 20
+  },
+  {
+    "id": "needles",
+    "name": "Agulha de zarabatana",
+    "name_en": "Needle",
+    "description": "Munição; comprada em lotes de 50.",
+    "item_type": "gear",
+    "rarity": "mundane",
+    "weight": 0.02,
+    "value": 0.02,
+    "magic_bonus": 0,
+    "requires_attunement": false,
+    "consumable": true,
+    "effects": [],
+    "automation": "reference",
+    "automation_note": "A quantidade é controlada pelo combate; o item não tem efeito próprio.",
+    "source": {
+      "page": 96
+    },
+    "bundle_size": 50
+  }
+]

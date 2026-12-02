@@ -1,0 +1,404 @@
+[
+  {
+    "id": "padded_armor",
+    "item_id": "padded_armor",
+    "category": "light",
+    "base_ac": 11,
+    "dex_cap": null,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": true,
+    "don": "1 minuto",
+    "don_minutes": 1,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "leather_armor",
+    "item_id": "leather_armor",
+    "category": "light",
+    "base_ac": 11,
+    "dex_cap": null,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "1 minuto",
+    "don_minutes": 1,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "studded_leather_armor",
+    "item_id": "studded_leather_armor",
+    "category": "light",
+    "base_ac": 12,
+    "dex_cap": null,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "1 minuto",
+    "don_minutes": 1,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "hide_armor",
+    "item_id": "hide_armor",
+    "category": "medium",
+    "base_ac": 12,
+    "dex_cap": 2,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "5 minutos",
+    "don_minutes": 5,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_shirt",
+    "item_id": "chain_shirt",
+    "category": "medium",
+    "base_ac": 13,
+    "dex_cap": 2,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "5 minutos",
+    "don_minutes": 5,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "scale_mail",
+    "item_id": "scale_mail",
+    "category": "medium",
+    "base_ac": 14,
+    "dex_cap": 2,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": true,
+    "don": "5 minutos",
+    "don_minutes": 5,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "breastplate",
+    "item_id": "breastplate",
+    "category": "medium",
+    "base_ac": 14,
+    "dex_cap": 2,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "5 minutos",
+    "don_minutes": 5,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "half_plate_armor",
+    "item_id": "half_plate_armor",
+    "category": "medium",
+    "base_ac": 15,
+    "dex_cap": 2,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": true,
+    "don": "5 minutos",
+    "don_minutes": 5,
+    "doff_minutes": 1,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "ring_mail",
+    "item_id": "ring_mail",
+    "category": "heavy",
+    "base_ac": 14,
+    "dex_cap": 0,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_mail",
+    "item_id": "chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "splint_armor",
+    "item_id": "splint_armor",
+    "category": "heavy",
+    "base_ac": 17,
+    "dex_cap": 0,
+    "strength_required": 15,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "plate_armor",
+    "item_id": "plate_armor",
+    "category": "heavy",
+    "base_ac": 18,
+    "dex_cap": 0,
+    "strength_required": 15,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "shield",
+    "item_id": "shield",
+    "category": "shield",
+    "base_ac": 2,
+    "dex_cap": null,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "Ação Usar",
+    "don_minutes": 0,
+    "doff_minutes": 0,
+    "don_action": "utilize",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "chain_mail_plus1",
+    "item_id": "chain_mail_plus1",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "shield_plus1",
+    "item_id": "shield_plus1",
+    "category": "shield",
+    "base_ac": 2,
+    "dex_cap": null,
+    "strength_required": null,
+    "speed_penalty": 0,
+    "stealth_disadvantage": false,
+    "don": "Ação Usar",
+    "don_minutes": 0,
+    "doff_minutes": 0,
+    "don_action": "utilize",
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_acid_chain_mail",
+    "item_id": "armor_resistance_acid_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_cold_chain_mail",
+    "item_id": "armor_resistance_cold_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_fire_chain_mail",
+    "item_id": "armor_resistance_fire_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_force_chain_mail",
+    "item_id": "armor_resistance_force_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_lightning_chain_mail",
+    "item_id": "armor_resistance_lightning_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_necrotic_chain_mail",
+    "item_id": "armor_resistance_necrotic_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_poison_chain_mail",
+    "item_id": "armor_resistance_poison_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_psychic_chain_mail",
+    "item_id": "armor_resistance_psychic_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_radiant_chain_mail",
+    "item_id": "armor_resistance_radiant_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  },
+  {
+    "id": "armor_resistance_thunder_chain_mail",
+    "item_id": "armor_resistance_thunder_chain_mail",
+    "category": "heavy",
+    "base_ac": 16,
+    "dex_cap": 0,
+    "strength_required": 13,
+    "speed_penalty": 10,
+    "stealth_disadvantage": true,
+    "don": "10 minutos",
+    "don_minutes": 10,
+    "doff_minutes": 5,
+    "source": {
+      "page": 92
+    }
+  }
+]

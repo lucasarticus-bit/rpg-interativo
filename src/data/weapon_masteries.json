@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cleave",
+    "name": "Trespassar",
+    "name_en": "Cleave",
+    "description": "Ao acertar corpo a corpo, ataque uma segunda criatura a até 5 ft da primeira e no seu alcance. No acerto, dano da arma sem o modificador de atributo (salvo se negativo). Uma vez por turno.",
+    "params": {
+      "range": 5,
+      "once_per": "turn",
+      "add_ability_to_damage": false
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "graze",
+    "name": "Raspar",
+    "name_en": "Graze",
+    "description": "Ao errar, cause dano igual ao modificador de atributo usado no ataque, do tipo da arma. Só aumenta se o modificador aumentar.",
+    "params": {
+      "damage": "attack_ability_mod"
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "nick",
+    "name": "Talho Rápido",
+    "name_en": "Nick",
+    "description": "O ataque extra da propriedade Leve pode ser feito dentro da ação Atacar, sem gastar a Ação Bônus. Uma vez por turno.",
+    "params": {
+      "once_per": "turn"
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "push",
+    "name": "Empurrar",
+    "name_en": "Push",
+    "description": "Ao acertar, empurre a criatura até 10 ft em linha reta para longe, se ela for Grande ou menor.",
+    "params": {
+      "distance": 10,
+      "max_size": "large"
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "sap",
+    "name": "Debilitar",
+    "name_en": "Sap",
+    "description": "Ao acertar, o alvo tem Desvantagem na próxima jogada de ataque antes do início do seu próximo turno.",
+    "params": {
+      "applies_to": "next_attack",
+      "until": "attacker_next_turn_start"
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "slow",
+    "name": "Retardar",
+    "name_en": "Slow",
+    "description": "Ao acertar e causar dano, reduza o Deslocamento do alvo em 10 ft até o início do seu próximo turno. Vários acertos não passam de 10 ft.",
+    "params": {
+      "speed_reduction": 10,
+      "max_reduction": 10,
+      "until": "attacker_next_turn_start"
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "topple",
+    "name": "Derrubar",
+    "name_en": "Topple",
+    "description": "Ao acertar, o alvo faz resistência de Constituição (CD 8 + modificador usado no ataque + Bônus de Proficiência) ou fica Caído.",
+    "params": {
+      "save_ability": "constitution",
+      "dc_base": 8
+    },
+    "source": {
+      "page": 90
+    }
+  },
+  {
+    "id": "vex",
+    "name": "Afligir",
+    "name_en": "Vex",
+    "description": "Ao acertar e causar dano, você tem Vantagem na próxima jogada de ataque contra essa criatura antes do fim do seu próximo turno.",
+    "params": {
+      "applies_to": "next_attack",
+      "until": "attacker_next_turn_end"
+    },
+    "source": {
+      "page": 90
+    }
+  }
+]

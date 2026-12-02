@@ -1,0 +1,56 @@
+/* Dashboard */
+.hero {
+  padding: var(--space-6) var(--space-4);
+  background:
+    radial-gradient(600px 220px at 50% 0%, rgba(217, 164, 65, 0.18), transparent 70%),
+    var(--c-surface);
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+.hero h1 { margin-bottom: var(--space-2); }
+.hero p { max-width: 38rem; margin-left: auto; margin-right: auto; }
+.hero .card-actions { justify-content: center; }
+.hero-kicker {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: var(--space-3); }
+.tile {
+  display: grid;
+  align-content: start;
+  gap: var(--space-1);
+  height: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  color: var(--c-text);
+  text-decoration: none;
+}
+.tile:hover { border-color: var(--c-accent); background: var(--c-surface-2); }
+.tile strong { font-family: var(--font-title); font-size: var(--text-lg); color: var(--c-accent-strong); }
+.tile span { font-size: var(--text-sm); color: var(--c-text-muted); }
+
+.roll-log { display: grid; gap: var(--space-1); }
+.roll-log li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--c-bg);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+}
+.roll-log small { font-family: var(--font-body); }
+.roll-log strong { font-size: var(--text-lg); }
+
+/* Combate (estrutura) */
+.lineup { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: var(--space-3); }
+.lineup li { display: flex; align-items: center; gap: var(--space-3); min-width: 0; }
+.lineup span { min-width: 0; }

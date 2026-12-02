@@ -1,0 +1,133 @@
+[
+  {
+    "id": "human",
+    "name": "Humano",
+    "name_en": "Human",
+    "description": "Espécie versátil: Inspiração Heroica após Descanso Longo, uma perícia extra e um talento de Origem.",
+    "creature_type": "humanoid",
+    "size": "medium",
+    "size_options": [
+      "medium",
+      "small"
+    ],
+    "speed": 30,
+    "darkvision": 0,
+    "racial_traits": [
+      "resourceful",
+      "skillful",
+      "versatile"
+    ],
+    "attribute_bonuses": {},
+    "source": {
+      "page": 86
+    }
+  },
+  {
+    "id": "dragonborn",
+    "name": "Draconato",
+    "name_en": "Dragonborn",
+    "description": "Descendente de dragões: sopro elemental, resistência ao tipo do ancestral, Visão no Escuro e, no nível 5, voo temporário.",
+    "creature_type": "humanoid",
+    "size": "medium",
+    "size_options": [
+      "medium"
+    ],
+    "speed": 30,
+    "darkvision": 60,
+    "racial_traits": [
+      "draconic_ancestry",
+      "breath_weapon",
+      "draconic_resistance",
+      "dragonborn_darkvision",
+      "draconic_flight"
+    ],
+    "attribute_bonuses": {},
+    "ancestries": [
+      {
+        "id": "black",
+        "name": "Negro",
+        "name_en": "Black",
+        "damage_type": "acid"
+      },
+      {
+        "id": "blue",
+        "name": "Azul",
+        "name_en": "Blue",
+        "damage_type": "lightning"
+      },
+      {
+        "id": "brass",
+        "name": "Latão",
+        "name_en": "Brass",
+        "damage_type": "fire"
+      },
+      {
+        "id": "bronze",
+        "name": "Bronze",
+        "name_en": "Bronze",
+        "damage_type": "lightning"
+      },
+      {
+        "id": "copper",
+        "name": "Cobre",
+        "name_en": "Copper",
+        "damage_type": "acid"
+      },
+      {
+        "id": "gold",
+        "name": "Ouro",
+        "name_en": "Gold",
+        "damage_type": "fire"
+      },
+      {
+        "id": "green",
+        "name": "Verde",
+        "name_en": "Green",
+        "damage_type": "poison"
+      },
+      {
+        "id": "red",
+        "name": "Vermelho",
+        "name_en": "Red",
+        "damage_type": "fire"
+      },
+      {
+        "id": "silver",
+        "name": "Prata",
+        "name_en": "Silver",
+        "damage_type": "cold"
+      },
+      {
+        "id": "white",
+        "name": "Branco",
+        "name_en": "White",
+        "damage_type": "cold"
+      }
+    ],
+    "source": {
+      "page": 84
+    }
+  },
+  {
+    "id": "orc",
+    "name": "Orc",
+    "name_en": "Orc",
+    "description": "Surto de Adrenalina, Resistência Implacável e Visão no Escuro de longo alcance.",
+    "creature_type": "humanoid",
+    "size": "medium",
+    "size_options": [
+      "medium"
+    ],
+    "speed": 30,
+    "darkvision": 120,
+    "racial_traits": [
+      "adrenaline_rush",
+      "orc_darkvision",
+      "relentless_endurance"
+    ],
+    "attribute_bonuses": {},
+    "source": {
+      "page": 86
+    }
+  }
+]

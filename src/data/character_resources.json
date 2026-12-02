@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pc_paladin:lay_on_hands",
+    "character_id": "pc_paladin",
+    "key": "lay_on_hands",
+    "current": 5,
+    "max": 5
+  },
+  {
+    "id": "pc_paladin:spell_slot_1",
+    "character_id": "pc_paladin",
+    "key": "spell_slot_1",
+    "current": 2,
+    "max": 2
+  },
+  {
+    "id": "pc_paladin:magic_initiate_free",
+    "character_id": "pc_paladin",
+    "key": "magic_initiate_free",
+    "current": 1,
+    "max": 1
+  },
+  {
+    "id": "pc_paladin:heroic_inspiration",
+    "character_id": "pc_paladin",
+    "key": "heroic_inspiration",
+    "current": 1,
+    "max": 1
+  },
+  {
+    "id": "pc_fighter:second_wind",
+    "character_id": "pc_fighter",
+    "key": "second_wind",
+    "current": 2,
+    "max": 2
+  },
+  {
+    "id": "pc_fighter:breath_weapon",
+    "character_id": "pc_fighter",
+    "key": "breath_weapon",
+    "current": 2,
+    "max": 2
+  },
+  {
+    "id": "npc_orc:adrenaline_rush",
+    "character_id": "npc_orc",
+    "key": "adrenaline_rush",
+    "current": 2,
+    "max": 2
+  },
+  {
+    "id": "npc_orc:relentless_endurance",
+    "character_id": "npc_orc",
+    "key": "relentless_endurance",
+    "current": 1,
+    "max": 1
+  },
+  {
+    "id": "npc_orc_veteran:adrenaline_rush",
+    "character_id": "npc_orc_veteran",
+    "key": "adrenaline_rush",
+    "current": 2,
+    "max": 2
+  },
+  {
+    "id": "npc_orc_veteran:relentless_endurance",
+    "character_id": "npc_orc_veteran",
+    "key": "relentless_endurance",
+    "current": 1,
+    "max": 1
+  }
+]

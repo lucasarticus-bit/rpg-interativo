@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pc_paladin:athletics",
+    "character_id": "pc_paladin",
+    "proficiency_id": "athletics",
+    "origin": "class"
+  },
+  {
+    "id": "pc_paladin:persuasion",
+    "character_id": "pc_paladin",
+    "proficiency_id": "persuasion",
+    "origin": "class"
+  },
+  {
+    "id": "pc_paladin:insight",
+    "character_id": "pc_paladin",
+    "proficiency_id": "insight",
+    "origin": "background"
+  },
+  {
+    "id": "pc_paladin:religion",
+    "character_id": "pc_paladin",
+    "proficiency_id": "religion",
+    "origin": "background"
+  },
+  {
+    "id": "pc_paladin:calligraphers_supplies",
+    "character_id": "pc_paladin",
+    "proficiency_id": "calligraphers_supplies",
+    "origin": "background"
+  },
+  {
+    "id": "pc_paladin:perception",
+    "character_id": "pc_paladin",
+    "proficiency_id": "perception",
+    "origin": "species"
+  },
+  {
+    "id": "pc_paladin:medicine",
+    "character_id": "pc_paladin",
+    "proficiency_id": "medicine",
+    "origin": "feat"
+  },
+  {
+    "id": "pc_paladin:intimidation",
+    "character_id": "pc_paladin",
+    "proficiency_id": "intimidation",
+    "origin": "feat"
+  },
+  {
+    "id": "pc_paladin:survival",
+    "character_id": "pc_paladin",
+    "proficiency_id": "survival",
+    "origin": "feat"
+  },
+  {
+    "id": "pc_fighter:perception",
+    "character_id": "pc_fighter",
+    "proficiency_id": "perception",
+    "origin": "class"
+  },
+  {
+    "id": "pc_fighter:survival",
+    "character_id": "pc_fighter",
+    "proficiency_id": "survival",
+    "origin": "class"
+  },
+  {
+    "id": "pc_fighter:athletics",
+    "character_id": "pc_fighter",
+    "proficiency_id": "athletics",
+    "origin": "background"
+  },
+  {
+    "id": "pc_fighter:intimidation",
+    "character_id": "pc_fighter",
+    "proficiency_id": "intimidation",
+    "origin": "background"
+  },
+  {
+    "id": "pc_fighter:gaming_set",
+    "character_id": "pc_fighter",
+    "proficiency_id": "gaming_set",
+    "origin": "background"
+  },
+  {
+    "id": "npc_orc_veteran:athletics",
+    "character_id": "npc_orc_veteran",
+    "proficiency_id": "athletics",
+    "origin": "monster"
+  },
+  {
+    "id": "npc_orc_veteran:perception",
+    "character_id": "npc_orc_veteran",
+    "proficiency_id": "perception",
+    "origin": "monster"
+  }
+]

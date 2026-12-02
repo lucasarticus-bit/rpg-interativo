@@ -9,7 +9,8 @@
   let form = null;
   let outcome = null; // { result } | { error }
   let rng = null;
-  let sequence = 0;
+  let sequence = 0; // ids do historico
+  let rollSeq = 0; // rolagem em andamento na mesa de dados
   let returnFocus = null;
 
   const logic = () => RPG.ui.diceLogic;
@@ -49,6 +50,7 @@
   function set(patch) {
     form = logic().change(form, patch);
     outcome = null;
+    rollSeq += 1;
     draw();
   }
 
@@ -83,6 +85,7 @@
     if (!panel) return;
     form = logic().defaults();
     outcome = null;
+    rollSeq += 1;
     refresh();
   }
 
@@ -120,12 +123,29 @@
     }
     if (!rng) rng = RPG.core.rng.seeded(context.seed());
     const rolled = logic().roll(form, { core: RPG.core, rng });
-    outcome = rolled.ok ? { result: rolled.result } : { error: rolled.reason };
+    if (!rolled.ok) {
+      outcome = { error: rolled.reason };
+      draw();
+      return;
+    }
+    // O motor ja decidiu: a mesa de dados so mostra o lancamento (e o resultado aparece quando eles param).
+    rollSeq += 1;
+    const mine = rollSeq;
+    const toss = RPG.ui.table.available(rolled.result.dice);
+    const saving = save(rolled.result, { characterId: form.characterId, context: form.label || 'Rolador' });
+    if (toss) {
+      outcome = { pending: true };
+      draw();
+      await RPG.ui.table.throw(rolled.result.dice);
+      // outra rolagem tomou a mesa, ou a pessoa mexeu no formulario enquanto os dados rolavam
+      if (mine !== rollSeq || !outcome || !outcome.pending) return;
+    }
+    // stage: null = a mesa ja mostrou os dados; undefined = desenhar o dado simples.
+    outcome = { result: rolled.result, stage: toss ? null : undefined };
     draw();
-    if (!rolled.ok) return;
     RPG.ui.dom.replace(announcer, `${rolled.result.expression}: total ${rolled.result.total}`);
     reveal();
-    const saved = await save(rolled.result, { characterId: form.characterId, context: form.label || 'Rolador' });
+    const saved = await saving;
     // Falha de gravacao ja aparece no aviso fixo de salvamento; aqui so recusas.
     if (!saved.ok && context.store.status() !== 'error') RPG.ui.toast.result(saved);
   }
@@ -165,9 +185,13 @@
     const { h } = RPG.ui.dom;
     if (!outcome) return h('p', { class: 'muted' }, 'O resultado aparece aqui.');
     if (outcome.error) return h('p', { class: 'notice tone-danger', role: 'alert', testid: 'dice-error' }, outcome.error);
+    if (outcome.pending) return h('p', { class: 'muted', testid: 'dice-pending' }, 'Lançando os dados…');
     const r = outcome.result;
     const flat = r.modifier ? `Modificador ${RPG.ui.format.signed(r.modifier)}` : 'Sem modificador';
+    // O mesmo no de dados serve aos redesenhos seguintes: a animacao roda uma vez por rolagem.
+    if (outcome.stage === undefined) outcome.stage = RPG.ui.components.diceStage(r.dice, { size: 56 });
     return h('div', { class: 'dice-outcome' },
+      outcome.stage,
       h('p', { class: 'muted' }, r.expression, r.mode !== 'normal' ? ` · ${logic().MODE_LABELS[r.mode]}` : ''),
       RPG.ui.components.dieList(r.dice, 'dice-individual'),
       h('p', { class: 'muted' }, flat),
@@ -261,6 +285,12 @@
         label: 'Rolar', testid: 'dice-roll', variant: 'primary', className: 'btn-block',
         disabledReason: ready.ok ? null : ready.reason, onClick: doRoll,
       }),
+      RPG.ui.table.supported() ? RPG.ui.components.option({
+        type: 'checkbox', name: 'dice-table', testid: 'dice-table-toggle',
+        label: 'Lançar os dados na mesa', description: 'Os dados rolam na tela e o resultado aparece quando param.',
+        checked: RPG.ui.table.enabled(),
+        onChange: (on) => { RPG.ui.table.setEnabled(on); draw(); },
+      }) : null,
       h('div', { class: 'dice-result', testid: 'dice-result' }, resultView()),
       historyView(db)));
   }

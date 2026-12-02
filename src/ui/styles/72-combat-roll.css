@@ -1,0 +1,24 @@
+/* Lancamento dos dados no combate: cartao embaixo, por baixo da mesa de dados (z-index 70). */
+.combat-roll { position: fixed; inset: 0; z-index: 65; display: grid; align-items: end; justify-items: center; padding: var(--space-3); }
+.combat-roll[hidden] { display: none; }
+.combat-roll-backdrop { position: absolute; inset: 0; background: rgba(8, 5, 4, 0.55); }
+.combat-roll-card {
+  position: relative;
+  display: grid;
+  gap: var(--space-3);
+  width: min(26rem, 100%);
+  max-height: calc(100vh - 2 * var(--space-3));
+  overflow-y: auto;
+  padding: var(--space-4);
+  background: var(--c-surface-2);
+  border: 2px solid var(--c-accent);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+.combat-roll-card > * { min-width: 0; margin: 0; }
+.combat-roll-card h2 { font-size: var(--text-lg); }
+.combat-roll-steps { display: flex; gap: var(--space-2); list-style: none; padding: 0; font-size: var(--text-xs); text-transform: uppercase; color: var(--c-text-muted); }
+.combat-roll-steps li { padding: 0.1rem 0.5rem; border: 1px solid var(--c-border); border-radius: 999px; }
+.combat-roll-steps li.is-current { color: var(--c-on-accent); background: var(--c-accent); border-color: var(--c-accent); }
+.combat-roll-steps li.is-done { color: var(--c-success); border-color: var(--c-success); }
+.combat-roll-result { font-size: var(--text-md); line-height: 1.4; }

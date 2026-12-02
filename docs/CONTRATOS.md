@@ -241,8 +241,9 @@ Regras de formato:
 
 ## 5. `combat`
 ```
-combat.engine.start({id?, name, map_id, participants:[{character_id, team:"players"|"enemies", x?, y?}], options?:{npcPotion:"auto"|"start"|"never"}}, db, {seed?, rng?, now?}) -> { ok, reason?, state, events, pending }
+combat.engine.start({id?, name, map_id, participants:[{character_id, team:"players"|"enemies", x?, y?}], options?:{npcPotion:"auto"|"start"|"never", master?:boolean}}, db, {seed?, rng?, now?}) -> { ok, reason?, state, events, pending }
 // npcPotion (padrão "auto", S-14): "start" = o NPC começa já sob efeito da poção, que é consumida
+// master (padrão false, S-53): true = modo mestre; combat.ai.next(state) devolve sempre null e a interface entrega a vez de todos ao usuário. O motor não muda: participant.controller continua valendo para a ordem de iniciativa (S-3). state.options.master fica salvo no estado.
 combat.engine.legalActions(state, participantId) -> Acao[]
 combat.engine.dispatch(state, intent, {rng?, now?}) -> { ok, reason?, state, events, pending }
 combat.engine.current(state) -> participantId

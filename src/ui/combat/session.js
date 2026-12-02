@@ -100,6 +100,12 @@
     return { ok: true, db: current, log };
   }
 
+  // Quem decide por esse participante e uma pessoa (no modo mestre, todos; senao, os que nao sao do sistema).
+  const isHuman = (state, pid) => {
+    const p = state.participants[pid];
+    return Boolean(p) && (Boolean(state.options && state.options.master) || p.controller !== 'ai');
+  };
+
   const usesTargetList = (type) => type === 'cast' || type === 'use_skill';
 
   // Quantos alvos a acao aceita com a opcao de pagamento escolhida.
@@ -198,7 +204,7 @@
     KEEP_ENCOUNTERS,
     delay: 900,
     activeRow, latestRow, prune, mergeTables, applyState, save, abandon, readiness, restoreAll,
-    buildIntent, targetLimit, isImmediate, ensureAI, cancel,
+    buildIntent, targetLimit, isImmediate, ensureAI, cancel, isHuman,
     busy: () => timer !== null,
   };
   (RPG.ui = RPG.ui || {}).combatSession = api;

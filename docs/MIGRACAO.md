@@ -48,5 +48,5 @@ Recomendações:
 - "Rolar cura" (Cura Ferimentos, Retomar o Fôlego) fora do combate só rola o dado; não aplica PV nem gasta recurso. Em combate, tudo é aplicado.
 - A mensagem de movimento recusado é a mesma para "longe demais" e "parede".
 - A IA não pode ser pausada; células do tabuleiro no celular são pequenas (27 px).
-- Sem animações de dano ou movimento.
+- Os dados são lançados numa mesa 3D com física (dice-box-threejs, MIT; ver LICENCAS_TERCEIROS), que pesa cerca de 550 KB no HTML e só roda no primeiro lançamento. Sem animações de dano ou movimento. No combate, a pessoa lança os dados do próprio acerto e dano (S-52); os ataques do sistema (oponentes) acontecem direto, sem lançamento. Na versão com Supabase, o servidor continua decidindo os valores e o cliente só os apresenta.
 - Exportar/importar testado só por testes automáticos.

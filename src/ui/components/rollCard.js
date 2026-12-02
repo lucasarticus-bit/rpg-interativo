@@ -16,15 +16,36 @@
     container.appendChild(announcer);
   }
 
-  function hide() {
-    if (!region) return;
+  let showing = 0; // numero do resultado que deve aparecer (descarta os atrasados da mesa de dados)
+
+  function clearCard() {
     region.setAttribute('hidden', '');
     RPG.ui.dom.clear(region);
+  }
+
+  function hide() {
+    if (!region) return;
+    showing += 1;
+    clearCard();
   }
 
   // { title, subtitle, entry:{expression,dice,modifier,total}, badges, details, follow:{label,onClick} }
   function show(data) {
     if (!region) return;
+    showing += 1;
+    const mine = showing;
+    // Com a mesa de dados, o cartao aparece quando os dados param; senao, na hora com o dado simples.
+    if (RPG.ui.table.available(data.entry.dice)) {
+      clearCard();
+      RPG.ui.table.throw(data.entry.dice).then((shown) => {
+        if (mine === showing) render(data, !shown);
+      });
+      return;
+    }
+    render(data, true);
+  }
+
+  function render(data, withStage) {
     const { h, replace } = RPG.ui.dom;
     const { button, badge, dieList } = RPG.ui.components;
     const { entry } = data;
@@ -36,6 +57,7 @@
           label: 'Fechar resultado', testid: 'roll-close', icon: 'close', iconOnly: true, variant: 'ghost',
           onClick: hide,
         })),
+      withStage ? RPG.ui.components.diceStage(entry.dice, { size: 52, testid: 'roll-stage' }) : null,
       h('div', { class: 'roll-card-body' },
         h('p', { class: 'dice-total' }, h('span', null, 'Total'), h('strong', { testid: 'roll-total' }, entry.total)),
         h('div', { class: 'stack' },

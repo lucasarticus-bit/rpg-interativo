@@ -260,6 +260,21 @@ Complemento de `REGRAS.md`. Cada item traz o que o SRD 5.2.1 diz (com página), 
 - MVP: botão de simulação, fora do combate, que devolve PV, condição e recursos ao máximo sem alterar nível, escolhas ou inventário; monstros voltam ao estado inicial. Não é regra do SRD e a tela diz isso.
 - Por quê: permite repetir o encontro depois de uma derrota ou vitória.
 
+**S-51. Animação dos dados é só visual** [Decisão do agente principal]
+- SRD: os dados definem o resultado (p. 5-6).
+- MVP: o motor sorteia com a semente e só depois os dados são lançados numa mesa 3D com física, que vira as faces do dado parado para mostrar o valor já decidido (a biblioteca roda a física e depois ajusta o número). O resultado aparece quando eles param; a lista de números continua na tela. A mesa aceita d6, d8, d10, d12 e d20, até 12 dados por rolagem; com d4 (a biblioteca não fixa o valor dele), mais dados, sem WebGL ou com a mesa desligada, usa-se o dado 3D simples. A pessoa liga e desliga a mesa no rolador; sem escolha dela, "reduzir movimento" do sistema a mantém desligada. O d10 mostra 0 na face do 10, como nos dados físicos.
+- Por quê: dá retorno visual sem deixar a animação decidir nada.
+
+**S-52. Lançar os dados no combate** [Decisão do agente principal]
+- SRD: o jogador rola o d20 de ataque e depois o dano (p. 5-6, 14).
+- MVP: quando uma ação de personagem do jogador gera rolagens (ataque, dano, Retomar o Fôlego, reações etc.) e a mesa de dados está ligada, o motor decide a ação, mas a tela só aplica o novo estado depois de a pessoa lançar o d20 de acerto e, se houver, os dados de dano, e clicar em "Continuar" (ou "Pular animação"). Os dados caem na mesa com o valor que o motor já gravou, e o texto do resultado vem do log do motor. Se a pessoa recarregar a página no meio, a ação não foi gravada e, como a semente é a mesma, repetir a ação dá o mesmo resultado. Ataques e rolagens dos oponentes (sistema) não têm lançamento: acontecem direto. Com a mesa desligada, o fluxo é o de antes, sem pedir lançamento.
+- Por quê: dá a sensação de lançar os dados sem tirar do motor a decisão do resultado.
+
+**S-53. Modo mestre** [Decisão do agente principal]
+- SRD: o Mestre decide as ações dos monstros e dos PNJs (p. 5).
+- MVP: na preparação do combate há "Jogar como jogador" (padrão: o sistema joga o oponente) e "Jogar como mestre". No modo mestre, a pessoa controla todos os combatentes, inclusive o NPC: o sistema não joga turno nem decisão nenhuma, e as ações, decisões pendentes e lançamentos de dados (S-52) do NPC aparecem para ela. O modo fica salvo no estado do combate. A poção "Automático" só vale para o sistema; no modo mestre o NPC bebe se a pessoa usar o item. A ordem de iniciativa continua usando S-3 (jogador antes de NPC em empate), que não muda com o modo.
+- Por quê: permite controlar os dois lados para testar, mediar ou jogar sozinho.
+
 ## F. Texto
 
 **S-49. Tradução** [Plano]

@@ -38,13 +38,22 @@ function sources({ ui = true } = {}) {
     data: readData(),
     scripts: layers.flatMap((layer) => walk(path.join(SRC, layer), '.js')),
     styles: walk(path.join(SRC, 'ui'), '.css'),
+    // Bibliotecas de terceiros: nao entram nos testes; o app as executa so quando precisa.
+    vendor: walk(path.join(SRC, 'vendor'), '.js'),
   };
 }
 
 const forScript = (text) => text.replace(/<\/(script)/gi, '<\\/$1').replace(/<!--/g, '<\\!--');
 
 function build() {
-  const { data, scripts, styles } = sources({ ui: true });
+  const { data, scripts, styles, vendor } = sources({ ui: true });
+  // Texto inerte (type="text/plain"): so e executado no primeiro uso, sem custo na abertura da pagina.
+  const vendorBlocks = vendor.map((file) => {
+    const name = path.basename(file, '.js');
+    const code = fs.readFileSync(file, 'utf8');
+    new Function(code); // falha o build em erro de sintaxe
+    return `<script type="text/plain" id="rpg-vendor-${name}">\n${forScript(code)}\n</script>`;
+  });
   const css = styles.map((f) => fs.readFileSync(f, 'utf8')).join('\n');
   const dataJson = JSON.stringify(data)
     .replace(/</g, '\\u003c')
@@ -75,6 +84,7 @@ ${css.replace(/<\/(style)/gi, '<\\/$1')}
 window.RPG = { data: ${dataJson} };
 </script>
 ${modules.join('\n')}
+${vendorBlocks.join('\n')}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var root = document.getElementById('app');

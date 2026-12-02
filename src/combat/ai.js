@@ -195,6 +195,7 @@
 
   function next(state) {
     if (!state || state.status !== 'active') return null;
+    if (state.options && state.options.master) return null; // modo mestre: ninguem e do sistema
     if (state.pending) {
       const owner = state.participants[state.pending.pid];
       return owner && owner.controller === 'ai' ? decisionIntent(state) : null;

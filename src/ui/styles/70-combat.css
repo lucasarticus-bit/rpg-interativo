@@ -109,3 +109,6 @@
 .combat-log .log-combat_end { border-left: 3px solid var(--c-success); font-weight: 700; }
 .combat-log .log-damage, .combat-log .log-unconscious { color: #ffd0c6; }
 @media (prefers-reduced-motion: reduce) { .token.is-turn { animation: none; } }
+
+/* Escolha de quem joga (jogador ou mestre) na preparacao */
+.options-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--space-3); }

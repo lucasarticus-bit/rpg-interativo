@@ -162,6 +162,8 @@
     const map = buildMap(config.map_id);
     if (!map) return refuse('Mapa não encontrado.');
     const npcPotion = (config.options && config.options.npcPotion) || 'auto';
+    // Modo mestre: a pessoa controla todos os combatentes e o sistema (IA) nao joga nenhum turno.
+    const master = Boolean(config.options && config.options.master);
     if (!POTION_MODES.includes(npcPotion)) return refuse('Opção de poção do NPC inválida.');
     const ids = config.participants.map((p) => p.character_id);
     if (new Set(ids).size !== ids.length) return refuse('Participante repetido.');
@@ -192,7 +194,7 @@
       stack: [],
       autoEnd: false,
       seq: 0,
-      options: { npcPotion },
+      options: { npcPotion, master },
       rng: { seed, state: RPG.core.rng.seeded(seed).getState() },
       updated_at: null,
     };

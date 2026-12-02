@@ -34,6 +34,7 @@
       ctx.state.setup = {
         players: players.filter((r) => r.in_default_encounter).map((r) => r.id),
         enemy: enemy ? enemy.id : null,
+        mode: 'player', // 'player': joga o grupo; 'master': joga todos, inclusive o oponente
         potion: 'auto',
         seed: fixed === null ? '' : String(fixed),
       };
@@ -52,7 +53,7 @@
         ...setup.players.map((id) => ({ character_id: id, team: 'players' })),
         ...(setup.enemy ? [{ character_id: setup.enemy, team: 'enemies' }] : []),
       ],
-      options: { npcPotion: setup.potion },
+      options: { npcPotion: setup.potion, master: setup.mode === 'master' },
     };
   }
 
@@ -125,6 +126,19 @@
     return h('div', { class: 'view', testid: 'combat-setup' },
       h('section', { class: 'block' }, h('h2', null, 'Grupo'), h('div', { class: 'grid' }, playerCards)),
       h('section', { class: 'block' }, h('h2', null, 'Oponente'), h('div', { class: 'grid' }, enemyCards)),
+      h('section', { class: 'panel stack', testid: 'setup-mode' },
+        h('h2', null, 'Quem joga'),
+        h('div', { class: 'options-row' },
+          option({
+            type: 'radio', name: 'setup-mode', testid: 'setup-mode-player', label: 'Jogar como jogador',
+            description: 'Você controla o grupo. O sistema joga o turno do oponente.',
+            checked: setup.mode !== 'master', onChange: (on) => { if (on) { setup.mode = 'player'; ctx.refresh(); } },
+          }),
+          option({
+            type: 'radio', name: 'setup-mode', testid: 'setup-mode-master', label: 'Jogar como mestre',
+            description: 'Você controla todos os combatentes, inclusive o oponente (NPC). O sistema não joga nenhum turno.',
+            checked: setup.mode === 'master', onChange: (on) => { if (on) { setup.mode = 'master'; ctx.refresh(); } },
+          }))),
       h('section', { class: 'panel stack' },
         h('h2', null, 'Opções'),
         h('p', { class: 'muted' }, `Mapa: ${map.name} (${map.width} × ${map.height} quadrados). ${map.description}`),
@@ -133,7 +147,9 @@
           h('select', {
             id: 'setup-potion', testid: 'setup-potion', value: setup.potion,
             onChange: (event) => { setup.potion = event.target.value; ctx.refresh(); },
-          }, POTION.map((p) => h('option', { value: p.id }, p.label)))),
+          }, POTION.map((p) => h('option', { value: p.id }, p.label))),
+          setup.mode === 'master' && setup.potion === 'auto'
+            ? h('small', { class: 'muted', testid: 'setup-potion-master' }, 'No modo mestre, "Automático" não faz nada: o oponente só bebe a poção se você usar o item.') : null),
         h('div', { class: 'field field-narrow' },
           h('label', { for: 'setup-seed' }, 'Semente dos dados (vazio = aleatória)'),
           h('input', {
@@ -157,6 +173,7 @@
   // ---------- combate ----------
 
   async function send(ctx, intent) {
+    if (ctx.state.rolling) return; // lancando os dados da acao anterior
     const row = session().activeRow(ctx.store.db());
     if (!row) return;
     const result = RPG.combat.engine.dispatch(row.state, intent);
@@ -164,6 +181,16 @@
       ctx.state.message = { tone: 'danger', text: result.reason };
       ctx.refresh();
       return;
+    }
+    // O motor ja decidiu; antes de mostrar o resultado no tabuleiro a pessoa lanca os dados (acerto e dano).
+    const planned = RPG.ui.table.enabled() ? RPG.ui.combatRoll.plan(row.state, result) : null;
+    if (planned) {
+      ctx.state.rolling = true;
+      try {
+        await RPG.ui.combatRoll.run(planned);
+      } finally {
+        ctx.state.rolling = false;
+      }
     }
     ctx.state.message = null;
     ctx.state.sel = null;
@@ -180,7 +207,7 @@
     const owner = current ? state.participants[current] : null;
     const pending = state.status === 'active' ? state.pending : null;
     const pendingOwner = pending ? state.participants[pending.pid] : null;
-    const myTurn = state.status === 'active' && !pending && Boolean(owner) && owner.controller !== 'ai';
+    const myTurn = state.status === 'active' && !pending && Boolean(owner) && session().isHuman(state, current);
     const actions = myTurn ? RPG.combat.engine.legalActions(state, current) : [];
     const sel = ctx.state.sel;
     const selected = sel ? actions.find((a) => a.id === sel.actionId && a.enabled) || null : null;
@@ -228,7 +255,7 @@
       .sort((a, b) => Number(a.status === 'dead') - Number(b.status === 'dead'));
     if (v.pending) {
       const cellChoice = v.pending.options.some((o) => String(o.id).startsWith('cell:'));
-      if (cellChoice && v.pendingOwner.controller !== 'ai') {
+      if (cellChoice && session().isHuman(v.state, v.pending.pid)) {
         return send(ctx, { type: 'resolve', pid: v.pending.pid, decisionId: v.pending.id, choice: `cell:${x}:${y}` });
       }
       return here.length ? inspect(ctx, v, here[0].id) : say(ctx, 'info', 'Há uma decisão pendente.');
@@ -265,7 +292,7 @@
     const chosen = new Set(selected && ctx.state.sel ? ctx.state.sel.targets : []);
     const area = new Set();
     const { key } = RPG.ui.combatBoard;
-    if (v.pending && v.pendingOwner.controller !== 'ai' && v.pending.context.cells) {
+    if (v.pending && session().isHuman(state, v.pending.pid) && v.pending.context.cells) {
       for (const c of v.pending.context.cells) reach.set(key(c.x, c.y), c.cost);
     } else if (v.myTurn && !selected && v.move && v.move.enabled) {
       for (const c of v.move.cells) reach.set(key(c.x, c.y), c.cost);
@@ -297,7 +324,8 @@
         h('p', { class: 'combat-round', testid: 'combat-round' }, `Rodada ${state.round}`),
         h('p', { class: 'combat-turn', testid: 'combat-turn' },
           active ? `Turno de ${v.owner ? v.owner.name : '—'}` : 'Combate encerrado'),
-        system ? badge('Vez do sistema…', 'info', { testid: 'combat-ai' }) : null),
+        system ? badge('Vez do sistema…', 'info', { testid: 'combat-ai' }) : null,
+        state.options && state.options.master ? badge('Modo mestre', 'warn', { testid: 'combat-master' }) : null),
       active ? button({
         label: 'Abandonar combate', testid: 'combat-abandon', variant: 'danger',
         onClick: async () => {
@@ -364,7 +392,7 @@
     if (v.pending && ctx.state.pendingId !== v.pending.id) {
       ctx.state.pendingId = v.pending.id;
       const first = v.pending.options.find((o) => !String(o.id).startsWith('cell:'));
-      if (first && v.pendingOwner.controller !== 'ai') focusLater(`pending-option-${combatControls.testId(first.id)}`);
+      if (first && session().isHuman(state, v.pending.pid)) focusLater(`pending-option-${combatControls.testId(first.id)}`);
     }
 
     const board = combatBoard.render({

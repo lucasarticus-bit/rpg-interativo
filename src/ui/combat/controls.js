@@ -164,7 +164,7 @@
     const { button } = RPG.ui.components;
     const pending = state.pending;
     const owner = state.participants[pending.pid];
-    const system = owner && owner.controller === 'ai';
+    const system = Boolean(owner) && !RPG.ui.combatSession.isHuman(state, pending.pid);
     const cells = pending.options.filter((o) => String(o.id).startsWith('cell:'));
     const others = pending.options.filter((o) => !String(o.id).startsWith('cell:'));
     return h('section', {

@@ -1,0 +1,13 @@
+/* Mesa de dados: cena 3D transparente por cima do app; nunca recebe cliques. */
+.dice-table {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.dice-table.is-active { opacity: 1; }
+.dice-table.is-fading { opacity: 0; transition-duration: 0.7s; }
+.dice-table canvas { display: block; width: 100% !important; height: 100% !important; }

@@ -1,0 +1,899 @@
+/* Dados 3D (d4, d6, d8, d10, d12, d20).
+ * Baseado em "die-3d" 1.1.6, de Randy Vroegop, repositório vroegop/dice-webcomponent no GitHub,
+ * licença MIT, Copyright (c) 2023 Randy Vroegop. Aviso completo em docs/LICENCAS_TERCEIROS.md.
+ * Adaptado: sem custom element nem shadow DOM, seletores com escopo .die3d-dN, resultado
+ * definido pelo motor de regras (a animação só mostra o valor recebido).
+ * Gerado a partir do original; ajustes finos ficam no bloco "Ajustes" no fim. */
+
+/* ---- d4 ---- */
+.die3d-d4,
+.die3d-d4 * {
+  transform-style: preserve-3d;
+}
+.die3d-d4 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.6)));
+}
+.die3d-d4::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, -50px);
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d4 .die3d-body {
+  width: var(--die-size, 90px);
+  height: var(--die-size, 90px);
+  transform-style: preserve-3d;
+  transition: transform var(--roll-time) ease-out;
+  transform: rotateX(-170deg) rotateY(25deg) rotateZ(-1turn) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 18));
+  scale: 1.15;
+}
+.die3d-d4 .die3d-body .face.face-1 {
+  transform: rotateX(44deg) rotateY(0deg);
+}
+.die3d-d4 .die3d-body .face.face-2 {
+  transform: rotateY(90deg) rotateX(44deg);
+}
+.die3d-d4 .die3d-body .face.face-3 {
+  transform: rotateX(-44deg) rotateY(180deg);
+}
+.die3d-d4 .die3d-body .face.face-4 {
+  transform: rotateY(270deg) rotateX(44deg);
+}
+.die3d-d4 .die3d-body .face.face-5 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(270deg) rotateX(224deg);
+}
+.die3d-d4 .die3d-body .face.face-6 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(180deg) rotateX(224deg);
+}
+.die3d-d4 .die3d-body .face.face-7 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(90deg) rotateX(224deg);
+}
+.die3d-d4 .die3d-body .face.face-8 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateX(224deg) rotateY(0deg);
+}
+.die3d-d4 .die3d-body[data-face="1"] {
+  transform: rotateX(-43deg) rotateY(0deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d4 .die3d-body[data-face="2"] {
+  transform: rotateX(-43deg) rotateY(270deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 4));
+}
+.die3d-d4 .die3d-body[data-face="3"] {
+  transform: rotateX(-43deg) rotateY(180deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d4 .die3d-body[data-face="4"] {
+  transform: rotateX(-43deg) rotateY(90deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 28));
+}
+.die3d-d4 .die3d-body[data-face="5"] {
+  transform: rotateX(136deg) rotateY(90deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 26)) translateZ(calc(var(--die-size, 90px) / 120 * -1));
+}
+.die3d-d4 .die3d-body[data-face="6"] {
+  transform: rotateX(136deg) rotateY(180deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 16)) translateX(calc(var(--die-size, 90px) / 120 * -12));
+}
+.die3d-d4 .die3d-body[data-face="7"] {
+  transform: rotateX(136deg) rotateY(270deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 4));
+}
+.die3d-d4 .die3d-body[data-face="8"] {
+  transform: rotateX(136deg) rotateY(0deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 16)) translateX(calc(var(--die-size, 90px) / 120 * -13));
+}
+.die3d-d4 .die3d-body .face {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  margin: 0 calc(var(--die-size, 90px) * -0.25);
+  border-left: calc(var(--die-size, 90px) / 200 * 70) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 200 * 70) solid transparent;
+  border-bottom: calc(var(--die-size, 90px) / 2) solid var(--die-color-even);
+  transform-style: preserve-3d;
+  counter-increment: steps 1;
+  transform-origin: top center;
+}
+.die3d-d4 .die3d-body .face:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d4 .die3d-body .face:before {
+  content: counter(steps);
+  position: absolute;
+  top: calc(var(--die-size, 90px) / 200 * 15);
+  left: calc(var(--die-size, 90px) / 200 * -52);
+  color: var(--value-color);
+  font-size: calc(var(--die-size, 90px) / 4);
+  text-align: center;
+  line-height: calc(var(--die-size, 90px) / 2);
+  width: calc(var(--die-size, 90px) / 200 * 104);
+  height: calc(var(--die-size, 90px) / 2);
+}
+.die3d-d4 .die3d-body .face.face-5:before {
+    content: '1';
+}
+.die3d-d4 .die3d-body .face.face-6:before {
+    content: '2';
+}
+.die3d-d4 .die3d-body .face.face-7:before {
+    content: '3';
+}
+.die3d-d4 .die3d-body .face.face-8:before {
+    content: '4';
+}
+.die3d-d4 .die3d-body .face:before:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d4 .die3d-body[data-face="1"] .face-1,
+.die3d-d4 .die3d-body[data-face="2"] .face-2,
+.die3d-d4 .die3d-body[data-face="3"] .face-3,
+.die3d-d4 .die3d-body[data-face="4"] .face-4 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- d6 ---- */
+.die3d-d6,
+.die3d-d6 * {
+  transform-style: preserve-3d;
+}
+.die3d-d6 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.6)));
+  --face-size: calc(var(--die-size, 90px) * 0.7);
+  padding: calc(var(--die-size, 90px) * 0.15);
+  height: var(--face-size);
+  width: var(--face-size);
+  display: inline-block;
+}
+.die3d-d6::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, calc(var(--die-size, 90px) * -0.6));
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d6 .die3d-body {
+position: absolute;
+  height: var(--face-size);
+  width: var(--face-size);
+  transition: transform var(--roll-time) ease-out, scale 0.2s ease-out;
+  transform-style: preserve-3d;
+  transform-origin: center center;
+  transform: rotateX(2.075turn) rotateY(-0.125turn) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body .face {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--face-size);
+  height: var(--face-size);
+  background: var(--die-color-even);
+  color: var(--value-color);
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  font-size: calc(var(--face-size) / 2);
+}
+.die3d-d6 .die3d-body .face-1 {
+  background: var(--die-color-odd);
+  transform: translateX(-50%) translateY(-50%) translateZ(calc(var(--face-size) / 2));
+}
+.die3d-d6 .die3d-body .face-2 {
+    transform: translateX(0%) translateY(-50%) rotateY(0.25turn);
+}
+.die3d-d6 .die3d-body .face-3 {
+    transform: translateX(-50%) translateY(0%) rotateX(0.75turn);
+}
+.die3d-d6 .die3d-body .face-4 {
+    transform: translateX(-50%) translateY(-100%) rotateX(0.75turn) rotateY(0.5turn);
+}
+.die3d-d6 .die3d-body .face-5 {
+    transform: translateX(-100%) translateY(-50%) rotateY(0.25turn) rotateX(0.5turn);
+}
+.die3d-d6 .die3d-body .face-6 {
+  background: var(--die-color-odd);
+  transform: translateX(-50%) translateY(-50%) translateZ(calc(var(--face-size) / -2)) rotateX(0.5turn);
+}
+.die3d-d6 .die3d-body[data-face="1"] {
+  transform: rotateX(1turn) rotateY(0) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="2"] {
+  transform: rotateX(0turn) rotateY(0.75turn) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="3"] {
+  transform: rotateX(0.25turn) rotateY(0) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="4"] {
+  transform: rotateX(0.75turn) rotateY(0.5turn) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="5"] {
+  transform: rotateX(0.5turn) rotateY(0.75turn) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="6"] {
+  transform: rotateX(0.5turn) rotateY(0turn) rotateZ(var(--total-rolls));
+}
+.die3d-d6 .die3d-body[data-face="1"] .face-1,
+.die3d-d6 .die3d-body[data-face="2"] .face-2,
+.die3d-d6 .die3d-body[data-face="3"] .face-3,
+.die3d-d6 .die3d-body[data-face="4"] .face-4,
+.die3d-d6 .die3d-body[data-face="5"] .face-5,
+.die3d-d6 .die3d-body[data-face="6"] .face-6 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- d8 ---- */
+.die3d-d8,
+.die3d-d8 * {
+  transform-style: preserve-3d;
+}
+.die3d-d8 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.6)));
+}
+.die3d-d8::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, -50px);
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d8 .die3d-body {
+  width: var(--die-size, 90px);
+  height: var(--die-size, 90px);
+  transform-style: preserve-3d;
+  transition: transform var(--roll-time) ease-out;
+  transform: rotateX(-170deg) rotateY(25deg) rotateZ(-1turn) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 18));
+  scale: 1.15;
+}
+.die3d-d8 .die3d-body .face.face-1 {
+  transform: rotateX(44deg) rotateY(0deg);
+}
+.die3d-d8 .die3d-body .face.face-2 {
+  transform: rotateY(90deg) rotateX(44deg);
+}
+.die3d-d8 .die3d-body .face.face-3 {
+  transform: rotateX(-44deg) rotateY(180deg);
+}
+.die3d-d8 .die3d-body .face.face-4 {
+  transform: rotateY(270deg) rotateX(44deg);
+}
+.die3d-d8 .die3d-body .face.face-5 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(270deg) rotateX(224deg);
+}
+.die3d-d8 .die3d-body .face.face-6 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(180deg) rotateX(224deg);
+}
+.die3d-d8 .die3d-body .face.face-7 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(90deg) rotateX(224deg);
+}
+.die3d-d8 .die3d-body .face.face-8 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateX(224deg) rotateY(0deg);
+}
+.die3d-d8 .die3d-body[data-face="1"] {
+  transform: rotateX(-43deg) rotateY(0deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d8 .die3d-body[data-face="2"] {
+  transform: rotateX(-43deg) rotateY(270deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 4));
+}
+.die3d-d8 .die3d-body[data-face="3"] {
+  transform: rotateX(-43deg) rotateY(180deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * -12)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d8 .die3d-body[data-face="4"] {
+  transform: rotateX(-43deg) rotateY(90deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 28));
+}
+.die3d-d8 .die3d-body[data-face="5"] {
+  transform: rotateX(136deg) rotateY(90deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 26)) translateZ(calc(var(--die-size, 90px) / 120 * -1));
+}
+.die3d-d8 .die3d-body[data-face="6"] {
+  transform: rotateX(136deg) rotateY(180deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 16)) translateX(calc(var(--die-size, 90px) / 120 * -12));
+}
+.die3d-d8 .die3d-body[data-face="7"] {
+  transform: rotateX(136deg) rotateY(270deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 4));
+}
+.die3d-d8 .die3d-body[data-face="8"] {
+  transform: rotateX(136deg) rotateY(0deg) rotatez(var(--total-rolls)) translateY(calc(var(--die-size, 90px) / 120 * 16)) translateX(calc(var(--die-size, 90px) / 120 * -13));
+}
+.die3d-d8 .die3d-body .face {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  margin: 0 calc(var(--die-size, 90px) * -0.25);
+  border-left: calc(var(--die-size, 90px) / 200 * 70) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 200 * 70) solid transparent;
+  border-bottom: calc(var(--die-size, 90px) / 2) solid var(--die-color-even);
+  transform-style: preserve-3d;
+  counter-increment: steps 1;
+  transform-origin: top center;
+}
+.die3d-d8 .die3d-body .face:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d8 .die3d-body .face:before {
+  content: counter(steps);
+  position: absolute;
+  top: calc(var(--die-size, 90px) / 200 * 15);
+  left: calc(var(--die-size, 90px) / 200 * -52);
+  color: var(--value-color);
+  font-size: calc(var(--die-size, 90px) / 4);
+  text-align: center;
+  line-height: calc(var(--die-size, 90px) / 2);
+  width: calc(var(--die-size, 90px) / 200 * 104);
+  height: calc(var(--die-size, 90px) / 2);
+}
+.die3d-d8 .die3d-body .face:before:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d8 .die3d-body[data-face="1"] .face-1,
+.die3d-d8 .die3d-body[data-face="2"] .face-2,
+.die3d-d8 .die3d-body[data-face="3"] .face-3,
+.die3d-d8 .die3d-body[data-face="4"] .face-4,
+.die3d-d8 .die3d-body[data-face="5"] .face-5,
+.die3d-d8 .die3d-body[data-face="6"] .face-6,
+.die3d-d8 .die3d-body[data-face="7"] .face-7,
+.die3d-d8 .die3d-body[data-face="8"] .face-8 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- d10 ---- */
+.die3d-d10,
+.die3d-d10 * {
+  transform-style: preserve-3d;
+}
+.die3d-d10 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.6)));
+}
+.die3d-d10::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, -50px);
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d10 .die3d-body {
+  width: var(--die-size, 90px);
+  height: var(--die-size, 90px);
+  transform-style: preserve-3d;
+  transition: transform var(--roll-time) ease-out;
+  transform: rotateX(360deg) rotateY(320deg) rotateZ(0) translateY(calc(var(--die-size, 90px) / 120 * 5));
+  scale: 1.2;
+}
+.die3d-d10 .die3d-body[data-face="1"] {
+  transform: rotateX(-225deg) rotateY(-72deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-1 {
+  top: calc(var(--die-size, 90px) / 2);
+  transform: rotateY(72deg) translateZ(calc(var(--die-size, 90px) / 200 * -34)) translateY(calc(var(--die-size, 90px) / 200 * -6.96)) rotateZ(180deg) rotateY(180deg) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="2"] {
+  transform: rotateX(-45deg) rotateY(72deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-2 {
+  transform: rotateY(-72deg) translateZ(calc(var(--die-size, 90px) / 200 * 34)) translateY(calc(var(--die-size, 90px) / 200 * 6.96)) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="3"] {
+  transform: rotateX(-225deg) rotateY(-144deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-3 {
+  top: calc(var(--die-size, 90px) / 2);
+  transform: rotateY(144deg) translateZ(calc(var(--die-size, 90px) / 200 * -34)) translateY(calc(var(--die-size, 90px) / 200 * -6.96)) rotateZ(180deg) rotateY(180deg) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="4"] {
+  transform: rotateX(-45deg) rotateY(144deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-4 {
+  transform: rotateY(-144deg) translateZ(calc(var(--die-size, 90px) / 200 * 34)) translateY(calc(var(--die-size, 90px) / 200 * 6.96)) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="5"] {
+  transform: rotateX(-225deg) rotateY(-216deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-5 {
+  top: calc(var(--die-size, 90px) / 2);
+  transform: rotateY(216deg) translateZ(calc(var(--die-size, 90px) / 200 * -34)) translateY(calc(var(--die-size, 90px) / 200 * -6.96)) rotateZ(180deg) rotateY(180deg) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="6"] {
+  transform: rotateX(-45deg) rotateY(216deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-6 {
+  transform: rotateY(-216deg) translateZ(calc(var(--die-size, 90px) / 200 * 34)) translateY(calc(var(--die-size, 90px) / 200 * 6.96)) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="7"] {
+  transform: rotateX(-225deg) rotateY(-288deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-7 {
+  top: calc(var(--die-size, 90px) / 2);
+  transform: rotateY(288deg) translateZ(calc(var(--die-size, 90px) / 200 * -34)) translateY(calc(var(--die-size, 90px) / 200 * -6.96)) rotateZ(180deg) rotateY(180deg) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="8"] {
+  transform: rotateX(-45deg) rotateY(288deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-8 {
+  transform: rotateY(-288deg) translateZ(calc(var(--die-size, 90px) / 200 * 34)) translateY(calc(var(--die-size, 90px) / 200 * 6.96)) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="9"] {
+  transform: rotateX(-225deg) rotateY(-360deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-9 {
+  top: calc(var(--die-size, 90px) / 2);
+  transform: rotateY(360deg) translateZ(calc(var(--die-size, 90px) / 200 * -34)) translateY(calc(var(--die-size, 90px) / 200 * -6.96)) rotateZ(180deg) rotateY(180deg) rotateX(45deg);
+}
+.die3d-d10 .die3d-body[data-face="10"] {
+  transform: rotateX(-45deg) rotateY(0deg) rotatez(var(--total-rolls));
+}
+.die3d-d10 .die3d-body .face.face-10 {
+  transform: rotateY(0deg) translateZ(calc(var(--die-size, 90px) / 200 * 34)) translateY(calc(var(--die-size, 90px) / 200 * 6.96)) rotateX(45deg);
+}
+.die3d-d10 .die3d-body .face {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  margin: 0 calc(var(--die-size, 90px) * -0.25);
+  border-left: calc(var(--die-size, 90px) / 200 * 52) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 200 * 52) solid transparent;
+  border-bottom: calc(var(--die-size, 90px) / 2) solid var(--die-color-even);
+  transform-style: preserve-3d;
+  counter-increment: steps 1;
+}
+.die3d-d10 .die3d-body .face:first-child {
+  counter-increment: steps 1;
+}
+.die3d-d10 .die3d-body .face:before {
+  content: counter(steps);
+  position: absolute;
+  top: calc(var(--die-size, 90px) / 200 * 25);
+  left: calc(var(--die-size, 90px) / 200 * -52);
+  color: var(--value-color);
+  font-size: calc(var(--die-size, 90px) / 4);
+  text-align: center;
+  line-height: calc(var(--die-size, 90px) / 2);
+  width: calc(var(--die-size, 90px) / 200 * 104);
+  height: calc(var(--die-size, 90px) / 2);
+}
+.die3d-d10 .die3d-body .face:after {
+  content: "";
+  position: absolute;
+  bottom: calc(var(--die-size, 90px) / 200 * -124);
+  left: calc(var(--die-size, 90px) / 200 * -53);
+  border-left: calc(var(--die-size, 90px) / 200 * 53) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 200 * 53) solid transparent;
+  border-top: calc(var(--die-size, 90px) / 200 * 25) solid var(--die-color-even);
+}
+.die3d-d10 .die3d-body[data-face="1"] .face-1,
+.die3d-d10 .die3d-body[data-face="2"] .face-2,
+.die3d-d10 .die3d-body[data-face="3"] .face-3,
+.die3d-d10 .die3d-body[data-face="4"] .face-4,
+.die3d-d10 .die3d-body[data-face="5"] .face-5,
+.die3d-d10 .die3d-body[data-face="6"] .face-6,
+.die3d-d10 .die3d-body[data-face="7"] .face-7,
+.die3d-d10 .die3d-body[data-face="8"] .face-8,
+.die3d-d10 .die3d-body[data-face="9"] .face-9,
+.die3d-d10 .die3d-body[data-face="10"] .face-10 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- d12 ---- */
+.die3d-d12,
+.die3d-d12 * {
+  transform-style: preserve-3d;
+}
+.die3d-d12 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.6)));
+}
+.die3d-d12::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, -50px);
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d12 .die3d-body {
+  width: var(--die-size, 90px);
+  height: var(--die-size, 90px);
+  transform-style: preserve-3d;
+  transition: transform var(--roll-time) ease-out;
+  transform: rotateX(10deg) rotateY(-60deg) rotateZ(-1turn) translateX(calc(var(--die-size, 90px) / 120 * 3)) translateY(calc(var(--die-size, 90px) / 120 * 18));
+  scale: 1.25;
+}
+.die3d-d12 .die3d-body .face.face-1 {
+  transform: rotateX(44deg) rotateY(0deg);
+}
+.die3d-d12 .die3d-body .face.face-2 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(-60deg) rotateX(224deg);
+}
+.die3d-d12 .die3d-body .face.face-3 {
+  transform: rotateY(300deg) rotateX(-224deg) rotateZ(180deg);
+}
+.die3d-d12 .die3d-body .face.face-4 {
+  transform: rotateY(300deg) rotateX(44deg);
+}
+.die3d-d12 .die3d-body .face.face-5 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(240deg) rotateX(224deg);
+}
+.die3d-d12 .die3d-body .face.face-6 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(180deg) rotateX(224deg);
+}
+.die3d-d12 .die3d-body .face.face-7 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateY(120deg) rotateX(224deg);
+}
+.die3d-d12 .die3d-body .face.face-8 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform:  rotateY(60deg) rotateX(224deg);
+}
+.die3d-d12 .die3d-body .face.face-9 {
+  top: calc(var(--die-size, 90px) / 200 * 144);
+  transform: rotateX(224deg) rotateY(0deg);
+}
+.die3d-d12 .die3d-body .face.face-10 {
+  transform: rotateX(-44deg) rotateY(180deg);
+}
+.die3d-d12 .die3d-body .face.face-11 {
+  transform: rotateY(60deg) rotateX(-224deg) rotateZ(180deg);
+}
+.die3d-d12 .die3d-body .face.face-12 {
+  transform: rotateY(60deg) rotateX(44deg);
+}
+.die3d-d12 .die3d-body[data-face="1"] {
+  transform: rotateX(-43deg) rotateY(0deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 5)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d12 .die3d-body[data-face="2"] {
+  transform: rotateX(137deg) rotateY(60deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 2)) translateY(calc(var(--die-size, 90px) / 120 * 12));
+}
+.die3d-d12 .die3d-body[data-face="3"] {
+  transform: rotateX(-43deg) rotateY(240deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 10)) translateY(calc(var(--die-size, 90px) / 120 * 14));
+}
+.die3d-d12 .die3d-body[data-face="4"] {
+  transform: rotateX(-43deg) rotateY(60deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 2)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d12 .die3d-body[data-face="5"] {
+  transform: rotateX(137deg) rotateY(120deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 2)) translateY(calc(var(--die-size, 90px) / 120 * 10));
+}
+.die3d-d12 .die3d-body[data-face="6"] {
+  transform: rotateX(137deg) rotateY(180deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 6)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d12 .die3d-body[data-face="7"] {
+  transform: rotateX(137deg) rotateY(240deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 0)) translateY(calc(var(--die-size, 90px) / 120 * 17));
+}
+.die3d-d12 .die3d-body[data-face="8"] {
+  transform: rotateX(137deg) rotateY(300deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 6)) translateY(calc(var(--die-size, 90px) / 120 * 10));
+}
+.die3d-d12 .die3d-body[data-face="9"] {
+  transform: rotateX(137deg) rotateY(0deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 6)) translateY(calc(var(--die-size, 90px) / 120 * 16));
+}
+.die3d-d12 .die3d-body[data-face="10"] {
+  transform: rotateX(-43deg) rotateY(180deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 7)) translateY(calc(var(--die-size, 90px) / 120 * 18));
+}
+.die3d-d12 .die3d-body[data-face="11"] {
+  transform: rotateX(-43deg) rotateY(120deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 4)) translateY(calc(var(--die-size, 90px) / 120 * 14));
+}
+.die3d-d12 .die3d-body[data-face="12"] {
+  transform: rotateX(-43deg) rotateY(300deg) rotatez(var(--total-rolls)) translateX(calc(var(--die-size, 90px) / 120 * 2)) translateY(calc(var(--die-size, 90px) / 120 * 18));
+}
+.die3d-d12 .die3d-body .face {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  margin: 0 calc(var(--die-size, 90px) * -0.25);
+  border-left: calc(var(--die-size, 90px) / 200 * 41) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 200 * 41) solid transparent;
+  border-bottom: calc(var(--die-size, 90px) / 2) solid var(--die-color-even);
+  transform-style: preserve-3d;
+  counter-increment: steps 1;
+  transform-origin: top center;
+}
+.die3d-d12 .die3d-body .face:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d12 .die3d-body .face:before {
+  content: counter(steps);
+  position: absolute;
+  top: calc(var(--die-size, 90px) / 200 * 15);
+  left: calc(var(--die-size, 90px) / 200 * -52);
+  color: var(--value-color);
+  font-size: calc(var(--die-size, 90px) / 5);
+  text-align: center;
+  line-height: calc(var(--die-size, 90px) / 2);
+  width: calc(var(--die-size, 90px) / 200 * 104);
+  height: calc(var(--die-size, 90px) / 2);
+}
+.die3d-d12 .die3d-body.d12 .face.face-5:before {
+    content: '1';
+}
+.die3d-d12 .die3d-body.d12 .face.face-6:before {
+    content: '2';
+}
+.die3d-d12 .die3d-body.d12 .face.face-7:before {
+    content: '3';
+}
+.die3d-d12 .die3d-body.d12 .face.face-8:before {
+    content: '4';
+}
+.die3d-d12 .die3d-body .face:before:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d12 .die3d-body[data-face="1"] .face-1,
+.die3d-d12 .die3d-body[data-face="2"] .face-2,
+.die3d-d12 .die3d-body[data-face="3"] .face-3,
+.die3d-d12 .die3d-body[data-face="4"] .face-4,
+.die3d-d12 .die3d-body[data-face="5"] .face-5,
+.die3d-d12 .die3d-body[data-face="6"] .face-6,
+.die3d-d12 .die3d-body[data-face="7"] .face-7,
+.die3d-d12 .die3d-body[data-face="8"] .face-8,
+.die3d-d12 .die3d-body[data-face="9"] .face-9,
+.die3d-d12 .die3d-body[data-face="10"] .face-10,
+.die3d-d12 .die3d-body[data-face="11"] .face-11,
+.die3d-d12 .die3d-body[data-face="12"] .face-12 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- d20 ---- */
+.die3d-d20,
+.die3d-d20 * {
+  transform-style: preserve-3d;
+}
+.die3d-d20 {
+  transform: translateZ(calc((var(--die-size, 90px) * 0.51)));
+}
+.die3d-d20::before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, calc(var(--die-size, 90px) * -0.5));
+    width: 200px;
+    height: 200px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.8), transparent, transparent);
+    border-radius: 50%;
+}
+.die3d-d20 .die3d-body {
+  width: var(--die-size, 90px);
+  height: var(--die-size, 90px);
+  transform-style: preserve-3d;
+  transition: transform var(--roll-time) ease-out;
+  transform: rotateX(-210deg) rotateY(25deg) rotateZ(0);
+  scale: 1.25;
+    --size-small: calc(var(--die-size, 90px) / 200 * 33.5);
+    --size-negative: calc(var(--die-size, 90px) / 200 * -12.9);
+    --size-large: calc(var(--die-size, 90px) / 200 * 121.26);
+    --size-medium: calc(var(--die-size, 90px) / 200 * 54.18);
+    --size-standard: calc(var(--die-size, 90px) / 200 * 75);
+}
+.die3d-d20 .die3d-body:not([data-face]) {
+    transform: rotateX(1turn) rotateY(1turn) rotateZ(0deg);
+}
+.die3d-d20 .die3d-body[data-face="1"] {
+  transform: rotateX(-53deg) rotateY(0deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="2"] {
+  transform: rotateX(-53deg) rotateY(72deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="3"] {
+  transform: rotateX(-53deg) rotateY(144deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="4"] {
+  transform: rotateX(-53deg) rotateY(216deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="5"] {
+  transform: rotateX(-53deg) rotateY(288deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="16"] {
+  transform: rotateX(127deg) rotateY(-72deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="17"] {
+  transform: rotateX(127deg) rotateY(-144deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="18"] {
+  transform: rotateX(127deg) rotateY(-216deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="19"] {
+  transform: rotateX(127deg) rotateY(-288deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="20"] {
+  transform: rotateX(127deg) rotateY(-360deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="6"] {
+  transform: rotateX(190deg) rotateY(180deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="7"] {
+  transform: rotateX(190deg) rotateY(252deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="8"] {
+  transform: rotateX(190deg) rotateY(324deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="9"] {
+  transform: rotateX(190deg) rotateY(396deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="10"] {
+  transform: rotateX(190deg) rotateY(108deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="11"] {
+  transform: rotateX(11deg) rotateY(-252deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="12"] {
+  transform: rotateX(11deg) rotateY(-324deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="13"] {
+  transform: rotateX(11deg) rotateY(-396deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="14"] {
+  transform: rotateX(11deg) rotateY(-468deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body[data-face="15"] {
+  transform: rotateX(11deg) rotateY(-540deg) rotatez(var(--total-rolls));
+}
+.die3d-d20 .die3d-body .face {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  margin: 0 calc(calc(var(--die-size, 90px) / -4));
+  border-left: calc(var(--die-size, 90px) / 4) solid transparent;
+  border-right: calc(var(--die-size, 90px) / 4) solid transparent;
+  border-bottom: calc(var(--die-size, 90px) / 100 * 43) solid var(--die-color-even);
+  width: 0px;
+  height: 0px;
+  transform-style: preserve-3d;
+  counter-increment: steps 1;
+}
+.die3d-d20 .die3d-body .face:nth-child(odd) {
+  border-bottom-color: var(--die-color-odd);
+}
+.die3d-d20 .die3d-body .face:before {
+  content: counter(steps);
+  position: absolute;
+  top: calc(var(--die-size, 90px) / 10);
+  left: calc(var(--die-size, 90px) / -2);
+  color: var(--value-color);
+  font-size: calc(var(--die-size, 90px) / 6);
+  text-align: center;
+  line-height: calc(var(--die-size, 90px) / 2.5);
+  width: var(--die-size, 90px);
+  height: calc(var(--die-size, 90px) / 2);
+}
+.die3d-d20 .die3d-body .face:nth-child(6):before,
+.die3d-d20 .die3d-body .face:nth-child(9):before {
+  text-decoration: underline;
+}
+.die3d-d20 .die3d-body .face:nth-child(1):before,
+.die3d-d20 .die3d-body .face:nth-child(20):before {
+  font-weight: bold;
+  font-size: calc(var(--die-size, 90px) / 5);
+}
+.die3d-d20 .die3d-body .face:nth-child(1) {
+  transform: rotateY(0deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * -12.9)) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(2) {
+  transform: rotateY(-72deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * -12.9)) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(3) {
+  transform: rotateY(-144deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * -12.9)) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(4) {
+  transform: rotateY(-216deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * -12.9)) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(5) {
+  transform: rotateY(-288deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * -12.9)) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(6) {
+  transform: rotateY(360deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateZ(180deg) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(7) {
+  transform: rotateY(288deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateZ(180deg) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(8) {
+  transform: rotateY(216deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateZ(180deg) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(9) {
+  transform: rotateY(144deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateZ(180deg) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(10) {
+  transform: rotateY(72deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateZ(180deg) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(11) {
+  transform: rotateY(252deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(12) {
+  transform: rotateY(324deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(13) {
+  transform: rotateY(396deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(14) {
+  transform: rotateY(468deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(15) {
+  transform: rotateY(540deg) translateZ(calc(var(--die-size, 90px) / 200 * 75)) translateY(calc(var(--die-size, 90px) / 200 * 54.18)) rotateX(-11deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(16) {
+  transform: rotateY(-108deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * 121.26)) rotateZ(180deg) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(17) {
+  transform: rotateY(-36deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * 121.26)) rotateZ(180deg) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(18) {
+  transform: rotateY(36deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * 121.26)) rotateZ(180deg) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(19) {
+  transform: rotateY(108deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * 121.26)) rotateZ(180deg) rotateX(53deg);
+}
+.die3d-d20 .die3d-body .face:nth-child(20) {
+  transform: rotateY(180deg) translateZ(calc(var(--die-size, 90px) / 200 * 33.5)) translateY(calc(var(--die-size, 90px) / 200 * 121.26)) rotateZ(180deg) rotateX(53deg);
+}
+.die3d-d20 .die3d-body[data-face="1"] .face-1,
+.die3d-d20 .die3d-body[data-face="2"] .face-2,
+.die3d-d20 .die3d-body[data-face="3"] .face-3,
+.die3d-d20 .die3d-body[data-face="4"] .face-4,
+.die3d-d20 .die3d-body[data-face="5"] .face-5,
+.die3d-d20 .die3d-body[data-face="6"] .face-6,
+.die3d-d20 .die3d-body[data-face="7"] .face-7,
+.die3d-d20 .die3d-body[data-face="8"] .face-8,
+.die3d-d20 .die3d-body[data-face="9"] .face-9,
+.die3d-d20 .die3d-body[data-face="10"] .face-10,
+.die3d-d20 .die3d-body[data-face="11"] .face-11,
+.die3d-d20 .die3d-body[data-face="12"] .face-12,
+.die3d-d20 .die3d-body[data-face="13"] .face-13,
+.die3d-d20 .die3d-body[data-face="14"] .face-14,
+.die3d-d20 .die3d-body[data-face="15"] .face-15,
+.die3d-d20 .die3d-body[data-face="16"] .face-16,
+.die3d-d20 .die3d-body[data-face="17"] .face-17,
+.die3d-d20 .die3d-body[data-face="18"] .face-18,
+.die3d-d20 .die3d-body[data-face="19"] .face-19,
+.die3d-d20 .die3d-body[data-face="20"] .face-20 {
+  transition: filter var(--roll-time) ease 2s;
+  filter: brightness(var(--contrast-active));
+}
+
+/* ---- Ajustes para o app ---- */
+.die3d-stage {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 5.5rem;
+  padding: var(--space-3) var(--space-2);
+  perspective: 900px;
+  overflow: visible;
+}
+.die3d { position: relative; display: inline-block; margin: calc(var(--die-size, 56px) * 0.18); }
+.die3d::before {
+  width: calc(var(--die-size, 56px) * 2.2);
+  height: calc(var(--die-size, 56px) * 2.2);
+  pointer-events: none;
+}
+.die3d-body { counter-reset: steps; }
+@media (prefers-reduced-motion: reduce) {
+  .die3d-body, .die3d-body .face { transition: none !important; }
+}

@@ -78,7 +78,8 @@
       badges: [
         badge(status.label, status.tone, { testid: `combat-state-${pid}` }),
         turn ? badge('Turno atual', 'success') : null,
-        p.controller === 'ai' ? badge('Sistema', 'info') : badge('Jogador', 'muted'),
+        !RPG.ui.combatSession.isHuman(state, pid) ? badge('Sistema', 'info')
+          : state.options && state.options.master && p.controller === 'ai' ? badge('Mestre', 'warn') : badge('Jogador', 'muted'),
       ].filter(Boolean),
       body,
     });

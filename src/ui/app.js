@@ -89,6 +89,8 @@
       els.nav, els.banners, els.main, footer),
     overlays);
 
+    RPG.ui.table.mount(overlays);
+    RPG.ui.combatRoll.mount(overlays);
     RPG.ui.rollCard.mount(overlays);
     RPG.ui.diceRoller.mount(overlays, {
       store: current.store,

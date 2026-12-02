@@ -197,6 +197,9 @@
       env.onError(`A vez controlada pelo sistema falhou: ${result.reason}`);
       return;
     }
+    // Ataque do sistema: o golpe aparece antes do resultado ir ao tabuleiro.
+    const fx = RPG.ui.slash.fromAttack(row.state, result);
+    if (fx) await RPG.ui.slash.attack(fx);
     await save(env.store, result.state);
   }
 

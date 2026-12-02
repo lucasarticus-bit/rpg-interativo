@@ -19,6 +19,7 @@ Recomendações:
 - **RLS em todas as tabelas de instância:** o jogador só vê e altera o que é dele; catálogo só leitura.
 - IDs em `text` (como hoje) para preservar as referências dos JSON; `uuid` apenas para donos e encontros.
 - Retratos no Supabase Storage (hoje ficam como imagem pequena dentro da linha do personagem).
+- Mídia (menu "Mídia", S-54): hoje os arquivos ficam no IndexedDB do navegador, fora da exportação. No Supabase, mover para o Storage (bucket privado por usuário, com políticas RLS) e guardar só os metadados (nome, tipo, tamanho, caminho) numa tabela `media`; `RPG.store.media.create(adapter)` já aceita um adaptador com `put/getAll/get/delete/clear`.
 - Versionar o esquema (`schema_version` já existe em `store.migrations`).
 
 ## 3. Passos sugeridos

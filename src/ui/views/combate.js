@@ -182,12 +182,25 @@
       ctx.refresh();
       return;
     }
-    // O motor ja decidiu; antes de mostrar o resultado no tabuleiro a pessoa lanca os dados (acerto e dano).
+    // O motor ja decidiu. Antes de mostrar o resultado no tabuleiro: o golpe (animacao e som) e o
+    // lancamento dos dados de acerto e dano.
+    const fx = RPG.ui.slash.fromAttack(row.state, result);
     const planned = RPG.ui.table.enabled() ? RPG.ui.combatRoll.plan(row.state, result) : null;
-    if (planned) {
+    if (fx || planned) {
       ctx.state.rolling = true;
       try {
-        await RPG.ui.combatRoll.run(planned);
+        if (fx) await RPG.ui.slash.swing(fx);
+        // O impacto (acerto, crítico ou erro) aparece junto do resultado do d20; se este envio não traz
+        // o d20 para lançar (ex.: veio depois de uma decisão), aparece logo depois do corte.
+        const d20 = planned && planned.steps.some((step) => step.id === 'attack');
+        if (fx && d20) {
+          planned.onResult = (step) => {
+            if (step.id === 'attack') RPG.ui.slash.impact(fx);
+          };
+        } else if (fx) {
+          await RPG.ui.slash.impact(fx);
+        }
+        if (planned) await RPG.ui.combatRoll.run(planned);
       } finally {
         ctx.state.rolling = false;
       }
@@ -315,8 +328,9 @@
 
   function statusBar(ctx, v) {
     const { h } = RPG.ui.dom;
-    const { button, badge } = RPG.ui.components;
+    const { button, badge, option } = RPG.ui.components;
     const { state } = v;
+    const { slash } = RPG.ui;
     const active = state.status === 'active';
     const system = active && Boolean(RPG.combat.ai.next(state));
     return h('div', { class: 'combat-status panel', testid: 'combat-status' },
@@ -326,6 +340,15 @@
           active ? `Turno de ${v.owner ? v.owner.name : '—'}` : 'Combate encerrado'),
         system ? badge('Vez do sistema…', 'info', { testid: 'combat-ai' }) : null,
         state.options && state.options.master ? badge('Modo mestre', 'warn', { testid: 'combat-master' }) : null),
+      slash.supported() ? h('div', { class: 'combat-fx', testid: 'combat-fx' },
+        slash.canAnimate() ? option({
+          type: 'checkbox', name: 'fx-animation', testid: 'combat-fx-animation', label: 'Animação do golpe',
+          checked: slash.animationOn(), onChange: (on) => { slash.setAnimation(on); ctx.refresh(); },
+        }) : null,
+        slash.canSound() ? option({
+          type: 'checkbox', name: 'fx-sound', testid: 'combat-fx-sound', label: 'Som do golpe',
+          checked: slash.soundOn(), onChange: (on) => { slash.setSound(on); ctx.refresh(); },
+        }) : null) : null,
       active ? button({
         label: 'Abandonar combate', testid: 'combat-abandon', variant: 'danger',
         onClick: async () => {

@@ -1,6 +1,6 @@
 # RPG Interativo — compatível com 5E
 
-MVP local de RPG tático com ficha, progressão, inventário, rolagem de dados e combate em grid, baseado no System Reference Document 5.2.1. Entregue como **um único arquivo HTML** (`dist/index.html`), sem servidor nem internet. Os dados rolam numa mesa 3D com física. O estado fica no `localStorage` do navegador.
+MVP local de RPG tático com ficha, progressão, inventário, rolagem de dados e combate em grid, baseado no System Reference Document 5.2.1. Entregue como **um único arquivo HTML** (`dist/index.html`), sem servidor nem internet. Os dados rolam numa mesa 3D com física, e o menu Mídia guarda imagens e vídeos no navegador. O estado fica no `localStorage` do navegador.
 
 ## Usar
 ```

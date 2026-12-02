@@ -275,6 +275,16 @@ Complemento de `REGRAS.md`. Cada item traz o que o SRD 5.2.1 diz (com página), 
 - MVP: na preparação do combate há "Jogar como jogador" (padrão: o sistema joga o oponente) e "Jogar como mestre". No modo mestre, a pessoa controla todos os combatentes, inclusive o NPC: o sistema não joga turno nem decisão nenhuma, e as ações, decisões pendentes e lançamentos de dados (S-52) do NPC aparecem para ela. O modo fica salvo no estado do combate. A poção "Automático" só vale para o sistema; no modo mestre o NPC bebe se a pessoa usar o item. A ordem de iniciativa continua usando S-3 (jogador antes de NPC em empate), que não muda com o modo.
 - Por quê: permite controlar os dois lados para testar, mediar ou jogar sozinho.
 
+**S-54. Mídia (imagens e vídeos)** [Decisão do agente principal]
+- SRD: não trata de arquivos de mídia; é um recurso do aplicativo, fora das regras.
+- MVP: o menu "Mídia" envia imagens (PNG, JPEG, WebP, GIF; até 10 MB) e vídeos (MP4, WebM; até 100 MB), até 100 arquivos, por botão ou arrastando. Mostra galeria com miniaturas, filtro por tipo, visualizador (imagem ou vídeo com controles) e remoção com confirmação. Os arquivos ficam no IndexedDB do navegador e **não** entram no salvamento nem na exportação do jogo; sem IndexedDB valem só até recarregar (a tela avisa). SVG e outros formatos são recusados (SVG pode carregar script).
+- Por quê: o localStorage do jogo (cerca de 5 MB) não comporta vídeos; manter a mídia à parte também não pesa no salvamento.
+
+**S-55. Golpe de espada com som** [Decisão do agente principal]
+- SRD: o resultado do ataque vem do d20 e do dano; o golpe é só apresentação.
+- MVP: ao atacar corpo a corpo com arma (também os ataques do sistema), uma espada em SVG corta o quadrado do alvo, com um "vush" sintetizado (Web Audio, sem arquivos). Quando o resultado do d20 aparece, vem o impacto: faíscas e pancada no acerto, dourado e mais forte no crítico (a tela treme), um risco apagado e som curto no erro. Arco, arremesso, magia e ataque desarmado não têm golpe. Dois botões na barra do combate ligam e desligam a animação e o som; "reduzir movimento" do sistema desliga a animação. O motor só passou a marcar `mode` e `attackKind` no evento do ataque.
+- Por quê: dá retorno visual e sonoro ao ataque sem baixar arquivos nem depender de licenças.
+
 ## F. Texto
 
 **S-49. Tradução** [Plano]

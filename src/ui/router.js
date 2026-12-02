@@ -11,6 +11,7 @@
     { name: 'inventario', label: 'Inventário', needsId: true, hint: 'Equipamentos e itens carregados.' },
     { name: 'combate', label: 'Combate', needsId: false, hint: 'Encontro tático no tabuleiro.' },
     { name: 'progressao', label: 'Progressão', needsId: true, hint: 'Níveis e ganhos da classe.' },
+    { name: 'midia', label: 'Mídia', needsId: false, hint: 'Imagens e vídeos enviados por você.' },
   ]);
 
   const info = (name) => ROUTES.find((r) => r.name === name) || null;

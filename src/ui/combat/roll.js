@@ -138,6 +138,7 @@
         simple = !shown;
         phase = 'done';
         draw();
+        if (planned.onResult) planned.onResult(step); // ex.: o golpe (acerto ou erro) no resultado do d20
         focus(byTestId(card, 'combat-roll-done') || byTestId(card, 'combat-roll-throw'));
       }
 

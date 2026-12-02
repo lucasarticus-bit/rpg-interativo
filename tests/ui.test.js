@@ -32,9 +32,9 @@ function fakeStorage(initial) {
   };
 }
 
-test('router: analisa e monta as 8 rotas', () => {
+test('router: analisa e monta as 9 rotas', () => {
   assert.deepEqual(ui.router.ROUTES.map((r) => r.name),
-    ['dashboard', 'personagens', 'ficha', 'habilidades', 'magias', 'inventario', 'combate', 'progressao']);
+    ['dashboard', 'personagens', 'ficha', 'habilidades', 'magias', 'inventario', 'combate', 'progressao', 'midia']);
   assert.deepEqual(ui.router.parse(''), { name: 'dashboard', id: null, known: true });
   assert.deepEqual(ui.router.parse('#/ficha/pc_paladin'), { name: 'ficha', id: 'pc_paladin', known: true });
   assert.deepEqual(ui.router.parse('#/combate/x'), { name: 'combate', id: null, known: true });

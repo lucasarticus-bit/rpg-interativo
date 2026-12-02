@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { boot, audit, tick, fakeStorage, FULL, consoleErrors } = require('./ui_dom.test.js');
 
-const ROUTES = ['dashboard', 'personagens', 'ficha', 'habilidades', 'magias', 'inventario', 'combate', 'progressao'];
+const ROUTES = ['dashboard', 'personagens', 'ficha', 'habilidades', 'magias', 'inventario', 'combate', 'progressao', 'midia'];
 
 test('inicia, mostra a atribuicao e percorre as 8 rotas', async () => {
   const app = await boot();

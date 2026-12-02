@@ -303,7 +303,10 @@
       ].filter(Boolean).join('; ');
       X.log(ctx, 'attack', f.pid,
         `${a.name} ataca ${t.name} com ${attackWord(f, attack)}: ${X.d20Text(f.roll)} contra CA ${f.ac} — ${verdict}${notes ? ` (${notes})` : ''}.`,
-        { dice_result: f.roll.total, targetId: f.target, hit: f.hit, crit: f.crit, natural: f.roll.natural, ac: f.ac });
+        {
+          dice_result: f.roll.total, targetId: f.target, hit: f.hit, crit: f.crit, natural: f.roll.natural, ac: f.ac,
+          mode: f.mode, attackKind: attack.kind, // so para a interface escolher a animacao do golpe
+        });
       if (!f.hit) { onMiss(ctx, f, a, t, attack); return; }
       f.step = 4;
       return;

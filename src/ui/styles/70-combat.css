@@ -112,3 +112,7 @@
 
 /* Escolha de quem joga (jogador ou mestre) na preparacao */
 .options-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--space-3); }
+
+/* Opcoes de animacao e som do golpe, na barra do combate */
+.combat-status .combat-fx { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.combat-status .combat-fx .option { min-width: 0; padding: var(--space-1) var(--space-3); }

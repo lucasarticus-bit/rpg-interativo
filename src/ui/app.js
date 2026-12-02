@@ -91,6 +91,7 @@
 
     RPG.ui.table.mount(overlays);
     RPG.ui.combatRoll.mount(overlays);
+    RPG.ui.slash.mount(overlays);
     RPG.ui.rollCard.mount(overlays);
     RPG.ui.diceRoller.mount(overlays, {
       store: current.store,
